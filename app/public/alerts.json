@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-11-28T13:55:32.876Z",
+  "updatedAt": "2026-11-28T22:41:06.785Z",
   "phone": "212663369080",
-  "total": 2634,
+  "total": 2637,
   "alerts": [
+    {
+      "id": "n1795905666784",
+      "at": "2026-11-28T22:41:06.784Z",
+      "title": "+3 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 3 nouveauté(s) (cloud)\n💼 Téléconseiller(ère) (H/F) – français B2 minimum, prise de poste immédiate, plusieurs postes | Fès — Bencenter Services (Fès)\n💼 Assistant(e) RH (H/F) – secteur textile, Bac+2, débutant accepté | Tanger — Joharitex (Tanger)\n💼 Téléconseiller(ère) (H/F) – CDI, débutants acceptés, français B1 | Fès — Bencenter Services (Fès)\n⏰ Deadlines ≤ 3j :\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Employee Relations Manager Multilingual Africa Cluster (2026-11-28)\n📊 Total suivi : 2637 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 3,
+        "concours": 0,
+        "total": 2637
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1795874132874",
       "at": "2026-11-28T13:55:32.874Z",
@@ -348,18 +360,6 @@
         "new": 24,
         "concours": 4,
         "total": 1974
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1794608670412",
-      "at": "2026-11-13T22:24:30.412Z",
-      "title": "+21 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 21 nouveauté(s) (cloud)\n💼 Ingénieur Energie F/H — Safran Nacelles (Casablanca) ⏰2027-01-13\n💼 Chargé de Communication SAV, de l’Evénementiel, des Relations Publiques et du Sponsoring — Groupe Smeia (Casablanca) ⏰2027-01-13\n💼 CHARGE(E) COORDINATION LOGISTIQUE (SKHIRATE) — Groupe Label'Vie - Carrefour (Skhirat) ⏰2026-11-15\n💼 Comptable — GSM AL MAGHRIB (Casablanca) ⏰2027-01-13\n💼 Superviseur RH - Tanger — Groupe Label'Vie - Carrefour (Tanger) ⏰2027-01-13\n💼 Project Manager — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-01-13\n💼 Responsable prospection - Marrakech — Groupe Label'Vie - Carrefour (Marrakech) ⏰2027-01-13\n💼 Offre d’emploi – Technicien en Impression & Person —  (Marrakech)\n⏰ Deadlines ≤ 3j :\n- Concours — (Chef de pôle Pédagogique-Casablanca - Laâyoune - Rabat (RH 132/2026 (2026-11-13)\n- Concours — Technicien 3ème grade à l’EST LAAYOUNE spécialité Informatique (2026-11-13)\n- Concours — CADRE ENVIRONNEMENT (2026-11-13)\n- Concours — Administrateur Systèmes (2026-11-13)\n- Responsable prospection (2026-11-14)\n📊 Total suivi : 1954 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 21,
-        "concours": 0,
-        "total": 1954
       },
       "kind": "nouvelles-offres"
     }

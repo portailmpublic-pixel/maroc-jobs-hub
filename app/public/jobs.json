@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T13:55:32.046Z",
-  "total": 2634,
+  "updatedAt": "2026-11-28T22:41:06.235Z",
+  "total": 2637,
   "jobs": [
     {
       "id": "rekrute-186871",
@@ -65866,7 +65866,7 @@
       "description": "Maîtres de Conférences en Médecine et Pharmacie session 10 Décembre 2026 à la Faculté de Médecine et Pharmacie Tanger — Université Abdelmalek Essaâdi - Tétouan. 17 poste Limite de dépôt : 29 Novembre 2026 - 16:30",
       "requirements": [
         "Organisme: Université Abdelmalek Essaâdi - Tétouan",
-        "Urgence: 2 jours restants",
+        "Urgence: 1 jours restants",
         "Dossier via emploi-public.ma (dépôt en ligne ou papier selon avis)",
         "Spécialité: s médicales, pharmaceutiques ou odontologiques et de cinq ans pour les spécialités chirurgicales ou la spécialité de médecine interne. 2 ; Dossier de candidature : ; Demande manuscrite adressée au doyen de la faculté de "
       ],
@@ -65895,7 +65895,7 @@
       "description": "Maitre de conférence au profit de la Faculté de Médecine et de Pharmacie Beni Mellal — Université Hassan II - Casablanca. 2 poste Limite de dépôt : 29 Novembre 2026 - 16:30 Date du concours : 10 Décembre 2026",
       "requirements": [
         "Organisme: Université Hassan II - Casablanca",
-        "Urgence: 2 jours restants",
+        "Urgence: 1 jours restants",
         "Dossier via emploi-public.ma (dépôt en ligne ou papier selon avis)"
       ],
       "publishedDate": "2026-11-13",
@@ -66675,6 +66675,78 @@
       "deadline": null,
       "concoursDate": null,
       "url": "https://www.jobsquare.ma/job/34808/commercial-e-r%C3%A9gional-e-h-f-vente-b2b-paiements-et-secteur-bancaire-cdi-f%C3%A8s/"
+    },
+    {
+      "id": "jobsquare-34874",
+      "source": "jobsquare",
+      "sourceLabel": "Jobsquare",
+      "title": "Téléconseiller(ère) (H/F) – français B2 minimum, prise de poste immédiate, plusieurs postes | Fès",
+      "company": "Bencenter Services",
+      "city": "Fès",
+      "contract": "CDI",
+      "kind": "emploi",
+      "category": "autre",
+      "sector": "",
+      "fonction": "",
+      "occupation": "Téléconseiller",
+      "specialty": "",
+      "diploma": "",
+      "experience": "",
+      "postsCount": 1,
+      "description": "Fès | Bencenter Services ouvre de nouvelles perspectives professionnelles Bencenter Services & Consulting recrute pour le compte de son client ! Dans le cadre du renforcement des équipes de notre client, nous recherchons des...",
+      "requirements": [],
+      "publishedDate": "2026-11-28",
+      "deadline": null,
+      "concoursDate": null,
+      "url": "https://www.jobsquare.ma/job/34874/t%C3%A9l%C3%A9conseiller-%C3%A8re-h-f-fran%C3%A7ais-b2-minimum-prise-de-poste-imm%C3%A9diate-plusieurs-postes-f%C3%A8s/"
+    },
+    {
+      "id": "jobsquare-34829",
+      "source": "jobsquare",
+      "sourceLabel": "Jobsquare",
+      "title": "Assistant(e) RH (H/F) – secteur textile, Bac+2, débutant accepté | Tanger",
+      "company": "Joharitex",
+      "city": "Tanger",
+      "contract": "Temps plein",
+      "kind": "emploi",
+      "category": "autre",
+      "sector": "",
+      "fonction": "",
+      "occupation": "Responsable RH",
+      "specialty": "",
+      "diploma": "",
+      "experience": "",
+      "postsCount": 1,
+      "description": "Joharitex, société du secteur textile basée à Tanger , recrute un(e) Assistant(e) RH. VOS MISSIONS • Assurer la gestion administrative du personnel • Tenir à jour les dossiers des salariés • Suivre les présences, les absences et les...",
+      "requirements": [],
+      "publishedDate": "2026-11-28",
+      "deadline": null,
+      "concoursDate": null,
+      "url": "https://www.jobsquare.ma/job/34829/assistant-e-rh-h-f-secteur-textile-bac-2-d%C3%A9butant-accept%C3%A9-tanger/"
+    },
+    {
+      "id": "jobsquare-34818",
+      "source": "jobsquare",
+      "sourceLabel": "Jobsquare",
+      "title": "Téléconseiller(ère) (H/F) – CDI, débutants acceptés, français B1 | Fès",
+      "company": "Bencenter Services",
+      "city": "Fès",
+      "contract": "CDI",
+      "kind": "emploi",
+      "category": "autre",
+      "sector": "",
+      "fonction": "",
+      "occupation": "Téléconseiller",
+      "specialty": "",
+      "diploma": "",
+      "experience": "",
+      "postsCount": 1,
+      "description": "L'entreprise Bencenter Services recrute des téléconseillers et téléconseillères pour son centre de Fès. Le poste s'exerce en présentiel. Missions principales Assurer les échanges téléphoniques avec les clients. Présenter les...",
+      "requirements": [],
+      "publishedDate": "2026-11-28",
+      "deadline": null,
+      "concoursDate": null,
+      "url": "https://www.jobsquare.ma/job/34818/t%C3%A9l%C3%A9conseiller-%C3%A8re-h-f-cdi-d%C3%A9butants-accept%C3%A9s-fran%C3%A7ais-b1-f%C3%A8s/"
     }
   ]
 }
