@@ -2606,3 +2606,36 @@ body { padding-bottom:0; }
 [data-theme="dark"] .smart-note b { color:#C4B5FD; }
 [data-theme="dark"] .smart-summary { background:rgba(124,92,255,.12); border-color:rgba(167,139,250,.28); }
 [data-theme="dark"] .smart-chips button.on { background:linear-gradient(135deg,#6D4AFF,#8B5CF6); }
+
+/* ================= ALERTES MARCHES PUBLICS ================= */
+.m-alert-panel .section-header h3 { display:flex; align-items:center; gap:7px; }
+.m-alert-panel .smart-note b { color:#B45309; }
+.m-alert-panel .smart-switch.on { background:linear-gradient(135deg,#F59E0B,#FFB300); }
+.m-alert-panel .smart-chips button.on {
+  color:#2A1A00; background:linear-gradient(135deg,#F59E0B,#FFC233);
+  border-color:transparent; box-shadow:0 6px 14px -8px rgba(245,158,11,.8);
+}
+.m-alert-panel .smart-chips button.on small { color:rgba(42,26,0,.65); }
+.m-alert-panel .smart-summary { background:rgba(255,179,0,.10); border-color:rgba(255,179,0,.30); }
+.m-alert-panel .smart-summary .ic { color:#B45309; }
+.m-alert-panel .smart-test {
+  color:#2A1A00; background:linear-gradient(135deg,#F59E0B,#FFC233);
+  box-shadow:0 10px 22px -12px rgba(245,158,11,.8);
+}
+.m-scope-chips button { flex:1 1 0; justify-content:center; }
+.m-alert-city-add { display:flex; gap:6px; margin-top:8px; }
+.m-alert-city-add input {
+  flex:1; min-width:0; padding:8px 10px; border-radius:10px;
+  border:1px solid var(--line); background:var(--fill); color:var(--text-2);
+  font-size:10.5px; font-weight:600;
+}
+.m-alert-city-add input::placeholder { color:var(--muted); }
+.m-alert-city-add button {
+  display:inline-flex; align-items:center; gap:5px; padding:8px 12px;
+  border-radius:10px; font-size:10.5px; font-weight:800;
+  color:#2A1A00; background:linear-gradient(135deg,#F59E0B,#FFC233);
+}
+[data-theme="dark"] .m-alert-panel .smart-note b { color:#FCD34D; }
+[data-theme="dark"] .m-alert-panel .smart-summary { background:rgba(255,179,0,.12); border-color:rgba(255,196,51,.32); }
+[data-theme="dark"] .m-alert-panel .smart-summary .ic { color:#FCD34D; }
+[data-theme="dark"] .m-alert-panel .smart-chips button.on { color:#2A1A00; background:linear-gradient(135deg,#F59E0B,#FFC233); }

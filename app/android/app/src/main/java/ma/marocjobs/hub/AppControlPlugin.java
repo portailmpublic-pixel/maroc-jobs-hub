@@ -175,4 +175,115 @@ public class AppControlPlugin extends Plugin {
         } catch (Exception ignored) {}
         call.resolve(ret);
     }
+
+    // ---- Alertes Marchés publics (accès admin requis côté WebView) ----
+
+    /** Enregistre les filtres Marchés (type, régions, villes, pays). */
+    @PluginMethod
+    public void saveMarchesPrefs(PluginCall call) {
+        JSObject ret = new JSObject();
+        ret.put("ok", false);
+        try {
+            String prefs = call.getString("prefs", "");
+            if (prefs == null) prefs = "";
+            if (prefs.length() > 200000) {
+                call.reject("Préférences trop volumineuses");
+                return;
+            }
+            Context ctx = getContext();
+            ctx.getSharedPreferences(UpdateWorker.MARCHES_PREFS, Context.MODE_PRIVATE)
+                .edit().putString("prefs", prefs).apply();
+            UpdateWorker.ensureChannel(ctx);
+            UpdateWorker.schedule(ctx);
+            ret.put("ok", true);
+        } catch (Exception ignored) {}
+        call.resolve(ret);
+    }
+
+    /** Notification de test Marchés (icône ambre + ouverture directe). */
+    @PluginMethod
+    public void marchesTest(PluginCall call) {
+        JSObject ret = new JSObject();
+        ret.put("ok", false);
+        try {
+            if (!NotificationManagerCompat.from(getContext()).areNotificationsEnabled()) {
+                call.resolve(ret);
+                return;
+            }
+            String id = call.getString("id", "");
+            String body = call.getString("body", "");
+            if (body == null || body.isEmpty()) {
+                body = "Exemple de nouvelle consultation. Touchez pour ouvrir l'offre directement.";
+            }
+            UpdateWorker.notifyMarcheNow(
+                getContext(),
+                "🏛️ Alerte Marchés publics",
+                body,
+                id == null ? "" : id
+            );
+            ret.put("ok", true);
+        } catch (Exception ignored) {}
+        call.resolve(ret);
+    }
+
+    /** Renvoie les identifiants Marchés déjà notifiés en arrière-plan. */
+    @PluginMethod
+    public void getMarchesSeen(PluginCall call) {
+        JSObject ret = new JSObject();
+        ret.put("ids", "[]");
+        try {
+            SharedPreferences sp = getContext().getSharedPreferences(UpdateWorker.MARCHES_PREFS, Context.MODE_PRIVATE);
+            ret.put("ids", sp.getString("seen", "[]"));
+        } catch (Exception ignored) {}
+        call.resolve(ret);
+    }
+
+    /** Fusionne les identifiants Marchés vus côté WebView avec ceux du worker. */
+    @PluginMethod
+    public void mergeMarchesSeen(PluginCall call) {
+        JSObject ret = new JSObject();
+        ret.put("ok", false);
+        try {
+            String raw = call.getString("ids", "[]");
+            JSONArray incoming = new JSONArray(raw == null ? "[]" : raw);
+            SharedPreferences sp = getContext().getSharedPreferences(UpdateWorker.MARCHES_PREFS, Context.MODE_PRIVATE);
+            JSONArray old = new JSONArray(sp.getString("seen", "[]"));
+            LinkedHashSet<String> set = new LinkedHashSet<>();
+            for (int i = 0; i < old.length(); i++) {
+                String s = old.optString(i, "");
+                if (!s.isEmpty()) set.add(s);
+            }
+            for (int i = 0; i < incoming.length(); i++) {
+                String s = incoming.optString(i, "");
+                if (!s.isEmpty()) set.add(s);
+            }
+            List<String> list = new ArrayList<>(set);
+            if (list.size() > 6000) list = new ArrayList<>(list.subList(list.size() - 6000, list.size()));
+            sp.edit().putString("seen", new JSONArray(list).toString()).apply();
+            ret.put("ok", true);
+        } catch (Exception ignored) {}
+        call.resolve(ret);
+    }
+
+    /**
+     * Consomme l'offre Marchés ouverte par un toucher de notification.
+     * MainActivity stocke l'identifiant dans « mjh_pending_open ».
+     */
+    @PluginMethod
+    public void getPendingOpen(PluginCall call) {
+        JSObject ret = new JSObject();
+        ret.put("marcheId", "");
+        ret.put("at", 0);
+        try {
+            SharedPreferences sp = getContext().getSharedPreferences("mjh_pending_open", Context.MODE_PRIVATE);
+            String id = sp.getString("marcheId", "");
+            long at = sp.getLong("at", 0);
+            if (id != null && !id.isEmpty()) {
+                sp.edit().remove("marcheId").remove("at").apply();
+                ret.put("marcheId", id);
+                ret.put("at", at);
+            }
+        } catch (Exception ignored) {}
+        call.resolve(ret);
+    }
 }

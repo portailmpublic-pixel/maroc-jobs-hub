@@ -28,6 +28,29 @@ function norm(s) {
     .trim();
 }
 
+// Mêmes régions que l'application (App.jsx) : utilisé pour pré-calculer la
+// région de chaque offre dans le petit fichier d'alertes.
+const REGION_KEYS = [
+  ['Tanger-Tétouan-Al Hoceïma', ['tanger', 'tetouan', 'larache', 'hoceima', 'chefchaouen', 'ouezzane', 'ouazzane', 'mdiq', 'fnideq', 'assilah', 'asilah', 'ksar el kebir', 'ksar kebir', 'fahs anjra', 'fahs bni makada', 'anjra']],
+  ['Oriental', ['oujda', 'ouijda', 'nador', 'berkane', 'taourirt', 'jerada', 'figuig', 'guercif', 'driouch']],
+  ['Fès-Meknès', ['fes', 'meknes', 'taza', 'ifrane', 'boulemane', 'sefrou', 'taounate', 'tanounate', 'hajeb', 'moulay yacoub']],
+  ['Rabat-Salé-Kénitra', ['rabat', 'sale', 'kenitra', 'skhirat', 'temara', 'tiflet', 'sidi kacem', 'sidi slimane', 'khemisset', 'khemissat']],
+  ['Béni Mellal-Khénifra', ['beni mellal', 'khouribga', 'fquih ben salah', 'fqih ben salah', 'khenifra', 'azilal']],
+  ['Casablanca-Settat', ['casablanca', 'mohammedia', 'settat', 'berrechid', 'jadida', 'sidi bennour', 'nouaceur', 'mediouna', 'benslimane']],
+  ['Marrakech-Safi', ['marrakech', 'safi', 'essaouira', 'kelaa', 'chichaoua', 'haouz', 'rechidia', 'rehamna', 'youssoufia']],
+  ['Souss-Massa', ['agadir', 'inezgane', 'taroudant', 'tiznit', 'chtouka', 'ait melloul', 'biougra', 'tata']],
+  ['Drâa-Tafilalet', ['errachidia', 'ouarzazate', 'zagora', 'tinghir', 'midelt']],
+  ['Guelmim-Oued Noun', ['guelmim', 'tan tan', 'sidi ifni', 'assa']],
+  ['Laâyoune-Sakia El Hamra', ['laayoune', 'boujdour', 'tarfaya', 'es semara', 'semara']],
+  ['Dakhla-Oued Ed-Dahab', ['dakhla', 'aousserd', 'oued ed dahab', 'oued eddahab']],
+];
+function regionOf(ville) {
+  const v = norm(ville);
+  if (!v) return '';
+  const hit = REGION_KEYS.find(([, keys]) => keys.some((k) => v.includes(norm(k))));
+  return hit ? hit[0] : '';
+}
+
 function sourceId(url) {
   const s = String(url || '');
   const m = s.match(/refConsultation=(\d+)/i)
@@ -194,6 +217,33 @@ const meta = {
 const metaTarget = path.join(OUT_DIR, 'marches-meta.json');
 fs.writeFileSync(metaTarget, JSON.stringify(meta), 'utf8');
 
+// Fichier compact pour les alertes Marchés de l'APK (worker natif) :
+// uniquement les consultations non clôturées, triées par nouveauté, champs
+// réduits + région pré-calculée. Téléchargé par le téléphone, pas les 2 Mo.
+const alertOffers = list
+  .filter((o) => o.status !== 'closed')
+  .sort((a, b) => String(b.firstSeenAt || '').localeCompare(String(a.firstSeenAt || '')))
+  .slice(0, 900)
+  .map((o) => ({
+    id: o.id,
+    objet: String(o.objet || '').slice(0, 160),
+    ville: o.ville || '',
+    region: regionOf(o.ville),
+    categorie: o.categorie || '',
+    modePassation: o.modePassation || '',
+    dateLimiteIso: o.dateLimiteIso || '',
+    firstSeenAt: o.firstSeenAt || '',
+    status: o.status || '',
+  }));
+const alertsPayload = {
+  updatedAt: out.updatedAt,
+  newestAt,
+  total: alertOffers.length,
+  offers: alertOffers,
+};
+const alertsTarget = path.join(OUT_DIR, 'marches-alerts.json');
+fs.writeFileSync(alertsTarget, JSON.stringify(alertsPayload), 'utf8');
+
 console.log(JSON.stringify({
   ok: true,
   dir: OUT_DIR,
@@ -205,4 +255,6 @@ console.log(JSON.stringify({
   enriched,
   legacy: legacy.length,
   bytes: fs.statSync(target).size,
+  alerts: alertOffers.length,
+  alertsBytes: fs.statSync(alertsTarget).size,
 }));

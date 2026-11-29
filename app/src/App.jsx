@@ -346,6 +346,7 @@ const ICONS = {
   download: <path d="M12 4v11M7 11l5 5 5-5M5 20h14" />,
   eye: <><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></>,
   check: <path d="m5 12.5 4.5 4.5L19 7" />,
+  plus: <path d="M12 5v14M5 12h14" />,
   close: <path d="M6 6l12 12M18 6 6 18" />,
   plug: <path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4" />,
   scale: <><path d="M12 3v3M7 6l-3.2 6.4a3.2 3.2 0 0 0 6.4 0L7 6zM17 6l-3.2 6.4a3.2 3.2 0 0 0 6.4 0L17 6zM8.5 21h7M12 12v9" /></>,
@@ -1236,6 +1237,18 @@ async function setupNotifications() {
         lightColor: '#7C5CFF',
       });
     } catch {}
+    try {
+      await LocalNotifications.createChannel({
+        id: 'marches',
+        name: 'Alertes Marchés publics',
+        description: 'Nouvelles consultations filtrées par type, région et villes',
+        importance: 5,
+        visibility: 1,
+        vibration: true,
+        lights: true,
+        lightColor: '#FFB300',
+      });
+    } catch {}
   } catch {}
 }
 
@@ -1246,9 +1259,10 @@ async function notifyPhone(title, body, opts = {}) {
     const { LocalNotifications } = await import('@capacitor/local-notifications');
     const perm = await LocalNotifications.checkPermissions();
     if (perm.display !== 'granted') return false;
-    const smart = !!opts.smart;
-    // Canal dédié : l'utilisateur peut couper les alertes intelligentes sans
-    // couper les notifications générales, et l'icône est différente.
+    const marches = !!opts.marches;
+    const smart = !marches && !!opts.smart;
+    // Canaux dédiés : l'utilisateur peut couper une famille d'alertes sans
+    // couper les notifications générales, et chaque icône est différente.
     if (smart) {
       try {
         await LocalNotifications.createChannel({
@@ -1263,17 +1277,32 @@ async function notifyPhone(title, body, opts = {}) {
         });
       } catch {}
     }
+    if (marches) {
+      try {
+        await LocalNotifications.createChannel({
+          id: 'marches',
+          name: 'Alertes Marchés publics',
+          description: 'Nouvelles consultations filtrées par type, région et villes',
+          importance: 5,
+          visibility: 1,
+          vibration: true,
+          lights: true,
+          lightColor: '#FFB300',
+        });
+      } catch {}
+    }
     await LocalNotifications.schedule({
       notifications: [{
         id: Math.floor(Math.random() * 2000000000),
         title: String(title || 'ASSOULI AUTOX').slice(0, 64),
         body: String(body || 'Nouvelles offres disponibles').slice(0, 240),
-        channelId: smart ? 'smart' : 'updates',
-        smallIcon: smart ? 'ic_stat_smart' : 'ic_stat_autox',
+        channelId: marches ? 'marches' : smart ? 'smart' : 'updates',
+        smallIcon: marches ? 'ic_stat_marches' : smart ? 'ic_stat_smart' : 'ic_stat_autox',
         largeIcon: smart ? 'ic_notif_smart_large' : 'ic_notif_large',
-        iconColor: smart ? '#7C5CFF' : '#14E0B4',
+        iconColor: marches ? '#FFB300' : smart ? '#7C5CFF' : '#14E0B4',
         schedule: { at: new Date(Date.now() + 400) },
         autoCancel: true,
+        extra: opts.extra && typeof opts.extra === 'object' ? opts.extra : undefined,
       }],
     });
     return true;
@@ -1417,6 +1446,87 @@ function syncNativeSmartPrefs(prefs) {
 function pushSmartSeenNative(ids) {
   if (!Array.isArray(ids) || !ids.length) return;
   return nativeSmartCall('mergeSmartSeen', { ids: JSON.stringify(ids.map(String)) });
+}
+
+// ---- Alertes Marchés publics ----------------------------------------------
+// Même principe que les alertes intelligentes : préférences par compte dans
+// localStorage, copie des filtres au worker natif, historique « déjà vu »
+// fusionné avec celui du téléphone. Réservé aux comptes autorisés (mArchAllowed).
+const LS_MARCHES_ALERTS = 'mjh_marches_alerts_v1';
+
+function loadMarchesAlertStore() {
+  try {
+    const o = JSON.parse(localStorage.getItem(LS_MARCHES_ALERTS) || '{}');
+    return o && typeof o === 'object' && !Array.isArray(o) ? o : {};
+  } catch { return {}; }
+}
+
+function loadMarchesAlertPrefs(email) {
+  const k = avatarKey(email);
+  const p = (k && loadMarchesAlertStore()[k]) || {};
+  const scope = p.scope === 'regions' || p.scope === 'cities' ? p.scope : 'country';
+  return {
+    enabled: !!p.enabled,
+    scope,
+    regions: Array.isArray(p.regions) ? p.regions.filter(Boolean) : [],
+    cities: Array.isArray(p.cities) ? p.cities.filter(Boolean) : [],
+    types: Array.isArray(p.types) ? p.types.filter(Boolean) : [],
+    seen: Array.isArray(p.seen) ? p.seen.map(String) : [],
+    seeded: !!p.seeded,
+  };
+}
+
+function storeMarchesAlertPrefs(email, prefs) {
+  const k = avatarKey(email);
+  if (!k) return;
+  const all = loadMarchesAlertStore();
+  all[k] = prefs;
+  try { localStorage.setItem(LS_MARCHES_ALERTS, JSON.stringify(all)); } catch {}
+}
+
+function syncNativeMarchesPrefs(prefs) {
+  // Le worker garde son propre historique « vu » : on n'envoie que les filtres.
+  return nativeSmartCall('saveMarchesPrefs', {
+    prefs: JSON.stringify({
+      enabled: !!prefs.enabled,
+      allCountry: prefs.scope === 'country',
+      regions: prefs.scope === 'regions' ? (prefs.regions || []) : [],
+      cities: prefs.scope === 'cities' ? (prefs.cities || []) : [],
+      types: prefs.types || [],
+    }),
+  });
+}
+
+function pushMarchesSeenNative(ids) {
+  if (!Array.isArray(ids) || !ids.length) return;
+  return nativeSmartCall('mergeMarchesSeen', { ids: JSON.stringify(ids.map(String)) });
+}
+
+function marcheRegionOf(m) {
+  const list = m ? regionsOf(m.ville) : [];
+  return list[0] || '';
+}
+
+function marcheAlertMatches(m, p) {
+  if (!m || !p || !p.enabled) return false;
+  if (m.status === 'closed') return false;
+  const types = (p.types || []).map(normTxt).filter(Boolean);
+  if (types.length) {
+    const cat = normTxt(m.categorie);
+    const mode = normTxt(m.modePassation);
+    const ok = types.some((x) => cat === x || cat.includes(x) || x.includes(cat) || mode === x);
+    if (!ok) return false;
+  }
+  if (p.scope === 'country') return true;
+  if (p.scope === 'regions') {
+    const regions = (p.regions || []).map(normTxt).filter(Boolean);
+    if (!regions.length) return false;
+    return regions.includes(normTxt(marcheRegionOf(m)));
+  }
+  const cities = (p.cities || []).map(normTxt).filter(Boolean);
+  if (!cities.length) return false;
+  const ville = normTxt(m.ville);
+  return cities.some((x) => ville === x || ville.includes(x));
 }
 
 function jobTypeOf(j) {
@@ -1699,23 +1809,23 @@ function AuthScreen({ onAuthed, themePref, onThemeChange }) {
 
 // ---- Marchés : régions du Maroc + mots-clés ----
 const MREGIONS = [
-  ['Tanger-Tétouan-Al Hoceïma', ['tanger', 'tetouan', 'larache', 'hoceima', 'chefchaouen', 'ouezzane', 'mdiq', 'fnideq', 'assilah', 'asilah', 'ksar el kebir', 'ksar kebir']],
+  ['Tanger-Tétouan-Al Hoceïma', ['tanger', 'tetouan', 'larache', 'hoceima', 'chefchaouen', 'ouezzane', 'ouazzane', 'mdiq', 'fnideq', 'assilah', 'asilah', 'ksar el kebir', 'ksar kebir', 'fahs anjra', 'fahs bni makada', 'anjra']],
   ['Oriental', ['oujda', 'ouijda', 'nador', 'berkane', 'taourirt', 'jerada', 'figuig', 'guercif', 'driouch']],
-  ['Fès-Meknès', ['fes', 'meknes', 'taza', 'ifrane', 'boulemane', 'sefrou', 'taounate', 'hajeb', 'moulay yacoub']],
-  ['Rabat-Salé-Kénitra', ['rabat', 'sale', 'kenitra', 'skhirat', 'temara', 'tiflet', 'sidi kacem', 'sidi slimane', 'khemisset', 'khémisset']],
-  ['Béni Mellal-Khénifra', ['beni mellal', 'khouribga', 'fquih ben salah', 'khenifra', 'azilal']],
+  ['Fès-Meknès', ['fes', 'meknes', 'taza', 'ifrane', 'boulemane', 'sefrou', 'taounate', 'tanounate', 'hajeb', 'moulay yacoub']],
+  ['Rabat-Salé-Kénitra', ['rabat', 'sale', 'kenitra', 'skhirat', 'temara', 'tiflet', 'sidi kacem', 'sidi slimane', 'khemisset', 'khemissat']],
+  ['Béni Mellal-Khénifra', ['beni mellal', 'khouribga', 'fquih ben salah', 'fqih ben salah', 'khenifra', 'azilal']],
   ['Casablanca-Settat', ['casablanca', 'mohammedia', 'settat', 'berrechid', 'jadida', 'sidi bennour', 'nouaceur', 'mediouna', 'benslimane']],
-  ['Marrakech-Safi', ['marrakech', 'safi', 'essaouira', 'kelaa', 'chichaoua', 'haouz', 'rechidia', 'youssoufia']],
-  ['Souss-Massa', ['agadir', 'inezgane', 'taroudant', 'tiznit', 'chtouka', 'ait melloul', 'biougra']],
+  ['Marrakech-Safi', ['marrakech', 'safi', 'essaouira', 'kelaa', 'chichaoua', 'haouz', 'rechidia', 'rehamna', 'youssoufia']],
+  ['Souss-Massa', ['agadir', 'inezgane', 'taroudant', 'tiznit', 'chtouka', 'ait melloul', 'biougra', 'tata']],
   ['Drâa-Tafilalet', ['errachidia', 'ouarzazate', 'zagora', 'tinghir', 'midelt']],
-  ['Guelmim-Oued Noun', ['guelmim', 'tan-tan', 'tan tan', 'sidi ifni', 'assa']],
-  ['Laâyoune-Sakia El Hamra', ['laayoune', 'laâyoune', 'boujdour', 'tarfaya']],
-  ['Dakhla-Oued Ed-Dahab', ['dakhla', 'aousserd', 'oued eddahab']],
+  ['Guelmim-Oued Noun', ['guelmim', 'tan tan', 'sidi ifni', 'assa']],
+  ['Laâyoune-Sakia El Hamra', ['laayoune', 'boujdour', 'tarfaya', 'es semara', 'semara']],
+  ['Dakhla-Oued Ed-Dahab', ['dakhla', 'aousserd', 'oued ed dahab', 'oued eddahab']],
 ];
 function regionsOf(ville) {
-  const v = String(ville || '').toLowerCase();
-  if (!v.trim()) return [];
-  return MREGIONS.filter(([, keys]) => keys.some((k) => v.includes(k))).map(([r]) => r);
+  const v = normText(ville);
+  if (!v) return [];
+  return MREGIONS.filter(([, keys]) => keys.some((k) => v.includes(normText(k)))).map(([r]) => r);
 }
 // Taxonomie identique à scraper/src/marches-live.js — chaque mot-clé doit
 // ramener de nouvelles consultations. L'ordre sert à l'affichage des puces.
@@ -1836,6 +1946,14 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
   const smartRef = useRef(smart);
   const smartJobsRef = useRef(null);
   const smartLastSeenRef = useRef('');
+  // Alertes Marchés publics : filtres propres au compte connecté.
+  const [mAlert, setMAlert] = useState(() => loadMarchesAlertPrefs(session.email));
+  const [mAlertReady, setMAlertReady] = useState(false);
+  const mAlertRef = useRef(mAlert);
+  const mAlertMarchesRef = useRef(null);
+  const mAlertLastSeenRef = useRef('');
+  const [mAlertCity, setMAlertCity] = useState('');
+  const [pendingMarcheId, setPendingMarcheId] = useState('');
   const updateInfoRef = useRef(null);
   const updateAutoRef = useRef('');
   const updatingRef = useRef(false);
@@ -2381,6 +2499,84 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
       { smart: true }
     );
     showToast(ok ? 'Alerte intelligente envoyée' : 'Autorisez les notifications dans Android');
+  }
+
+  // ---- Alertes Marchés publics : activation, zone, type, test ----
+  function persistMAlert(next) {
+    mAlertRef.current = next;
+    setMAlert(next);
+    storeMarchesAlertPrefs(session.email, next);
+  }
+
+  function toggleMAlertEnabled() {
+    if (!mArchAllowed) { showToast('Accès Marchés publics requis'); return; }
+    const cur = mAlertRef.current;
+    const next = { ...cur, enabled: !cur.enabled };
+    if (next.enabled) {
+      // À l'activation, tout l'existant est marqué comme déjà vu : seules les
+      // consultations publiées ensuite déclencheront une alerte.
+      const ids = marches.map((m) => String(m.id || '')).filter(Boolean);
+      next.seen = Array.from(new Set([...next.seen, ...ids])).slice(-6000);
+      next.seeded = true;
+      pushMarchesSeenNative(next.seen);
+      showToast('Alertes Marchés activées');
+    } else {
+      showToast('Alertes Marchés désactivées');
+    }
+    persistMAlert(next);
+    syncNativeMarchesPrefs(next);
+  }
+
+  function setMAlertScope(scope) {
+    const next = { ...mAlertRef.current, scope };
+    persistMAlert(next);
+    syncNativeMarchesPrefs(next);
+  }
+
+  function toggleMAlertValue(field, value) {
+    const cur = mAlertRef.current;
+    const arr = Array.isArray(cur[field]) ? cur[field] : [];
+    const nextArr = arr.includes(value) ? arr.filter((v) => v !== value) : [...arr, value];
+    const next = { ...cur, [field]: nextArr };
+    persistMAlert(next);
+    syncNativeMarchesPrefs(next);
+  }
+
+  function addMAlertCity() {
+    const c = mAlertCity.trim();
+    if (!c) return;
+    const cur = mAlertRef.current;
+    if (!cur.cities.includes(c)) {
+      const next = { ...cur, scope: 'cities', cities: [...cur.cities, c] };
+      persistMAlert(next);
+      syncNativeMarchesPrefs(next);
+    }
+    setMAlertCity('');
+  }
+
+  function clearMAlertFilters() {
+    const next = { ...mAlertRef.current, scope: 'country', regions: [], cities: [], types: [] };
+    persistMAlert(next);
+    syncNativeMarchesPrefs(next);
+    showToast('Filtres Marchés réinitialisés');
+  }
+
+  async function testMAlertNotification() {
+    const sample = marches.find((m) => m.status !== 'closed') || marches[0];
+    const body = sample
+      ? `${sample.objet || 'Consultation'} — ${sample.ville || 'Maroc'}`
+      : 'Exemple de nouvelle consultation. Touchez pour ouvrir l’offre directement.';
+    const native = await nativeSmartCall('marchesTest', {
+      id: sample ? String(sample.id) : '',
+      body,
+    });
+    if (native && native.ok) { showToast('Alerte Marchés envoyée — touchez-la pour ouvrir l’offre'); return; }
+    await setupNotifications();
+    const ok = await notifyPhone('🏛️ Alerte Marchés publics', body, {
+      marches: true,
+      extra: sample ? { marcheId: String(sample.id) } : undefined,
+    });
+    showToast(ok ? 'Alerte Marchés envoyée — touchez-la pour ouvrir l’offre' : 'Autorisez les notifications dans Android');
   }
 
   async function openNotificationSettings() {
@@ -3169,6 +3365,147 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
     ? new Date(accessAt).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })
     : '';
 
+  // ---- Alertes Marchés : historique natif, synchronisation et détection ----
+  // Fusionne les identifiants déjà notifiés par le worker Android.
+  useEffect(() => {
+    let alive = true;
+    (async () => {
+      const res = await nativeSmartCall('getMarchesSeen');
+      if (!alive) return;
+      let ids = [];
+      try { ids = JSON.parse((res && res.ids) || '[]'); } catch {}
+      if (Array.isArray(ids) && ids.length) {
+        const p = loadMarchesAlertPrefs(session.email);
+        const merged = Array.from(new Set([...p.seen, ...ids.map(String)])).slice(-6000);
+        const next = { ...p, seen: merged, seeded: true };
+        mAlertRef.current = next;
+        setMAlert(next);
+        storeMarchesAlertPrefs(session.email, next);
+      }
+      setMAlertReady(true);
+    })();
+    return () => { alive = false; };
+  }, [session.email]);
+
+  const mAlertKey = `${mAlert.enabled}|${mAlert.scope}|${mAlert.regions.join(',')}|${mAlert.cities.join(',')}|${mAlert.types.join(',')}`;
+  useEffect(() => {
+    if (!mAlertReady) return;
+    if (!mArchAllowed) {
+      // Accès retiré (ou pas encore accordé) : on coupe les alertes natives.
+      syncNativeMarchesPrefs({ enabled: false, scope: 'country', regions: [], cities: [], types: [] });
+      return;
+    }
+    syncNativeMarchesPrefs(mAlertRef.current);
+  }, [mAlertKey, mAlertReady, mArchAllowed]);
+
+  // Déconnexion : le worker ne doit plus notifier pour ce compte.
+  useEffect(() => () => {
+    syncNativeMarchesPrefs({ enabled: false, scope: 'country', regions: [], cities: [], types: [] });
+  }, []);
+
+  // Chaque nouvelle consultation correspondant aux filtres déclenche une
+  // notification avec l'icône ambre et l'identifiant de l'offre. Le premier
+  // passage (ou l'activation) amorce l'historique sans notifier.
+  useEffect(() => {
+    if (!mAlertReady || !mArchAllowed || !marches.length) return;
+    if (mAlertMarchesRef.current === marches) return;
+    mAlertMarchesRef.current = marches;
+    const p = mAlertRef.current;
+    const ids = marches.map((m) => String(m.id || '')).filter(Boolean);
+    if (!ids.length) return;
+    const seenSet = new Set(p.seen);
+    const fresh = marches.filter((m) => m && m.id && !seenSet.has(String(m.id)));
+    const seedOnly = !p.seeded;
+    const merged = Array.from(new Set([...p.seen, ...ids])).slice(-6000);
+    const next = { ...p, seen: merged, seeded: true };
+    persistMAlert(next);
+    const seenKey = `${merged.length}:${merged[merged.length - 1] || ''}`;
+    if (mAlertLastSeenRef.current !== seenKey) {
+      mAlertLastSeenRef.current = seenKey;
+      pushMarchesSeenNative(merged);
+    }
+    if (seedOnly || !p.enabled || !fresh.length) return;
+    const matched = fresh.filter((m) => marcheAlertMatches(m, p));
+    if (!matched.length) return;
+    const direct = matched.slice(0, 5);
+    direct.forEach((m) => {
+      notifyPhone(
+        `🏛️ Nouveau marché • ${m.categorie || 'Marchés publics'}`,
+        `${m.objet || 'Nouvelle consultation'}${m.ville ? ' — ' + m.ville : ''}`,
+        { marches: true, extra: { marcheId: String(m.id) } }
+      );
+    });
+    if (matched.length > direct.length) {
+      const rest = matched.length - direct.length;
+      notifyPhone(
+        `🏛️ Marchés publics • ${rest} autre${rest > 1 ? 's' : ''}`,
+        'De nouvelles consultations correspondent à vos filtres.',
+        { marches: true }
+      );
+    }
+  }, [marches, mAlertReady, mArchAllowed, session.email]);
+
+  // Ouvre l'offre ciblée dès que le catalogue est disponible.
+  useEffect(() => {
+    if (!pendingMarcheId || !mArchAllowed) return;
+    const found = marches.find((m) => String(m.id) === String(pendingMarcheId));
+    if (found) {
+      setTab('marches');
+      setDetail({ type: 'marche', id: String(pendingMarcheId) });
+      setPendingMarcheId('');
+      return;
+    }
+    if (marches.length) {
+      setPendingMarcheId('');
+      showToast('Cette offre n’est plus disponible');
+    }
+  }, [pendingMarcheId, marches, mArchAllowed]);
+
+  // Récupère l'offre mémorisée par MainActivity lors d'un toucher de
+  // notification (démarrage à froid ou retour au premier plan).
+  useEffect(() => {
+    if (!mArchAllowed) return undefined;
+    let alive = true;
+    const consume = async () => {
+      const res = await nativeSmartCall('getPendingOpen');
+      if (!alive || !res) return;
+      const id = res.marcheId || '';
+      if (id) setPendingMarcheId(String(id));
+    };
+    consume();
+    const onOpen = () => consume();
+    window.addEventListener('mjh-open-marche', onOpen);
+    const onVis = () => { if (document.visibilityState === 'visible') consume(); };
+    document.addEventListener('visibilitychange', onVis);
+    return () => {
+      alive = false;
+      window.removeEventListener('mjh-open-marche', onOpen);
+      document.removeEventListener('visibilitychange', onVis);
+    };
+  }, [mArchAllowed]);
+
+  // Notifications programmées par la WebView : le toucher fournit l'extra
+  // « marcheId » via le plugin Capacitor.
+  useEffect(() => {
+    let remove = null;
+    let cancelled = false;
+    (async () => {
+      try {
+        const { Capacitor } = await import('@capacitor/core');
+        if (!Capacitor.isNativePlatform()) return;
+        const { LocalNotifications } = await import('@capacitor/local-notifications');
+        const h = await LocalNotifications.addListener('localNotificationActionPerformed', (action) => {
+          const extra = (action && action.notification && action.notification.extra) || {};
+          const id = extra.marcheId || '';
+          if (id) setPendingMarcheId(String(id));
+        });
+        if (cancelled) { try { h.remove(); } catch {} return; }
+        remove = () => { try { h.remove(); } catch {} };
+      } catch {}
+    })();
+    return () => { cancelled = true; if (remove) remove(); };
+  }, []);
+
   // Nouveautés détectées par le collecteur (premier passage) sur 24 h.
   const mNewIds = useMemo(() => {
     const cutoff = Date.now() - 86400000;
@@ -3262,6 +3599,17 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
     marches.forEach((o) => regionsOf(o.ville).forEach((r) => { m[r] = (m[r] || 0) + 1; }));
     return Object.entries(m).sort((a, b) => b[1] - a[1]);
   }, [marches]);
+
+  const mAlertSummary = useMemo(() => {
+    if (!mAlert.enabled) return '';
+    const zone = mAlert.scope === 'country'
+      ? 'tout le Maroc'
+      : mAlert.scope === 'regions'
+        ? (mAlert.regions.length ? mAlert.regions.join(', ') : 'aucune région sélectionnée')
+        : (mAlert.cities.length ? mAlert.cities.join(', ') : 'aucune ville sélectionnée');
+    const types = mAlert.types.length ? mAlert.types.join(', ') : 'tous les types';
+    return `Alertes : ${types} — ${zone}.`;
+  }, [mAlert]);
 
   function mDeadline(m) {
     if (!m.dateLimiteIso) return { label: 'Sans date', cls: 'b-muted', d: null };
@@ -3686,6 +4034,81 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
             </button>
           </div>
           <p className="m-band-hint">Touchez un indicateur pour filtrer la liste.</p>
+        </section>
+      )}
+
+      {tab === 'marches' && mArchAllowed && (
+        <section className="panel m-alert-panel" aria-label="Alertes Marchés publics">
+          <div className="section-header">
+            <h3><Icon n="bell" size={18} /> Alertes Marchés</h3>
+            <button
+              className={`smart-switch ${mAlert.enabled ? 'on' : ''}`}
+              onClick={toggleMAlertEnabled}
+              role="switch"
+              aria-checked={mAlert.enabled}
+              aria-label="Activer les alertes Marchés publics"
+            ><span /></button>
+          </div>
+          <p className="setup-note smart-note">Recevez chaque nouvelle consultation qui correspond à vos filtres, avec une <b>icône ambre</b> dédiée. Touchez la notification pour ouvrir l’offre directement dans l’application.</p>
+          {mAlert.enabled ? (
+            <>
+              <div className="smart-group">
+                <div className="smart-head"><b>Zone</b><span>{mAlert.scope === 'country' ? 'Tout le Maroc' : mAlert.scope === 'regions' ? `${mAlert.regions.length} région${mAlert.regions.length > 1 ? 's' : ''}` : `${mAlert.cities.length} ville${mAlert.cities.length > 1 ? 's' : ''}`}</span></div>
+                <div className="smart-chips m-scope-chips">
+                  <button className={mAlert.scope === 'country' ? 'on' : ''} onClick={() => setMAlertScope('country')}>Tout le Maroc</button>
+                  <button className={mAlert.scope === 'regions' ? 'on' : ''} onClick={() => setMAlertScope('regions')}>Par région</button>
+                  <button className={mAlert.scope === 'cities' ? 'on' : ''} onClick={() => setMAlertScope('cities')}>Par villes</button>
+                </div>
+              </div>
+              {mAlert.scope === 'regions' && (
+                <div className="smart-group">
+                  <div className="smart-head"><b>Régions</b><span>{mAlert.regions.length ? `${mAlert.regions.length} choisie${mAlert.regions.length > 1 ? 's' : ''}` : 'Aucune sélection'}</span></div>
+                  <div className="smart-chips">
+                    {MREGIONS.map(([r]) => (
+                      <button key={r} className={mAlert.regions.includes(r) ? 'on' : ''} onClick={() => toggleMAlertValue('regions', r)}>{r}</button>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {mAlert.scope === 'cities' && (
+                <div className="smart-group">
+                  <div className="smart-head"><b>Villes</b><span>{mAlert.cities.length ? `${mAlert.cities.length} choisie${mAlert.cities.length > 1 ? 's' : ''}` : 'Aucune sélection'}</span></div>
+                  <div className="smart-chips">
+                    {mVilles.map(([c, n]) => (
+                      <button key={c} className={mAlert.cities.includes(c) ? 'on' : ''} onClick={() => toggleMAlertValue('cities', c)}>{c}<small>{n}</small></button>
+                    ))}
+                    {mAlert.cities.filter((c) => !mVilles.some(([v]) => v === c)).map((c) => (
+                      <button key={c} className="on" onClick={() => toggleMAlertValue('cities', c)}>{c}<small>choisie</small></button>
+                    ))}
+                  </div>
+                  <div className="m-alert-city-add">
+                    <input
+                      value={mAlertCity}
+                      onChange={(e) => setMAlertCity(e.target.value)}
+                      placeholder="Ajouter une ville…"
+                      onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); addMAlertCity(); } }}
+                    />
+                    <button onClick={addMAlertCity}><Icon n="plus" size={16} />Ajouter</button>
+                  </div>
+                </div>
+              )}
+              <div className="smart-group">
+                <div className="smart-head"><b>Type de marché</b><span>{mAlert.types.length ? `${mAlert.types.length} choisi${mAlert.types.length > 1 ? 's' : ''}` : 'Tous les types'}</span></div>
+                <div className="smart-chips">
+                  {mCats.map(([c, n]) => (
+                    <button key={c} className={mAlert.types.includes(c) ? 'on' : ''} onClick={() => toggleMAlertValue('types', c)}>{c}<small>{n}</small></button>
+                  ))}
+                </div>
+              </div>
+              <div className="smart-summary"><Icon n="target" size={14} /><span>{mAlertSummary}</span></div>
+              <div className="smart-actions">
+                <button className="smart-test" onClick={testMAlertNotification}><Icon n="bell" size={16} />Tester l’alerte Marchés</button>
+                <button className="smart-reset" onClick={clearMAlertFilters}><Icon n="refresh" size={14} />Réinitialiser</button>
+              </div>
+            </>
+          ) : (
+            <p className="smart-off">Activez l’interrupteur pour choisir le type de marché, une ou plusieurs régions, des villes précises ou tout le Maroc.</p>
+          )}
         </section>
       )}
 

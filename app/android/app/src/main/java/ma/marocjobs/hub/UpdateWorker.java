@@ -50,11 +50,14 @@ public class UpdateWorker extends Worker {
 
     static final String ALERTS_URL = "https://raw.githubusercontent.com/portailmpublic-pixel/maroc-jobs-hub/master/app/public/alerts.json";
     static final String MARCHES_META_URL = "https://raw.githubusercontent.com/portailmpublic-pixel/maroc-jobs-hub/master/app/public/marches-meta.json";
+    static final String MARCHES_ALERTS_URL = "https://raw.githubusercontent.com/portailmpublic-pixel/maroc-jobs-hub/master/app/public/marches-alerts.json";
     static final String JOBS_URL = "https://raw.githubusercontent.com/portailmpublic-pixel/maroc-jobs-hub/master/app/public/jobs-smart.json";
     static final String CHANNEL_ID = "updates";
     static final String SMART_CHANNEL_ID = "smart";
+    static final String MARCHES_CHANNEL_ID = "marches";
     static final String WORK_NAME = "mjh-updates";
     static final String SMART_PREFS = "mjh_smart";
+    static final String MARCHES_PREFS = "mjh_marches_alerts";
 
     public UpdateWorker(@NonNull Context context, @NonNull WorkerParameters params) {
         super(context, params);
@@ -106,9 +109,11 @@ public class UpdateWorker extends Worker {
 
         // Marchés publics : petit fichier meta (pas les 2 Mo du catalogue).
         // « newestAt » ne change que lorsqu'une consultation inédite arrive.
+        String marchesNewestAt = "";
         try {
             JSONObject meta = new JSONObject(http(MARCHES_META_URL));
             String newestAt = meta.optString("newestAt", "");
+            marchesNewestAt = newestAt;
             int new24 = meta.optInt("new24h", 0);
             int open = meta.optInt("open", 0);
             SharedPreferences sp = ctx.getSharedPreferences("mjh_notify", Context.MODE_PRIVATE);
@@ -122,6 +127,11 @@ public class UpdateWorker extends Worker {
                 }
             }
             ok = true;
+        } catch (Exception ignored) {}
+
+        // Alertes Marchés ciblées : type / région / villes (accès admin requis).
+        try {
+            if (checkMarches(ctx, marchesNewestAt)) ok = true;
         } catch (Exception ignored) {}
 
         // Alertes intelligentes : uniquement si l'utilisateur les a activées.
@@ -173,6 +183,7 @@ public class UpdateWorker extends Worker {
             nm.createNotificationChannel(ch);
         } catch (Exception ignored) {}
         ensureSmartChannel(ctx);
+        ensureMarchesChannel(ctx);
     }
 
     static void ensureSmartChannel(Context ctx) {
@@ -190,6 +201,177 @@ public class UpdateWorker extends Worker {
             ch.setLockscreenVisibility(android.app.Notification.VISIBILITY_PUBLIC);
             nm.createNotificationChannel(ch);
         } catch (Exception ignored) {}
+    }
+
+    static void ensureMarchesChannel(Context ctx) {
+        try {
+            if (Build.VERSION.SDK_INT < 26) return;
+            NotificationManager nm = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
+            if (nm == null) return;
+            NotificationChannel ch = new NotificationChannel(
+                MARCHES_CHANNEL_ID, "Alertes Marchés publics", NotificationManager.IMPORTANCE_HIGH);
+            ch.setDescription("Nouvelles consultations filtrées par type, région et villes");
+            ch.enableVibration(true);
+            ch.enableLights(true);
+            ch.setLightColor(0xFFFFB300);
+            ch.setShowBadge(true);
+            ch.setLockscreenVisibility(android.app.Notification.VISIBILITY_PUBLIC);
+            nm.createNotificationChannel(ch);
+        } catch (Exception ignored) {}
+    }
+
+    /**
+     * Compare marches-alerts.json avec les identifiants déjà vus et notifie
+     * chaque nouvelle consultation qui correspond aux filtres enregistrés
+     * (type de marché, régions, villes ou tout le pays).
+     * Le premier passage amorce l'historique sans notifier.
+     */
+    private static boolean checkMarches(Context ctx, String marchesNewestAt) {
+        SharedPreferences sp = ctx.getSharedPreferences(MARCHES_PREFS, Context.MODE_PRIVATE);
+        String raw = sp.getString("prefs", "");
+        if (raw == null || raw.isEmpty()) return true;
+        JSONObject p;
+        try { p = new JSONObject(raw); } catch (Exception e) { return true; }
+        if (!p.optBoolean("enabled", false)) return true;
+
+        // « newestAt » ne change que lorsqu'une consultation inédite arrive :
+        // inutile de télécharger le fichier d'alertes à chaque cycle.
+        String lastAt = sp.getString("marchesAlertsAt", "");
+        if (marchesNewestAt != null && !marchesNewestAt.isEmpty() && marchesNewestAt.equals(lastAt)) {
+            return true;
+        }
+
+        HttpResult res;
+        try {
+            res = httpCached(MARCHES_ALERTS_URL, sp.getString("alertsEtag", ""));
+        } catch (Exception e) {
+            return false;
+        }
+        if (res.notModified) {
+            if (marchesNewestAt != null && !marchesNewestAt.isEmpty()) {
+                sp.edit().putString("marchesAlertsAt", marchesNewestAt).apply();
+            }
+            return true;
+        }
+        if (res.etag != null && !res.etag.isEmpty()) {
+            sp.edit().putString("alertsEtag", res.etag).apply();
+        }
+
+        JSONArray offers;
+        try {
+            String body = res.body == null ? "" : res.body.trim();
+            if (body.startsWith("[")) {
+                offers = new JSONArray(body);
+            } else {
+                JSONObject root = new JSONObject(body);
+                offers = root.optJSONArray("offers");
+            }
+        } catch (Exception e) {
+            return false;
+        }
+        if (offers == null) return true;
+        if (marchesNewestAt != null && !marchesNewestAt.isEmpty()) {
+            sp.edit().putString("marchesAlertsAt", marchesNewestAt).apply();
+        }
+
+        Set<String> seen = readSeen(sp);
+        boolean seeded = sp.getBoolean("seeded", false);
+        List<JSONObject> fresh = new ArrayList<>();
+        Set<String> current = new LinkedHashSet<>();
+        for (int i = 0; i < offers.length(); i++) {
+            JSONObject o = offers.optJSONObject(i);
+            if (o == null) continue;
+            String id = o.optString("id", "");
+            if (id.isEmpty()) continue;
+            current.add(id);
+            if (!seen.contains(id)) fresh.add(o);
+        }
+        saveSeen(sp, current);
+
+        if (!seeded) {
+            sp.edit().putBoolean("seeded", true).apply();
+            return true;
+        }
+        if (fresh.isEmpty()) return true;
+
+        JSONArray types = p.optJSONArray("types");
+        JSONArray regions = p.optJSONArray("regions");
+        JSONArray cities = p.optJSONArray("cities");
+        boolean allCountry = p.optBoolean("allCountry", true);
+
+        List<JSONObject> matched = new ArrayList<>();
+        for (JSONObject o : fresh) {
+            if (marcheMatches(o, types, regions, cities, allCountry)) matched.add(o);
+        }
+        if (matched.isEmpty()) return true;
+
+        // Une notification par consultation (jusqu'à 6) pour que chaque
+        // toucher ouvre directement l'offre concernée. Au-delà, un résumé.
+        int direct = Math.min(matched.size(), 6);
+        for (int i = 0; i < direct; i++) {
+            JSONObject o = matched.get(i);
+            String cat = o.optString("categorie", "Marché public");
+            String objet = o.optString("objet", "Nouvelle consultation");
+            String ville = o.optString("ville", "");
+            String text = objet + (ville.isEmpty() ? "" : " — " + ville);
+            if (text.length() > 240) text = text.substring(0, 237) + "...";
+            notifyMarcheNow(ctx, "🏛️ Nouveau marché • " + cat, text, o.optString("id", ""));
+        }
+        if (matched.size() > direct) {
+            notifyMarcheNow(
+                ctx,
+                "🏛️ Marchés publics • " + (matched.size() - direct) + " autre(s)",
+                "De nouvelles consultations correspondent à vos filtres.",
+                ""
+            );
+        }
+        return true;
+    }
+
+    /** Vrai si la consultation correspond au type et à la zone choisis. */
+    private static boolean marcheMatches(JSONObject o, JSONArray types, JSONArray regions,
+                                         JSONArray cities, boolean allCountry) {
+        if ("closed".equalsIgnoreCase(o.optString("status", ""))) return false;
+
+        if (types != null && types.length() > 0) {
+            String cat = norm(o.optString("categorie", ""));
+            String mode = norm(o.optString("modePassation", ""));
+            boolean ok = false;
+            for (int i = 0; i < types.length(); i++) {
+                String x = norm(types.optString(i, ""));
+                if (x.isEmpty()) continue;
+                if (cat.equals(x) || cat.contains(x) || x.contains(cat) || mode.equals(x)) {
+                    ok = true;
+                    break;
+                }
+            }
+            if (!ok) return false;
+        }
+
+        if (allCountry) return true;
+
+        String ville = norm(o.optString("ville", ""));
+        String region = norm(o.optString("region", ""));
+        boolean geo = false;
+
+        if (regions != null) {
+            for (int i = 0; i < regions.length(); i++) {
+                String x = norm(regions.optString(i, ""));
+                if (!x.isEmpty() && region.equals(x)) { geo = true; break; }
+            }
+        }
+        if (!geo && cities != null) {
+            for (int i = 0; i < cities.length(); i++) {
+                String x = norm(cities.optString(i, ""));
+                if (!x.isEmpty() && (ville.equals(x) || ville.contains(x))) { geo = true; break; }
+            }
+        }
+        // Aucun filtre géographique : tout le pays par défaut.
+        if (!geo && (regions == null || regions.length() == 0)
+            && (cities == null || cities.length() == 0)) {
+            geo = true;
+        }
+        return geo;
     }
 
     /**
@@ -470,6 +652,47 @@ public class UpdateWorker extends Worker {
                 .setContentIntent(pi);
 
             nm.notify(70000 + (int) (System.currentTimeMillis() % 1000), b.build());
+        } catch (Exception ignored) {}
+    }
+
+    /**
+     * Notification Marchés publics : icône ambre dédiée et lien direct vers
+     * l'offre. L'identifiant est transmis à MainActivity via l'extra
+     * « mjh_open_marche » puis stocké pour la WebView.
+     */
+    static void notifyMarcheNow(Context ctx, String title, String text, String marcheId) {
+        try {
+            ensureMarchesChannel(ctx);
+            NotificationManager nm = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
+            if (nm == null) return;
+
+            Intent intent = ctx.getPackageManager().getLaunchIntentForPackage(ctx.getPackageName());
+            if (intent == null) intent = new Intent();
+            intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+            String id = marcheId == null ? "" : marcheId.trim();
+            if (!id.isEmpty()) intent.putExtra("mjh_open_marche", id);
+
+            int flags = PendingIntent.FLAG_UPDATE_CURRENT;
+            if (Build.VERSION.SDK_INT >= 23) flags |= PendingIntent.FLAG_IMMUTABLE;
+            int req = id.isEmpty() ? 90001 : 90000 + (id.hashCode() & 0x7fffffff) % 90000;
+            PendingIntent pi = PendingIntent.getActivity(ctx, req, intent, flags);
+
+            NotificationCompat.Builder b = new NotificationCompat.Builder(ctx, MARCHES_CHANNEL_ID)
+                .setSmallIcon(R.drawable.ic_stat_marches)
+                .setLargeIcon(BitmapFactory.decodeResource(ctx.getResources(), R.drawable.ic_notif_large))
+                .setColor(0xFFFFB300)
+                .setContentTitle(title)
+                .setContentText(text)
+                .setStyle(new NotificationCompat.BigTextStyle().bigText(text))
+                .setPriority(NotificationCompat.PRIORITY_HIGH)
+                .setCategory(NotificationCompat.CATEGORY_RECOMMENDATION)
+                .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+                .setShowWhen(true)
+                .setWhen(System.currentTimeMillis())
+                .setAutoCancel(true)
+                .setContentIntent(pi);
+
+            nm.notify(req, b.build());
         } catch (Exception ignored) {}
     }
 }

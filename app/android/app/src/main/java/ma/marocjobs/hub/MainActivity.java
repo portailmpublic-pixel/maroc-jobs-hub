@@ -28,6 +28,38 @@ public class MainActivity extends BridgeActivity {
         UpdateWorker.schedule(this);
         askNotificationPermission();
         registerAccessReceiver();
+        captureMarcheIntent(getIntent());
+    }
+
+    /**
+     * Une notification Marchés transmet l'identifiant de l'offre dans l'extra
+     * « mjh_open_marche ». On le stocke pour la WebView (qui peut ne pas être
+     * encore prête) et on prévient l'interface si elle est déjà ouverte.
+     */
+    private void captureMarcheIntent(Intent intent) {
+        if (intent == null) return;
+        String id = intent.getStringExtra("mjh_open_marche");
+        if (id == null || id.trim().isEmpty()) return;
+        id = id.trim();
+        intent.removeExtra("mjh_open_marche");
+        getSharedPreferences("mjh_pending_open", Context.MODE_PRIVATE)
+            .edit().putString("marcheId", id).putLong("at", System.currentTimeMillis()).apply();
+        dispatchMarcheOpen();
+    }
+
+    private void dispatchMarcheOpen() {
+        if (bridge == null) return;
+        final WebView web = bridge.getWebView();
+        if (web == null) return;
+        web.post(() -> web.evaluateJavascript(
+            "window.dispatchEvent(new Event('mjh-open-marche'));", null));
+    }
+
+    @Override
+    public void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        captureMarcheIntent(intent);
     }
 
     /** Android 13+ : sans cette permission, aucune notification ne peut s'afficher. */
