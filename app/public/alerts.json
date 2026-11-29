@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-11-29T13:58:21.340Z",
+  "updatedAt": "2026-11-29T22:59:52.180Z",
   "phone": "212663369080",
-  "total": 2639,
+  "total": 2653,
   "alerts": [
+    {
+      "id": "n1795993192179",
+      "at": "2026-11-29T22:59:52.179Z",
+      "title": "+14 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 14 nouveauté(s) (cloud)\n💼 Acheteur(se) —  (Casablanca) ⏰2027-01-29\n💼 Merchandiser GMS à Ouarzazate —  (Ouarzazate)\n💼 Aide chauffeur permis C à Sale —  (Salé)\n💼 Aide livreur permis C à Casablanca —  (Casablanca)\n💼 Aide chauffeur permis C à Agadir —  (Agadir)\n💼 Merchandiser GMS à Marrakech —  (Marrakech)\n💼 Aide livreur permis C à Meknès —  (Meknès)\n💼 Pré vendeur détail à Casablanca —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Caissier - Toyota (2026-11-29)\n📊 Total suivi : 2653 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 14,
+        "concours": 0,
+        "total": 2653
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1795960701338",
       "at": "2026-11-29T13:58:21.338Z",
@@ -348,18 +360,6 @@
         "new": 6,
         "concours": 4,
         "total": 1978
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1794690471898",
-      "at": "2026-11-14T21:07:51.898Z",
-      "title": "+1190 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 1190 nouveauté(s) (cloud)\n💼 Techniciens en froid et climatisation —  (Casablanca)\n💼 Chargé des achats locaux —  (Casablanca)\n💼 TECHNICO COMMERCIAL —  (Casablanca)\n💼 Comptable confirmée —  (Casablanca)\n💼 Acheteur Confirmé/Responsable Achats -Électricité —  (Casablanca)\n💼 CHEF PÂTISSIER H/F —  (Casablanca)\n💼 Commercial(e) – basé à berrechid —  (Berrechid)\n💼 Décoration / Architecture d’intérieur —  (Casablanca)\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Responsable prospection (2026-11-14)\n- Ingénieur Commercial H/F (2026-11-14)\n- Chef de Produit / Product Manager (H/F) (2026-11-14)\n- Pilote convergence (H/F) (2026-11-14)\n- Ingénieur d'études transport (2026-11-14)\n📊 Total suivi : 1976 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 1190,
-        "concours": 4,
-        "total": 1976
       },
       "kind": "nouvelles-offres"
     }
