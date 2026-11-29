@@ -260,39 +260,36 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /FR 3 0 R /FB 4 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 3104 >>
+<< /Length 2671 >>
 stream
-BT /FB 20 Tf 56.0 778.0 Td (Concours - Corrigé 2026) Tj ET
-BT /FR 10 Tf 56.0 745.6 Td (\(Chef de pôle Digital et Intelligence Artificielle - Marrakech \(RH 178/2026) Tj ET
-BT /FR 10 Tf 56.0 731.4 Td (Organisme : Office de la Formation Professionnelle et de la Promotion du Travail |) Tj ET
-BT /FR 10 Tf 56.0 717.2 Td (Spécialité : \(Chef de pôle Digital et Intelligence Artificielle - Marrakech \(RH 178/2026) Tj ET
-BT /FR 10 Tf 56.0 703.0 Td (Domaine : Informatique / Développement | À consulter après avoir traité le Sujet 2026.) Tj ET
-0.6 0.65 0.9 RG 0.8 w 56 688.8 m 539 688.8 l S
-BT /FB 13 Tf 56.0 670.8 Td (CORRIGÉ QCM - bonnes réponses) Tj ET
-BT /FR 9.5 Tf 72.0 650.3 Td (Q1. B. traduire un nom de domaine en adresse IP -- DNS = annuaire \(ex : domaine ->) Tj ET
-BT /FR 9.5 Tf 72.0 636.8 Td (93.184.216.34\).) Tj ET
-BT /FR 9.5 Tf 72.0 623.4 Td (Q2. B. unique et non nulle -- Unicite + NOT NULL = identifiant fiable de la ligne.) Tj ET
-BT /FR 9.5 Tf 72.0 609.9 Td (Q3. C. PostgreSQL -- PostgreSQL = tables + SQL + ACID.) Tj ET
-BT /FR 9.5 Tf 72.0 596.4 Td (Q4. B. du tri fusion \(merge sort\) -- Le tri fusion divise \(log n\) puis fusionne \(n\).) Tj ET
-BT /FR 9.5 Tf 72.0 582.9 Td (Q5. B. git commit -- commit = photo locale ; push = envoi distant.) Tj ET
-BT /FR 9.5 Tf 72.0 569.4 Td (Q6. A. 3 copies, 2 supports différents, 1 hors site -- Règle de résilience contre panne +) Tj ET
-BT /FR 9.5 Tf 72.0 555.9 Td (rançongiciel.) Tj ET
-BT /FR 9.5 Tf 72.0 542.4 Td (Q7. B. TLS/SSL -- TLS chiffre la communication HTTP \(port 443\).) Tj ET
-BT /FR 9.5 Tf 72.0 528.9 Td (Q8. B. le TDD -- Test-Driven Development : test rouge, vert, refactor.) Tj ET
-BT /FR 9.5 Tf 72.0 515.4 Td (Q9. C. SELECT DISTINCT -- DISTINCT élimine les lignes en double du résultat.) Tj ET
-BT /FR 9.5 Tf 72.0 501.9 Td (Q10. B. 32 bits -- 4 octets = 32 bits \(ex : 192.168.1.1\).) Tj ET
-BT /FB 11 Tf 56.0 476.5 Td (Éléments de corrigé \(cours + cas\) :) Tj ET
-BT /FR 10 Tf 66.0 460.8 Td (- C1 : définir les notions clés, citer le cadre \(loi/texte ou référence technique\), donner 1) Tj ET
-BT /FR 10 Tf 66.0 446.6 Td (exemple marocain.) Tj ET
-BT /FR 10 Tf 66.0 432.4 Td (- C2 : structurer en 3 temps \(constat / méthode / résultat\) avec chiffres ou délais.) Tj ET
-BT /FR 10 Tf 66.0 418.2 Td (- C3 : proposer un plan d'action concret, nommer les acteurs et les indicateurs de suivi.) Tj ET
-BT /FR 10 Tf 66.0 404.0 Td (- Cas : noter la démarche \(diagnostic, solution, planning, contrôle\) autant que le résultat) Tj ET
-BT /FR 10 Tf 66.0 389.8 Td (final.) Tj ET
-BT /FB 11 Tf 56.0 363.6 Td (Conseils méthode :) Tj ET
-BT /FR 10 Tf 66.0 348.0 Td (- Lisez tout le sujet en 5 minutes puis commencez par ce que vous maîtrisez.) Tj ET
-BT /FR 10 Tf 66.0 333.8 Td (- QCM : éliminez 2 options avant de trancher ; ne laissez aucune case vide.) Tj ET
-BT /FR 10 Tf 66.0 319.6 Td (- Rédaction : phrases courtes, vocabulaire du domaine, conclusion en 2 lignes.) Tj ET
-BT /FR 10 Tf 66.0 305.4 Td (- Refaites ce dossier à J-7 puis à J-1 pour ancrer les réflexes.) Tj ET
+BT /FB 20 Tf 56.0 778.0 Td (Concours - Corrigé 2024) Tj ET
+BT /FR 10 Tf 56.0 745.6 Td (Architecte) Tj ET
+BT /FR 10 Tf 56.0 731.4 Td (Organisme : Agence urbaine d'Oued Eddahab Aouserd | Spécialité : Architecte) Tj ET
+BT /FR 10 Tf 56.0 717.2 Td (Domaine : Culture générale + logique | À consulter après avoir traité le Sujet 2024.) Tj ET
+0.6 0.65 0.9 RG 0.8 w 56 703.0 m 539 703.0 l S
+BT /FB 13 Tf 56.0 685.0 Td (CORRIGÉ QCM - bonnes réponses) Tj ET
+BT /FR 9.5 Tf 72.0 664.5 Td (Q1. B. 3 jours -- Proportionnalite inverse : double effectif = moitié du temps.) Tj ET
+BT /FR 9.5 Tf 72.0 651.0 Td (Q2. B. deux chambres -- Chambre des représentants + Chambre des conseillers.) Tj ET
+BT /FR 9.5 Tf 72.0 637.6 Td (Q3. B. Bank Al-Maghrib -- Banque centrale = politique monétaire.) Tj ET
+BT /FR 9.5 Tf 72.0 624.1 Td (Q4. B. convaincre -- Thèse + arguments + exemples.) Tj ET
+BT /FR 9.5 Tf 72.0 610.6 Td (Q5. B. le mérite et l'égalité d'accès -- Concours = mérite, transparence.) Tj ET
+BT /FR 9.5 Tf 72.0 597.1 Td (Q6. B. 30 -- Écarts +4, +6, +8, +10 -> 30.) Tj ET
+BT /FR 9.5 Tf 72.0 583.6 Td (Q7. A. 2015 -- Regionalisation avancée : 12 régions.) Tj ET
+BT /FR 9.5 Tf 72.0 570.1 Td (Q8. B. 1 cm = 1 km -- 1 cm carte = 100 000 cm terrain = 1 km.) Tj ET
+BT /FR 9.5 Tf 72.0 556.6 Td (Q9. B. 2011 -- Referendum du 1er juillet 2011.) Tj ET
+BT /FR 9.5 Tf 72.0 543.1 Td (Q10. B. l'éducation -- Droits : education, sante, expression...) Tj ET
+BT /FB 11 Tf 56.0 517.6 Td (Éléments de corrigé \(cours + cas\) :) Tj ET
+BT /FR 10 Tf 66.0 502.0 Td (- C1 : définir les notions clés, citer le cadre \(loi/texte ou référence technique\), donner 1) Tj ET
+BT /FR 10 Tf 66.0 487.8 Td (exemple marocain.) Tj ET
+BT /FR 10 Tf 66.0 473.6 Td (- C2 : structurer en 3 temps \(constat / méthode / résultat\) avec chiffres ou délais.) Tj ET
+BT /FR 10 Tf 66.0 459.4 Td (- C3 : proposer un plan d'action concret, nommer les acteurs et les indicateurs de suivi.) Tj ET
+BT /FR 10 Tf 66.0 445.2 Td (- Cas : noter la démarche \(diagnostic, solution, planning, contrôle\) autant que le résultat) Tj ET
+BT /FR 10 Tf 66.0 431.0 Td (final.) Tj ET
+BT /FB 11 Tf 56.0 404.8 Td (Conseils méthode :) Tj ET
+BT /FR 10 Tf 66.0 389.2 Td (- Lisez tout le sujet en 5 minutes puis commencez par ce que vous maîtrisez.) Tj ET
+BT /FR 10 Tf 66.0 375.0 Td (- QCM : éliminez 2 options avant de trancher ; ne laissez aucune case vide.) Tj ET
+BT /FR 10 Tf 66.0 360.8 Td (- Rédaction : phrases courtes, vocabulaire du domaine, conclusion en 2 lignes.) Tj ET
+BT /FR 10 Tf 66.0 346.6 Td (- Refaites ce dossier à J-7 puis à J-1 pour ancrer les réflexes.) Tj ET
 BT /FR 8 Tf 56.0 32 Td (Page 1/1 - Maroc Jobs Hub - Dossier d'entrainement) Tj ET
 endstream
 endobj
@@ -309,5 +306,5 @@ xref
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-6706
+6273
 %%EOF

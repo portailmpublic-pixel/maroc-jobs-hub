@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1795960701338",
+    "at": "2026-11-29T13:58:21.338Z",
+    "kind": "nouvelles-offres",
+    "title": "+4 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 4 nouveauté(s) (cloud)\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Architecte — Agence urbaine d'Oued Eddahab Aouserd (Maroc) ⏰2026-11-30\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Caissier - Toyota (2026-11-29)\n📊 Total suivi : 2639 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 4,
+      "concours": 4,
+      "total": 2639
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1795905666784",
     "at": "2026-11-28T22:41:06.784Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 18,
       "concours": 0,
       "total": 1531
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1793796483704",
-    "at": "2026-11-04T12:48:03.704Z",
-    "kind": "nouvelles-offres",
-    "title": "+27 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Cost Controller (PEC) – Vie Série — ALTEN Maroc (Rabat) ⏰2027-01-04\n💼 Directeur Financier (H/F) —  (Casablanca) ⏰2027-01-04\n💼 Agent de sécurité —  (Casablanca) ⏰2027-01-04\n💼 Commercial(e) Terrain — Meski Invest - Riva Industries (Fès) ⏰2027-01-04\n💼 Chargé(e) de paie — Domino HR Morocco (Casablanca) ⏰2027-01-04\n💼 Archiviste — Groupe Smeia (Casablanca) ⏰2027-01-04\n💼 Assistante de Direction —  (Rabat) ⏰2027-01-04\n💼 Technico Commercial — Manpower Agences (Agadir) ⏰2027-01-04\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Concours — Ingénieur d'Etat 1er grade à la Présidence de l’UIZ spécialité Architecture (2026-11-04)\n- Concours — Administrateur 2ème grade à la Présidence de l’UIZ spécialité Entrepreneuriat (2026-11-04)\n- Concours — Administrateur 2ème grade à la Présidence de l’UIZ spécialité Biotechnologie et sciences de la santé (2026-11-04)\n- Concours — Administrateur 3ème grade à la FMP Agadir spécialité Informatique (2026-11-04)\n- Concours — Ingénieur d'Etat (2026-11-04)\n📊 Total suivi : 1513 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 27,
-      "concours": 4,
-      "total": 1513
     },
     "trigger": "cloud"
   }
