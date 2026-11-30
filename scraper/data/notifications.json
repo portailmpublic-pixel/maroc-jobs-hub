@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1796056611102",
+    "at": "2026-11-30T16:36:51.102Z",
+    "kind": "nouvelles-offres",
+    "title": "+51 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 51 nouveauté(s) (cloud)\n💼 Network & Operations Specialist — Hyundai (Global Engines) (Casablanca) ⏰2027-01-30\n💼 Conseiller Commercial (H/F) — Manpower Agences (Secteur immobilier) ⏰2027-01-27\n💼 It Security Specialist — Hyundai (Global Engines) (Casablanca) ⏰2027-01-30\n💼 Responsable Animation Réseau- CAC Finances (H/F) — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-30\n💼 Expert Économiste du Développement (H/F) — Haut Commissariat au Plan (HCP) (Rabat) ⏰2026-12-01\n💼 Expert – Économiste du Travail et de l'Emploi — Haut Commissariat au Plan (HCP) (Rabat) ⏰2026-12-01\n💼 Responsable Magasin — Groupe Label'Vie - Carrefour (Tout le Maroc) ⏰2027-01-30\n💼 QA Automation Back-End — Karate DSL — ALTEN Maroc (Rabat) ⏰2027-01-30\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Contrôleur(se) de gestion (F/H) (2026-11-30)\n- Key Account Manager (2026-11-30)\n- Assistant Administratif et Financier (2026-11-30)\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-30)\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-30)\n📊 Total suivi : 2700 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 51,
+      "concours": 4,
+      "total": 2700
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1795993192179",
     "at": "2026-11-29T22:59:52.179Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 26,
       "concours": 1,
       "total": 1589
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1793883437038",
-    "at": "2026-11-05T12:57:17.038Z",
-    "kind": "nouvelles-offres",
-    "title": "+37 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 37 nouveauté(s) (cloud)\n💼 Stagiaire RH — Cnexia (Rabat) ⏰2027-01-05\n💼 Chargé de portefeuille (H/F) — Fondation Arrawaj (Casablanca) ⏰2027-01-05\n💼 Cadre Commercial — Atlas Nord Hydrocarbures (Casablanca) ⏰2027-01-05\n💼 Technicien Logistique — ALTEN Maroc (Tétouan) ⏰2027-01-05\n💼 Senior Business Developer – IT & Digital services —  (Casablanca) ⏰2027-01-05\n💼 Dessinateur(trice)-Projeteur(se) (H/F) — McDonald's Maroc (Casablanca) ⏰2027-01-05\n💼 Chargé – Sécurité & Gestion des Infrastructures et Parc Informatique et Télécom — Société de Développement des Services Publics de distribution (Rabat) ⏰2027-01-05\n💼 Assistante Achats — KITEA Group (Casablanca) ⏰2027-01-05\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Concours — Ingénieur d’Etat en topographie (2026-11-05)\n- Concours — Un Cadre au Département Territorial de Guelmim, relevant de la Direction de Développement des Zones de l'Arganier (DDZA) de l’ANDZOA) (2026-11-05)\n- Concours — Quatre (4) cadres, spécialité Génie Civil ou Génie Rural, au sein de la Direction du Développement des Zones de l’Arganier de l’ANDZOA (2026-11-05)\n- Concours — Ingénieur d'Etat 1er grade - echelle 11 (2026-11-05)\n- Concours — Ingénieur d'Etat 1er grade - echelle 11 (2026-11-05)\n📊 Total suivi : 1563 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 37,
-      "concours": 4,
-      "total": 1563
     },
     "trigger": "cloud"
   }

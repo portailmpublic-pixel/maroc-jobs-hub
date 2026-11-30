@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-11-29T22:59:52.180Z",
+  "updatedAt": "2026-11-30T16:36:51.104Z",
   "phone": "212663369080",
-  "total": 2653,
+  "total": 2700,
   "alerts": [
+    {
+      "id": "n1796056611102",
+      "at": "2026-11-30T16:36:51.102Z",
+      "title": "+51 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 51 nouveauté(s) (cloud)\n💼 Network & Operations Specialist — Hyundai (Global Engines) (Casablanca) ⏰2027-01-30\n💼 Conseiller Commercial (H/F) — Manpower Agences (Secteur immobilier) ⏰2027-01-27\n💼 It Security Specialist — Hyundai (Global Engines) (Casablanca) ⏰2027-01-30\n💼 Responsable Animation Réseau- CAC Finances (H/F) — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-30\n💼 Expert Économiste du Développement (H/F) — Haut Commissariat au Plan (HCP) (Rabat) ⏰2026-12-01\n💼 Expert – Économiste du Travail et de l'Emploi — Haut Commissariat au Plan (HCP) (Rabat) ⏰2026-12-01\n💼 Responsable Magasin — Groupe Label'Vie - Carrefour (Tout le Maroc) ⏰2027-01-30\n💼 QA Automation Back-End — Karate DSL — ALTEN Maroc (Rabat) ⏰2027-01-30\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Contrôleur(se) de gestion (F/H) (2026-11-30)\n- Key Account Manager (2026-11-30)\n- Assistant Administratif et Financier (2026-11-30)\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-30)\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-30)\n📊 Total suivi : 2700 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 51,
+        "concours": 4,
+        "total": 2700
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1795993192179",
       "at": "2026-11-29T22:59:52.179Z",
@@ -348,18 +360,6 @@
         "new": 1194,
         "concours": 0,
         "total": 1992
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1794745891143",
-      "at": "2026-11-15T12:31:31.143Z",
-      "title": "+6 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 6 nouveauté(s) (cloud)\n🏛️ Concours — Maitre de conférence à la ESEF Agadir spécialité Instrumentation et traitement de l'information — Université Ibn Zohr - Agadir (Agadir) ⏰2026-11-16\n🏛️ Concours — Maitre de conférence à l’ENCG Dakhla spécialité Droit privé — Université Ibn Zohr - Agadir (Dakhla) ⏰2026-11-16\n🏛️ Concours — Maitre de conférence à l’ENCG Dakhla spécialité Entrepreneuriat — Université Ibn Zohr - Agadir (Dakhla) ⏰2026-11-16\n🏛️ Concours — Maitre de conférence à l’ENCG Dakhla spécialité Gestion — Université Ibn Zohr - Agadir (Dakhla) ⏰2026-11-16\n💼 COMMERCIAL SPÉCIALISÉ EN PROSPECTION DE FREElANCES —  (Rabat)\n💼 Chauffeur Transport Personnel - Casablanca Permis —  (Casablanca)\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Administrateur des Ventes (H/F) (2026-11-15)\n- Responsable de la Vie Étudiante (H/F) H/F (2026-11-15)\n- CHARGE(E) COORDINATION LOGISTIQUE (SKHIRATE) (2026-11-15)\n- Concours — Responsables et Responsables séniors (2026-11-15)\n- Concours — maître de conférences à l'ENS (2026-11-15)\n📊 Total suivi : 1978 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 6,
-        "concours": 4,
-        "total": 1978
       },
       "kind": "nouvelles-offres"
     }
