@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-11-30T16:36:51.104Z",
+  "updatedAt": "2026-12-01T07:31:41.795Z",
   "phone": "212663369080",
-  "total": 2700,
+  "total": 2720,
   "alerts": [
+    {
+      "id": "n1796110301794",
+      "at": "2026-12-01T07:31:41.794Z",
+      "title": "+24 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 24 nouveauté(s) (cloud)\n💼 Chargé(e) Administratif(ve) RH - Talent & Development Delivery — PwC (Casablanca) ⏰2027-01-30\n💼 Commercial — OCS Group (Casablanca) ⏰2027-01-30\n💼 Conseiller(ère) Commercial(e) en PRDV — Marketing Call Center (Rabat) ⏰2027-01-30\n💼 Agent Pharmacie — AKDITAL (Salé) ⏰2027-01-30\n💼 Key Account Manager — Inyad (Casablanca) ⏰2027-01-30\n💼 Dévelppeur/Intégrateur Dynatrace — DXC - CDG (Rabat) ⏰2027-01-30\n💼 Conseiller clientèle (H/F) - Tanger — Attijariwafa bank (Tanger) ⏰2027-01-30\n💼 Conseiller clientèle (H/F) - Tétouan / Oued Laou — Attijariwafa bank (Tétouan) ⏰2027-01-30\n⏰ Deadlines ≤ 3j :\n- Acheteur IT Senior (2026-12-01)\n- Gérant Magasin -CARREFOUR EXPRESS (2026-12-01)\n- Developpeur Java fullstack (2026-12-01)\n- Devops Engineer (H/F) (2026-12-01)\n- Responsable Import (2026-12-01)\n📊 Total suivi : 2720 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 24,
+        "concours": 0,
+        "total": 2720
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796056611102",
       "at": "2026-11-30T16:36:51.102Z",
@@ -348,18 +360,6 @@
         "new": 31,
         "concours": 4,
         "total": 2019
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1794778182613",
-      "at": "2026-11-15T21:29:42.613Z",
-      "title": "+1194 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 1194 nouveauté(s) (cloud)\n💼 Techniciens en froid et climatisation —  (Casablanca)\n💼 Chargé des achats locaux —  (Casablanca)\n💼 TECHNICO COMMERCIAL —  (Casablanca)\n💼 Comptable confirmée —  (Casablanca)\n💼 Acheteur Confirmé/Responsable Achats -Électricité —  (Casablanca)\n💼 CHEF PÂTISSIER H/F —  (Casablanca)\n💼 Commercial(e) – basé à berrechid —  (Berrechid)\n💼 Décoration / Architecture d’intérieur —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Administrateur des Ventes (H/F) (2026-11-15)\n- Responsable de la Vie Étudiante (H/F) H/F (2026-11-15)\n- CHARGE(E) COORDINATION LOGISTIQUE (SKHIRATE) (2026-11-15)\n- Concours — Responsables et Responsables séniors (2026-11-15)\n- Concours — maître de conférences à l'ENS (2026-11-15)\n📊 Total suivi : 1992 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 1194,
-        "concours": 0,
-        "total": 1992
       },
       "kind": "nouvelles-offres"
     }
