@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-01T07:31:41.795Z",
+  "updatedAt": "2026-12-02T14:19:41.008Z",
   "phone": "212663369080",
-  "total": 2720,
+  "total": 2757,
   "alerts": [
+    {
+      "id": "n1796221181007",
+      "at": "2026-12-02T14:19:41.007Z",
+      "title": "+41 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 41 nouveauté(s) (cloud)\n💼 Graphic Designer — Flormar (Casablanca) ⏰2027-02-02\n💼 Chargé(e) de Trade Marketing (H/F) — Sorec (Rabat) ⏰2027-02-02\n💼 Rabat – vendeur(se) assurance auto & habitation — ADM Value (Cdi + Primes Déplafonnées) ⏰2027-02-02\n💼 Rabat – devenez héros du quotidien : rejoignez nos téléconseillers humanitaires ! — ADM Value (Rabat) ⏰2027-02-02\n💼 vous avez de l'expérience en assurance foundever recrute site casanearshore — Foundever (ex Sitel Group) (Casablanca) ⏰2027-02-02\n💼 Senior Function Safety Designer — ALTEN Maroc (Rabat) ⏰2027-02-02\n💼 Stages PFE (Rabat/Casablanca) — Orange Business (Rabat) ⏰2027-02-02\n💼 Acheteuse confirmée - CDI — ENI GROUP (Casablanca) ⏰2027-02-02\n⏰ Deadlines ≤ 3j :\n- Vehicle functional manager (2026-12-02)\n- PROFILS LOGISTIQUES H/F (2026-12-02)\n- Software Engineer.NET – Cloud & Microservices (2026-12-02)\n- Software Engineer.NET – Cloud & Microservices (2026-12-02)\n- Assistante Commerciale Administrative (2026-12-02)\n📊 Total suivi : 2757 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 41,
+        "concours": 0,
+        "total": 2757
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796110301794",
       "at": "2026-12-01T07:31:41.794Z",
@@ -348,18 +360,6 @@
         "new": 18,
         "concours": 4,
         "total": 2032
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1794835378740",
-      "at": "2026-11-16T13:22:58.740Z",
-      "title": "+31 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 31 nouveauté(s) (cloud)\n💼 Chargé(e) d’Accueil – Opportunité à NADOR — Saham Bank (Nador et région) ⏰2027-01-16\n💼 Chargé(e) d’Accueil – Opportunité à Kasba Tadla, Fkih Ben Salah & Beni mellal — Saham Bank (Kasba Tadla, Fkih Ben Salah & Beni mellal et région) ⏰2027-01-16\n💼 Chargé(e) d’Accueil – Opportunité à El Jadida et région — Saham Bank (El Jadida et région) ⏰2027-01-16\n💼 Manager Assurances (H/F) — CRIT (Casablanca) ⏰2027-01-16\n💼 HR Intern (PFE Internship) — AXA GBS Morocco (Rabat) ⏰2027-01-16\n💼 Stagiaire PFE -Manager de rayon- — Groupe Label'Vie - Carrefour (Tout le Maroc) ⏰2027-01-16\n💼 Agent Pompiste — Distrans Express Maroc (Casablanca) ⏰2027-01-05\n💼 Chargé(e) Des Ressources Humaines (RH) — Distrans Express Maroc (Casablanca) ⏰2027-01-03\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Approvisionneur - Contrat Projet (2026-11-16)\n- Chargé de marketing digital H/F (2026-11-16)\n- Data Scientist / Ingénieur IA confirmé (2026-11-16)\n- Team Manager Bilingue Franco-Anglophone (2026-11-16)\n- Concours — Maitre de conférence à la ESEF Agadir spécialité Instrumentation et traitement de l'information (2026-11-16)\n📊 Total suivi : 2019 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 31,
-        "concours": 4,
-        "total": 2019
       },
       "kind": "nouvelles-offres"
     }
