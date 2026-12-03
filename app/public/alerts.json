@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-02T14:19:41.008Z",
+  "updatedAt": "2026-12-03T18:38:44.423Z",
   "phone": "212663369080",
-  "total": 2757,
+  "total": 2798,
   "alerts": [
+    {
+      "id": "n1796323124421",
+      "at": "2026-12-03T18:38:44.421Z",
+      "title": "+41 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 41 nouveauté(s) (cloud)\n💼 Tech CIAM/SSO/FED (H/F) — AFD.Tech (Rabat) ⏰2027-02-03\n💼 Responsable Paie & Gestionnaire de Paie Senior (H/F) – Casablanca — Moore Casablanca (Casablanca) ⏰2027-02-03\n💼 Tech Lead Forgerock (H/F) — AFD.Tech (Rabat) ⏰2027-02-03\n💼 Release Manager Copado — Capgemini (Casablanca) ⏰2026-12-20\n💼 Chargé d’assistance — AXA Services Maroc (Rabat) ⏰2027-02-03\n💼 Consultant Manager SAP FI/CO S/4HANA Public Cloud — BearingPoint (Casablanca) ⏰2027-02-03\n💼 Développeur ServiceNow certifié CSA — Capgemini (Casablanca) ⏰2027-02-03\n💼 Sales Manager en équipements échographie — Locamed (Rabat) ⏰2027-02-03\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n📊 Total suivi : 2798 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 41,
+        "concours": 0,
+        "total": 2798
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796221181007",
       "at": "2026-12-02T14:19:41.007Z",
@@ -348,18 +360,6 @@
         "new": 28,
         "concours": 0,
         "total": 2060
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1794876034672",
-      "at": "2026-11-17T00:40:34.672Z",
-      "title": "+18 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 18 nouveauté(s) (cloud)\n💼 Responsable Comptabilité Groupe (H/F) —  (Casablanca) ⏰2027-01-16\n💼 Directeur Administratif et Financier Groupe (H/F) —  (Casablanca) ⏰2027-01-16\n💼 Technico commercial pièces de rechange et accessoiresH/F — Blue Box (Casablanca) ⏰2027-01-16\n💼 Commercial(e) Assurance Emprunteur (H/F) — CRIT (Casablanca) ⏰2027-01-16\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-16\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-16\n💼 Responsable Groupe d'Agence (H/F) — Fondation Arrawaj (Agadir) ⏰2027-01-16\n💼 COMMERCIAL(E) TERRAIN — Flormar (Casablanca) ⏰2027-01-16\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chargé d'Appui Commercial (H/F) (2026-11-17)\n- Gestionnaire Clientèle (H/F) - Tanger (2026-11-17)\n- Concours — Architecte Solutions Sécurité (2026-11-17)\n- Concours — Ingénieur Support et Exploitation IT (2026-11-17)\n- Concours — Administrateur 2ème grade - echelle 11 (2026-11-17)\n📊 Total suivi : 2032 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 18,
-        "concours": 4,
-        "total": 2032
       },
       "kind": "nouvelles-offres"
     }
