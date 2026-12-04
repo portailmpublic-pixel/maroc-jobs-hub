@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-04T13:59:25.029Z",
+  "updatedAt": "2026-12-04T23:39:44.455Z",
   "phone": "212663369080",
-  "total": 2824,
+  "total": 2851,
   "alerts": [
+    {
+      "id": "n1796427584454",
+      "at": "2026-12-04T23:39:44.454Z",
+      "title": "+27 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Chargé(e) de Trésorerie — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-02-04\n💼 Ingénieur Qualité Pharma — Capgemini Engineering (Casablanca) ⏰2027-02-04\n💼 vendeur — Ms Smart Electro (Casablanca) ⏰2027-02-04\n💼 vendeur — Ms Smart Electro (Rabat) ⏰2027-02-04\n💼 Conseiller Commercial DENZA — Auto Nejma Maroc S.A. (Rabat) ⏰2027-02-04\n💼 Administrateur Systèmes et Réseaux (H/F) —  (Mohammédia) ⏰2027-02-04\n💼 Responsable Planification & Ordonnancement — ENI GROUP (Aïn Harrouda) ⏰2027-02-04\n💼 Chef d'équipe d'injection Plastique — ENI GROUP (Aïn Harrouda) ⏰2027-02-04\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2851 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 27,
+        "concours": 0,
+        "total": 2851
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796392765027",
       "at": "2026-12-04T13:59:25.027Z",
@@ -348,18 +360,6 @@
         "new": 31,
         "concours": 4,
         "total": 2113
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1794959113002",
-      "at": "2026-11-17T23:45:13.002Z",
-      "title": "+25 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 25 nouveauté(s) (cloud)\n💼 Key Account Manager — Smollan Morocco (Casablanca) ⏰2027-01-17\n💼 Responsable Commercial Après-Vente — ORH Assessment (Meknès) ⏰2027-01-17\n💼 Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais — Concentrix (Agadir) ⏰2026-12-07\n💼 Conseiller client (f/h) - Assistance Technique Marché Canadien- Français / Anglais — Concentrix (Agadir) ⏰2026-12-12\n💼 Agent Contrôle Qualité et Conformité Fournisseur (Pharma) — Capgemini Engineering (Casablanca) ⏰2027-01-17\n💼 Responsable d'agence — Fondation Arrawaj (Rejoignez un réseau en pleine croissance Maroc)) ⏰2027-01-17\n💼 SPA Manager — XCDM Maroc (Marrakech) ⏰2027-01-17\n💼 Conseillers Clientèle Francophones (H/F) – Temps Partiel - Agadir _ — Concentrix (Agadir) ⏰2027-01-17\n⏰ Deadlines ≤ 3j :\n- Chargé d'Appui Commercial (H/F) (2026-11-17)\n- Gestionnaire Clientèle (H/F) - Tanger (2026-11-17)\n- Concours — Architecte Solutions Sécurité (2026-11-17)\n- Concours — Ingénieur Support et Exploitation IT (2026-11-17)\n- Concours — Administrateur 2ème grade - echelle 11 (2026-11-17)\n📊 Total suivi : 2085 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 25,
-        "concours": 0,
-        "total": 2085
       },
       "kind": "nouvelles-offres"
     }
