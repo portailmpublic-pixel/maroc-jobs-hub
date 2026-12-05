@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1796479256957",
+    "at": "2026-12-05T14:00:56.957Z",
+    "kind": "nouvelles-offres",
+    "title": "+6 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 6 nouveauté(s) (cloud)\n💼 Agent d’Exploitation | FES —  (Fès)\n💼 توظيف سائق مهني حاصل على رخصة السياقة C —  (Casablanca)\n💼 Offre d’emploi – Chargée de clientèle et réservati —  (Berrechid)\n💼 COMMERCIALE dans l'IMMOBILIER —  (Casablanca)\n💼 Pompiste – Atacadao Salé —  (Salé)\n💼 Un(e) Consultant(e) Senior GRC — S & SkillZ (Rabat)\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2857 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 6,
+      "concours": 0,
+      "total": 2857
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1796427584454",
     "at": "2026-12-04T23:39:44.454Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 920,
       "concours": 2,
       "total": 1671
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794138192683",
-    "at": "2026-11-08T11:43:12.683Z",
-    "kind": "nouvelles-offres",
-    "title": "+9 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 9 nouveauté(s) (cloud)\n💼 Développeur / Développeuse Salesforce — Capgemini (Casablanca) ⏰2027-01-07\n💼 Carossier tôlier canada —  (Beni Mellal)\n💼 Standardiste —  (Marrakech)\n💼 Agent Administratif et Comptable —  (Tanger)\n💼 Aide comptable —  (Marrakech)\n💼 Agente de confirmation téléphonique à Sidi Maarouf —  (Casablanca)\n💼 Chef d'atelier du marbre —  (Agadir)\n💼 Chef de chantier de Revetement —  (Agadir)\n⏰ Deadlines ≤ 3j :\n- Support Technique Régional - CDD (2026-11-08)\n- SAP FIORI (2026-11-08)\n- Consultant SAP SuccessFactors (2026-11-08)\n- Développeur Senior Kafka (H/F) (2026-11-08)\n- Consultant SAP SD/MM (2026-11-08)\n📊 Total suivi : 1655 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 9,
-      "concours": 0,
-      "total": 1655
     },
     "trigger": "cloud"
   }

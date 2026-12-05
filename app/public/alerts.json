@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-04T23:39:44.455Z",
+  "updatedAt": "2026-12-05T14:00:56.958Z",
   "phone": "212663369080",
-  "total": 2851,
+  "total": 2857,
   "alerts": [
+    {
+      "id": "n1796479256957",
+      "at": "2026-12-05T14:00:56.957Z",
+      "title": "+6 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 6 nouveauté(s) (cloud)\n💼 Agent d’Exploitation | FES —  (Fès)\n💼 توظيف سائق مهني حاصل على رخصة السياقة C —  (Casablanca)\n💼 Offre d’emploi – Chargée de clientèle et réservati —  (Berrechid)\n💼 COMMERCIALE dans l'IMMOBILIER —  (Casablanca)\n💼 Pompiste – Atacadao Salé —  (Salé)\n💼 Un(e) Consultant(e) Senior GRC — S & SkillZ (Rabat)\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2857 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 6,
+        "concours": 0,
+        "total": 2857
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796427584454",
       "at": "2026-12-04T23:39:44.454Z",
@@ -348,18 +360,6 @@
         "new": 17,
         "concours": 0,
         "total": 2130
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795009253295",
-      "at": "2026-11-18T13:40:53.295Z",
-      "title": "+31 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 31 nouveauté(s) (cloud)\n💼 Développeur FrontEnd React — Capgemini (Casablanca) ⏰2027-01-18\n💼 Administrative assistant —  (Casablanca) ⏰2027-01-18\n💼 Agent d'assurance qualité —  (Fès) ⏰2027-01-18\n💼 Nous recrutons des conseillers clients en réception d'appel pour un projet B2B + prime de technicité — Foundever (ex Sitel Group) (Casablanca) ⏰2027-01-09\n🏛️ Concours — Responsable Administratif et Financier — Marrakech Région Sport (Marrakech) ⏰2026-11-18\n🏛️ Concours — (Conseiller en Orientation - Errachidia (RH 140/2026 — Office de la Formation Professionnelle et de la Promotion du Travail (Errachidia) ⏰2026-11-19\n🏛️ Concours — (Responsable de la ferme pédagogique - Guelmim (RH 141/2026 — Office de la Formation Professionnelle et de la Promotion du Travail (Guelmim) ⏰2026-11-19\n🏛️ Concours — (Formateur en Management hôtelier - Errachidia (RH 142/2026 — Office de la Formation Professionnelle et de la Promotion du Travail (Errachidia) ⏰2026-11-19\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Commercial Terrain B2B - Disponible immédiatement (2026-11-18)\n- Eclairagiste - Casablanca (2026-11-18)\n- Artificial Intelligence Engineer (2026-11-18)\n- Test Lead (2026-11-18)\n- Chef de Département Marketing Opérationnel (2026-11-18)\n📊 Total suivi : 2113 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 31,
-        "concours": 4,
-        "total": 2113
       },
       "kind": "nouvelles-offres"
     }
