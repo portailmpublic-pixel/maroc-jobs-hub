@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-05T14:00:56.958Z",
+  "updatedAt": "2026-12-05T22:55:58.377Z",
   "phone": "212663369080",
-  "total": 2857,
+  "total": 2869,
   "alerts": [
+    {
+      "id": "n1796511358375",
+      "at": "2026-12-05T22:55:58.375Z",
+      "title": "+12 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 12 nouveauté(s) (cloud)\n💼 شركة هيول المغرب تعلن عن توظيف 40 عاملة إنتاج —  (Casablanca)\n💼 Préparateur de commandes à Tit Mellil - Mediouna —  (Casablanca)\n💼 Cariste à pince avec permis caces à tit mellil —  (Casablanca)\n💼 Chef d'atelier mécanique à Tanger —  (Tanger)\n💼 Commercial(e) Terrain Dispositifs Médicaux (H/F) – cliniques et revendeurs | Rabat, Nord et Oriental — Health Company (Rabat)\n💼 Key Account Manager (H/F) – spécialiste NGS et génomique, PhD en biologie, sciences de la vie | Rabat — Health Company (Rabat)\n💼 Professeur(e) de SVT (H/F) – soutien scolaire, 1re et 2e année du Bac | Yacoub El Mansour, Rabat — Centre polyvalence (Rabat)\n💼 Community Manager (H/F) – publicité et marketing digital | Aïn Sebaâ, Casablanca — HR Skills Maroc (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2869 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 12,
+        "concours": 0,
+        "total": 2869
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796479256957",
       "at": "2026-12-05T14:00:56.957Z",
@@ -348,18 +360,6 @@
         "new": 37,
         "concours": 4,
         "total": 2162
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795043804353",
-      "at": "2026-11-18T23:16:44.353Z",
-      "title": "+17 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 17 nouveauté(s) (cloud)\n💼 Technicien(ne) ressources en eau — Novec (Salé (Technopolis)) ⏰2027-01-18\n💼 Magasinier (H/F) — Super Auto Group (Rabat) ⏰2027-01-18\n💼 Conseiller commercial (H/F) — Super Auto Group (Rabat et Casablanca) ⏰2027-01-18\n💼 Conseiller Client Bilingue Italien/Français — Marketing Call Center (Rabat) ⏰2027-01-18\n💼 Directeur Hypermarché — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-01-18\n💼 RESPONSABLE MARCHANDISE PROMO — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-01-18\n💼 Conseiller Client Hispanophone – Live Chat & Back-Office (H/F) — Marketing Call Center (Rabat) ⏰2027-01-18\n💼 English-Speaking Customer Service Representative (Night Shift) — Marketing Call Center (Rabat) ⏰2027-01-18\n⏰ Deadlines ≤ 3j :\n- Commercial Terrain B2B - Disponible immédiatement (2026-11-18)\n- Eclairagiste - Casablanca (2026-11-18)\n- Artificial Intelligence Engineer (2026-11-18)\n- Test Lead (2026-11-18)\n- Chef de Département Marketing Opérationnel (2026-11-18)\n📊 Total suivi : 2130 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 17,
-        "concours": 0,
-        "total": 2130
       },
       "kind": "nouvelles-offres"
     }

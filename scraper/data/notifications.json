@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1796511358375",
+    "at": "2026-12-05T22:55:58.375Z",
+    "kind": "nouvelles-offres",
+    "title": "+12 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 12 nouveauté(s) (cloud)\n💼 شركة هيول المغرب تعلن عن توظيف 40 عاملة إنتاج —  (Casablanca)\n💼 Préparateur de commandes à Tit Mellil - Mediouna —  (Casablanca)\n💼 Cariste à pince avec permis caces à tit mellil —  (Casablanca)\n💼 Chef d'atelier mécanique à Tanger —  (Tanger)\n💼 Commercial(e) Terrain Dispositifs Médicaux (H/F) – cliniques et revendeurs | Rabat, Nord et Oriental — Health Company (Rabat)\n💼 Key Account Manager (H/F) – spécialiste NGS et génomique, PhD en biologie, sciences de la vie | Rabat — Health Company (Rabat)\n💼 Professeur(e) de SVT (H/F) – soutien scolaire, 1re et 2e année du Bac | Yacoub El Mansour, Rabat — Centre polyvalence (Rabat)\n💼 Community Manager (H/F) – publicité et marketing digital | Aïn Sebaâ, Casablanca — HR Skills Maroc (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2869 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 12,
+      "concours": 0,
+      "total": 2869
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1796479256957",
     "at": "2026-12-05T14:00:56.957Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 33,
       "concours": 4,
       "total": 1700
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794171515755",
-    "at": "2026-11-08T20:58:35.755Z",
-    "kind": "nouvelles-offres",
-    "title": "+920 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 920 nouveauté(s) (cloud)\n💼 Techniciens en froid et climatisation —  (Casablanca)\n💼 Chargé des achats locaux —  (Casablanca)\n💼 TECHNICO COMMERCIAL —  (Casablanca)\n💼 Comptable confirmée —  (Casablanca)\n💼 Acheteur Confirmé/Responsable Achats -Électricité —  (Casablanca)\n💼 CHEF PÂTISSIER H/F —  (Casablanca)\n💼 Commercial(e) – basé à berrechid —  (Berrechid)\n💼 Décoration / Architecture d’intérieur —  (Casablanca)\n🏛️ dont 2 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Support Technique Régional - CDD (2026-11-08)\n- SAP FIORI (2026-11-08)\n- Consultant SAP SuccessFactors (2026-11-08)\n- Développeur Senior Kafka (H/F) (2026-11-08)\n- Consultant SAP SD/MM (2026-11-08)\n📊 Total suivi : 1671 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 920,
-      "concours": 2,
-      "total": 1671
     },
     "trigger": "cloud"
   }
