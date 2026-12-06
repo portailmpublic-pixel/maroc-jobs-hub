@@ -4,16 +4,364 @@
   "total": 1072,
   "alerts": [
     {
-      "id": "n1790981245528",
-      "at": "2026-10-02T22:47:25.528Z",
-      "title": "Veille sans nouveauté",
-      "body": "🇲🇦 Maroc Jobs Hub — 0 nouveauté(s) (e2e-dryrun)\n⏰ Deadlines ≤ 3j :\n- Concours — maitre de conférence (2026-10-03)\n- Concours — maitre de conférence (2026-10-03)\n- Concours — Administrateur 2ème grade - echelle 11 (2026-10-03)\n- Concours — maitre de conférence (2026-10-03)\n- Concours — Technicien 3ème grade FSA Taroudant, Développement (2026-10-04)\n📊 Total suivi : 396 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "id": "n1796566324565",
+      "at": "2026-12-06T14:12:04.565Z",
+      "title": "+19 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 19 nouveauté(s) (cloud)\n💼 Électricité et maintenance audiovisuelle – 3 poste —  (Casablanca)\n💼 Boulangerie ( Assila; Eljadida; Larache) —  (Tout le Maroc)\n💼 Technicienne Spécialisée en Génie Civil – Recherch —  (Agadir)\n💼 AGENT DE RETOUR —  (Marrakech)\n💼 AGENT DE RETOUR (H) —  (Casablanca)\n💼 Agent de recouvrement, Commercial & Marketing et S —  (Casablanca)\n💼 Vendeur conventionnel et livreur —  (Marrakech)\n💼 Manager Polyvalent(e) (H/F) – Café & Restaurant | Aïn Sebaâ, Casablanca — Dream avenue (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n- Magasinier-Cariste (2026-12-07)\n📊 Total suivi : 2888 offres. Ouvrez l'app/onglet Offres pour le détail.",
       "counts": {
-        "new": 0,
+        "new": 19,
         "concours": 0,
-        "total": 396
+        "total": 2888
       },
-      "kind": "veille"
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1796511358375",
+      "at": "2026-12-05T22:55:58.375Z",
+      "title": "+12 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 12 nouveauté(s) (cloud)\n💼 شركة هيول المغرب تعلن عن توظيف 40 عاملة إنتاج —  (Casablanca)\n💼 Préparateur de commandes à Tit Mellil - Mediouna —  (Casablanca)\n💼 Cariste à pince avec permis caces à tit mellil —  (Casablanca)\n💼 Chef d'atelier mécanique à Tanger —  (Tanger)\n💼 Commercial(e) Terrain Dispositifs Médicaux (H/F) – cliniques et revendeurs | Rabat, Nord et Oriental — Health Company (Rabat)\n💼 Key Account Manager (H/F) – spécialiste NGS et génomique, PhD en biologie, sciences de la vie | Rabat — Health Company (Rabat)\n💼 Professeur(e) de SVT (H/F) – soutien scolaire, 1re et 2e année du Bac | Yacoub El Mansour, Rabat — Centre polyvalence (Rabat)\n💼 Community Manager (H/F) – publicité et marketing digital | Aïn Sebaâ, Casablanca — HR Skills Maroc (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2869 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 12,
+        "concours": 0,
+        "total": 2869
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1796479256957",
+      "at": "2026-12-05T14:00:56.957Z",
+      "title": "+6 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 6 nouveauté(s) (cloud)\n💼 Agent d’Exploitation | FES —  (Fès)\n💼 توظيف سائق مهني حاصل على رخصة السياقة C —  (Casablanca)\n💼 Offre d’emploi – Chargée de clientèle et réservati —  (Berrechid)\n💼 COMMERCIALE dans l'IMMOBILIER —  (Casablanca)\n💼 Pompiste – Atacadao Salé —  (Salé)\n💼 Un(e) Consultant(e) Senior GRC — S & SkillZ (Rabat)\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2857 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 6,
+        "concours": 0,
+        "total": 2857
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1796427584454",
+      "at": "2026-12-04T23:39:44.454Z",
+      "title": "+27 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Chargé(e) de Trésorerie — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-02-04\n💼 Ingénieur Qualité Pharma — Capgemini Engineering (Casablanca) ⏰2027-02-04\n💼 vendeur — Ms Smart Electro (Casablanca) ⏰2027-02-04\n💼 vendeur — Ms Smart Electro (Rabat) ⏰2027-02-04\n💼 Conseiller Commercial DENZA — Auto Nejma Maroc S.A. (Rabat) ⏰2027-02-04\n💼 Administrateur Systèmes et Réseaux (H/F) —  (Mohammédia) ⏰2027-02-04\n💼 Responsable Planification & Ordonnancement — ENI GROUP (Aïn Harrouda) ⏰2027-02-04\n💼 Chef d'équipe d'injection Plastique — ENI GROUP (Aïn Harrouda) ⏰2027-02-04\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2851 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 27,
+        "concours": 0,
+        "total": 2851
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1796392765027",
+      "at": "2026-12-04T13:59:25.027Z",
+      "title": "+26 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 26 nouveauté(s) (cloud)\n💼 Concepteur Développeur Python (F/H) —  (Rabat) ⏰2027-02-04\n💼 Ingénieur Télécommunications (F/H) —  (Rabat) ⏰2027-02-04\n💼 Ingénieur Télécommunications (F/H) — Sofrecom Maroc (Rabat) ⏰2027-02-04\n💼 Techniciens Laboratoire (Analyses médicales) — AKDITAL (Al Hoceima) ⏰2027-02-04\n💼 Assistante Recouvrement / Saisie Comptable — Foods and Goods (Bouskoura) ⏰2027-02-04\n💼 contrôleur de gestion junior — Manpower Agences (Casablanca) ⏰2027-02-04\n💼 Electricien - H/F — AZURA GROUP (Inchaden) ⏰2027-02-04\n💼 Développeur Full-Stack PHP / Laravel / Vue.js (H/F) — HEOMI (Casablanca) ⏰2027-02-04\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2824 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 26,
+        "concours": 0,
+        "total": 2824
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1796323124421",
+      "at": "2026-12-03T18:38:44.421Z",
+      "title": "+41 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 41 nouveauté(s) (cloud)\n💼 Tech CIAM/SSO/FED (H/F) — AFD.Tech (Rabat) ⏰2027-02-03\n💼 Responsable Paie & Gestionnaire de Paie Senior (H/F) – Casablanca — Moore Casablanca (Casablanca) ⏰2027-02-03\n💼 Tech Lead Forgerock (H/F) — AFD.Tech (Rabat) ⏰2027-02-03\n💼 Release Manager Copado — Capgemini (Casablanca) ⏰2026-12-20\n💼 Chargé d’assistance — AXA Services Maroc (Rabat) ⏰2027-02-03\n💼 Consultant Manager SAP FI/CO S/4HANA Public Cloud — BearingPoint (Casablanca) ⏰2027-02-03\n💼 Développeur ServiceNow certifié CSA — Capgemini (Casablanca) ⏰2027-02-03\n💼 Sales Manager en équipements échographie — Locamed (Rabat) ⏰2027-02-03\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n📊 Total suivi : 2798 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 41,
+        "concours": 0,
+        "total": 2798
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1796221181007",
+      "at": "2026-12-02T14:19:41.007Z",
+      "title": "+41 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 41 nouveauté(s) (cloud)\n💼 Graphic Designer — Flormar (Casablanca) ⏰2027-02-02\n💼 Chargé(e) de Trade Marketing (H/F) — Sorec (Rabat) ⏰2027-02-02\n💼 Rabat – vendeur(se) assurance auto & habitation — ADM Value (Cdi + Primes Déplafonnées) ⏰2027-02-02\n💼 Rabat – devenez héros du quotidien : rejoignez nos téléconseillers humanitaires ! — ADM Value (Rabat) ⏰2027-02-02\n💼 vous avez de l'expérience en assurance foundever recrute site casanearshore — Foundever (ex Sitel Group) (Casablanca) ⏰2027-02-02\n💼 Senior Function Safety Designer — ALTEN Maroc (Rabat) ⏰2027-02-02\n💼 Stages PFE (Rabat/Casablanca) — Orange Business (Rabat) ⏰2027-02-02\n💼 Acheteuse confirmée - CDI — ENI GROUP (Casablanca) ⏰2027-02-02\n⏰ Deadlines ≤ 3j :\n- Vehicle functional manager (2026-12-02)\n- PROFILS LOGISTIQUES H/F (2026-12-02)\n- Software Engineer.NET – Cloud & Microservices (2026-12-02)\n- Software Engineer.NET – Cloud & Microservices (2026-12-02)\n- Assistante Commerciale Administrative (2026-12-02)\n📊 Total suivi : 2757 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 41,
+        "concours": 0,
+        "total": 2757
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1796110301794",
+      "at": "2026-12-01T07:31:41.794Z",
+      "title": "+24 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 24 nouveauté(s) (cloud)\n💼 Chargé(e) Administratif(ve) RH - Talent & Development Delivery — PwC (Casablanca) ⏰2027-01-30\n💼 Commercial — OCS Group (Casablanca) ⏰2027-01-30\n💼 Conseiller(ère) Commercial(e) en PRDV — Marketing Call Center (Rabat) ⏰2027-01-30\n💼 Agent Pharmacie — AKDITAL (Salé) ⏰2027-01-30\n💼 Key Account Manager — Inyad (Casablanca) ⏰2027-01-30\n💼 Dévelppeur/Intégrateur Dynatrace — DXC - CDG (Rabat) ⏰2027-01-30\n💼 Conseiller clientèle (H/F) - Tanger — Attijariwafa bank (Tanger) ⏰2027-01-30\n💼 Conseiller clientèle (H/F) - Tétouan / Oued Laou — Attijariwafa bank (Tétouan) ⏰2027-01-30\n⏰ Deadlines ≤ 3j :\n- Acheteur IT Senior (2026-12-01)\n- Gérant Magasin -CARREFOUR EXPRESS (2026-12-01)\n- Developpeur Java fullstack (2026-12-01)\n- Devops Engineer (H/F) (2026-12-01)\n- Responsable Import (2026-12-01)\n📊 Total suivi : 2720 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 24,
+        "concours": 0,
+        "total": 2720
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1796056611102",
+      "at": "2026-11-30T16:36:51.102Z",
+      "title": "+51 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 51 nouveauté(s) (cloud)\n💼 Network & Operations Specialist — Hyundai (Global Engines) (Casablanca) ⏰2027-01-30\n💼 Conseiller Commercial (H/F) — Manpower Agences (Secteur immobilier) ⏰2027-01-27\n💼 It Security Specialist — Hyundai (Global Engines) (Casablanca) ⏰2027-01-30\n💼 Responsable Animation Réseau- CAC Finances (H/F) — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-30\n💼 Expert Économiste du Développement (H/F) — Haut Commissariat au Plan (HCP) (Rabat) ⏰2026-12-01\n💼 Expert – Économiste du Travail et de l'Emploi — Haut Commissariat au Plan (HCP) (Rabat) ⏰2026-12-01\n💼 Responsable Magasin — Groupe Label'Vie - Carrefour (Tout le Maroc) ⏰2027-01-30\n💼 QA Automation Back-End — Karate DSL — ALTEN Maroc (Rabat) ⏰2027-01-30\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Contrôleur(se) de gestion (F/H) (2026-11-30)\n- Key Account Manager (2026-11-30)\n- Assistant Administratif et Financier (2026-11-30)\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-30)\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-30)\n📊 Total suivi : 2700 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 51,
+        "concours": 4,
+        "total": 2700
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795993192179",
+      "at": "2026-11-29T22:59:52.179Z",
+      "title": "+14 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 14 nouveauté(s) (cloud)\n💼 Acheteur(se) —  (Casablanca) ⏰2027-01-29\n💼 Merchandiser GMS à Ouarzazate —  (Ouarzazate)\n💼 Aide chauffeur permis C à Sale —  (Salé)\n💼 Aide livreur permis C à Casablanca —  (Casablanca)\n💼 Aide chauffeur permis C à Agadir —  (Agadir)\n💼 Merchandiser GMS à Marrakech —  (Marrakech)\n💼 Aide livreur permis C à Meknès —  (Meknès)\n💼 Pré vendeur détail à Casablanca —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Caissier - Toyota (2026-11-29)\n📊 Total suivi : 2653 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 14,
+        "concours": 0,
+        "total": 2653
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795960701338",
+      "at": "2026-11-29T13:58:21.338Z",
+      "title": "+4 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 4 nouveauté(s) (cloud)\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Architecte — Agence urbaine d'Oued Eddahab Aouserd (Maroc) ⏰2026-11-30\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Caissier - Toyota (2026-11-29)\n📊 Total suivi : 2639 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 4,
+        "concours": 4,
+        "total": 2639
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795905666784",
+      "at": "2026-11-28T22:41:06.784Z",
+      "title": "+3 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 3 nouveauté(s) (cloud)\n💼 Téléconseiller(ère) (H/F) – français B2 minimum, prise de poste immédiate, plusieurs postes | Fès — Bencenter Services (Fès)\n💼 Assistant(e) RH (H/F) – secteur textile, Bac+2, débutant accepté | Tanger — Joharitex (Tanger)\n💼 Téléconseiller(ère) (H/F) – CDI, débutants acceptés, français B1 | Fès — Bencenter Services (Fès)\n⏰ Deadlines ≤ 3j :\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Employee Relations Manager Multilingual Africa Cluster (2026-11-28)\n📊 Total suivi : 2637 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 3,
+        "concours": 0,
+        "total": 2637
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795874132874",
+      "at": "2026-11-28T13:55:32.874Z",
+      "title": "+23 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 23 nouveauté(s) (cloud)\n💼 Responsable Marketing et Communication —  (Casablanca) ⏰2027-01-28\n💼 Ouvrier à Lissasfa, Errahma, Sidi Maârouf —  (Casablanca)\n💼 Vendeur conventionnel à Casablanca —  (Casablanca)\n💼 ASSISTANTE COMMERCIALE CONFIRMÉE (H/F) —  (Rabat)\n💼 ASSISTANTE ADMINISTRATIVE - MAITRISE DE L'ESPAGNOL —  (Casablanca)\n💼 Chargé(e) de Relation Client (H/F) – Fès —  (Fès)\n💼 Opérateurs - CASABLANCA —  (Casablanca)\n💼 Cuisinier / Cuisinier Polyvalent —  (Tanger)\n⏰ Deadlines ≤ 3j :\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Employee Relations Manager Multilingual Africa Cluster (2026-11-28)\n📊 Total suivi : 2634 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 23,
+        "concours": 0,
+        "total": 2634
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795825350139",
+      "at": "2026-11-28T00:22:30.139Z",
+      "title": "+23 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 23 nouveauté(s) (cloud)\n💼 Auditeur Interne — Confidentiel (Berges du Lac (Tunisie)) ⏰2027-01-27\n💼 Pharmacien(ne) responsable — AKDITAL (Al Hoceima) ⏰2027-01-27\n💼 Contrôleur Permanent De Niveau 2 Risque Opérationnel - Junior — Société Générale GSC (Casablanca) ⏰2026-12-26\n💼 Consultant(e) SOX spécialisé(e) sur l'environnement SAP ECC — DXC - CDG (Casablanca) ⏰2027-01-27\n💼 Foundever Fès recrute des chargés de clientèles bilingues Anglais/Français — Foundever (ex Sitel Group) (Fès) ⏰2027-01-27\n💼 Software Engineer – Automotive Telematics & Test Automation — ALTEN Maroc (Fès) ⏰2027-01-27\n💼 Pilote PEPP / Secteur Automobile — ALTEN Maroc (Tétouan) ⏰2027-01-27\n💼 Agentic AI - Forward Deployed Engineer — ALTEN Maroc (Fès) ⏰2027-01-27\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Employee Relations Manager Multilingual Africa Cluster (2026-11-28)\n📊 Total suivi : 2611 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 23,
+        "concours": 4,
+        "total": 2611
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795790653045",
+      "at": "2026-11-27T14:44:13.045Z",
+      "title": "+25 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 25 nouveauté(s) (cloud)\n💼 Business Analyst Senior — Consult IT (Aix En Provence) ⏰2027-01-27\n💼 CRM Manager —  (Casablanca) ⏰2027-01-27\n💼 Responsable Technique (H/F) — Centrale Danone (Meknès) ⏰2027-01-27\n💼 Agent Administratif Khemissat —  (Khémisset) ⏰2027-01-27\n💼 Responsable Technique Et Production —  (Casablanca) ⏰2027-01-27\n💼 Conseillers Commerciaux en Assurance (H/F) — HEOMI (Casablanca) ⏰2027-01-05\n💼 Commercial (H/F) — Devink (Casablanca) ⏰2027-01-27\n💼 Stagiaire PFE : Finance / Contrôle de gestion (H/F) — CGI Technologies et Solutions Maroc (Casablanca) ⏰2027-01-27\n⏰ Deadlines ≤ 3j :\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-27)\n- Concours — Technicien de 3ème grade - echelle 9 (2026-11-27)\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n📊 Total suivi : 2590 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 25,
+        "concours": 0,
+        "total": 2590
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795741037185",
+      "at": "2026-11-27T00:57:17.185Z",
+      "title": "+38 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 38 nouveauté(s) (cloud)\n💼 Commercial B2B – Produits Premium & Gastronomie (H/F) — KM15 (Marrakech, Casablanca) ⏰2027-01-26\n💼 Spécialiste Sûreté, Sécurité physique et Gestion des urgences (H/F) – Rabat — Cnexia (Rabat) ⏰2027-01-26\n💼 Responsable Accueil & Réception (H/F) (Front Office, Service VIP & Patients internationaux) — Hôpital UIR - L'Hôpital Universitaire International de Rabat (Rabat) ⏰2027-01-26\n💼 Agent(e) de Contact Professionnels de Santé — Manpower Agences (Casablanca) ⏰2027-01-26\n💼 Agent commercial — Locamed (Fès) ⏰2027-01-26\n💼 Consultant Organisation / AMOA Senior – Banque (H/F) — Systema (Casablanca) ⏰2027-01-26\n💼 Consultant Junior Organisation & Transformation Bancaire (H/F) — Systema (Casablanca) ⏰2027-01-26\n💼 Architecte — Sofrecom Maroc (Technopolis) ⏰2027-01-26\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-27)\n- Concours — Technicien de 3ème grade - echelle 9 (2026-11-27)\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n📊 Total suivi : 2565 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 38,
+        "concours": 4,
+        "total": 2565
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795704276354",
+      "at": "2026-11-26T14:44:36.354Z",
+      "title": "+30 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 30 nouveauté(s) (cloud)\n💼 Assistant(e) Commercial(e)en Réception d'Appels — Maroc Climate and Security (MCS) - Carrier (Casablanca) ⏰2027-01-20\n💼 Responsable contrôle interne — Groupe Label'Vie - Carrefour (Casablanca) ⏰2026-11-28\n💼 Chef de projet SAP Sénior — DXC - CDG (Rabat) ⏰2027-01-26\n💼 Superviseur restauration — AKDITAL (Al Hoceima) ⏰2027-01-26\n💼 Conseillers clientèle bilingues FR/EN – Banque canadienne — Foundever (ex Sitel Group) (Rabat) ⏰2027-01-26\n💼 Responsable Maintenance (H/F) —  (Casablanca) ⏰2027-01-26\n💼 Gestionnaire de Stock National — Lesieur Cristal (Casablanca) ⏰2027-01-26\n💼 Comptable — Universet (Casablanca - Bouskoura) ⏰2027-01-26\n⏰ Deadlines ≤ 3j :\n- Chef Departement Regional H/F (2026-11-26)\n- Directeur Regional H/F (2026-11-26)\n- Télé COMMERCIAL (H/F) (2026-11-26)\n- Concours — administrateur 2eme grade (2026-11-26)\n- Concours — Technicien de 3ème grade (2026-11-26)\n📊 Total suivi : 2535 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 30,
+        "concours": 0,
+        "total": 2535
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795654266973",
+      "at": "2026-11-26T00:51:06.973Z",
+      "title": "+30 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 30 nouveauté(s) (cloud)\n💼 Auditeur interne junior — CAT Assurance et Réassurance (Casablanca) ⏰2027-01-26\n💼 gestionnaire sinistre corporel — CAT Assurance et Réassurance (Casablanca) ⏰2027-01-26\n💼 Stagiaire flux de trésorerie — CAT Assurance et Réassurance (Casablanca) ⏰2027-01-26\n💼 Stagiaire GEID — CAT Assurance et Réassurance (Casablanca) ⏰2027-01-26\n💼 Contrôleur de gestion (H/F) — ORH Assessment (Casablanca) ⏰2027-01-25\n💼 Technicien Laboratoire d'analyses médicales — AKDITAL (Tétouan) ⏰2027-01-25\n💼 Chargée cliente — GSM AL MAGHRIB (Essaouira) ⏰2027-01-25\n💼 Chargée cliente — GSM AL MAGHRIB (Agadir) ⏰2027-01-25\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chef Departement Regional H/F (2026-11-26)\n- Directeur Regional H/F (2026-11-26)\n- Télé COMMERCIAL (H/F) (2026-11-26)\n- Concours — administrateur 2eme grade (2026-11-26)\n- Concours — Technicien de 3ème grade (2026-11-26)\n📊 Total suivi : 2505 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 30,
+        "concours": 4,
+        "total": 2505
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795619960737",
+      "at": "2026-11-25T15:19:20.737Z",
+      "title": "+44 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 44 nouveauté(s) (cloud)\n💼 Manager de site ( Facility Management ) Fés — AXA Services Maroc (Fès) ⏰2027-01-25\n💼 RESPONSABLE DE COMPTOIR — Locamed (Nador) ⏰2027-01-25\n💼 Testeur Informatique Anglophone (H/F) — AXA Services Maroc (Salé Technopolis) ⏰2027-01-25\n💼 OPPO Future Leaders Programme — Oppo (Rabat) ⏰2027-01-25\n💼 OPPO Future Leaders Programme — Oppo (Casablanca) ⏰2027-01-25\n💼 Technicien Process — Manpower Agences (Casablanca) ⏰2027-01-25\n💼 Assistante commerciale — GSM AL MAGHRIB (Casablanca) ⏰2027-01-25\n💼 Responsable Administratif et Financier (RAF) – Finance & Contrôle de Gestion —  (Casablanca) ⏰2027-01-25\n⏰ Deadlines ≤ 3j :\n- Représentant commercial (2026-11-25)\n- Superviseur de Production / Shift Leader (2026-11-25)\n- Techniciens Supérieurs - Mécanique/Electricité/Electromécanique (2026-11-25)\n- Technicien de maintenance réseau informatique débutant (2026-11-25)\n- Stagiaire Technique BF/IT (2026-11-25)\n📊 Total suivi : 2477 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 44,
+        "concours": 0,
+        "total": 2477
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795569354991",
+      "at": "2026-11-25T01:15:54.991Z",
+      "title": "+29 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 29 nouveauté(s) (cloud)\n💼 Agent Tax — PwC (Casablanca) ⏰2027-01-24\n💼 Technicien de chantier - Tanger — Groupe Label'Vie - Carrefour (Tanger) ⏰2027-01-24\n💼 Responsable Brancardage (H/F) — Hôpital UIR - L'Hôpital Universitaire International de Rabat (Rabat) ⏰2027-01-24\n💼 Responsable Maintenance Industrielle - CDI — ENI GROUP (Aïn Harrouda) ⏰2027-01-24\n💼 Développeur / Ingénieur Software & IA — Orange Business (Casablanca) ⏰2027-01-24\n💼 Concepteur/Développeur Python Confirmé — Orange Business (Casablanca) ⏰2027-01-24\n💼 Ingénieur Support Technique Régional - CDD — Air France (Casablanca) ⏰2027-01-24\n💼 Développeur Python Sénior — Orange Business (Casablanca) ⏰2027-01-24\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Représentant commercial (2026-11-25)\n- Superviseur de Production / Shift Leader (2026-11-25)\n- Techniciens Supérieurs - Mécanique/Electricité/Electromécanique (2026-11-25)\n- Technicien de maintenance réseau informatique débutant (2026-11-25)\n- Stagiaire Technique BF/IT (2026-11-25)\n📊 Total suivi : 2433 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 29,
+        "concours": 4,
+        "total": 2433
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795534437532",
+      "at": "2026-11-24T15:33:57.532Z",
+      "title": "+40 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 40 nouveauté(s) (cloud)\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Chargé des Applications Informatiques — Fonds Hassan 2 (Rabat) ⏰2027-01-16\n💼 Technicien(ne) d'études Barrage — Novec (Salé, Technopolis) ⏰2027-01-24\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Responsable des Ressources Humaines (RRH) — CRIT (Casablanca) ⏰2027-01-24\n💼 Pharmacien de Production — Sothema (Bouskoura) ⏰2027-01-24\n⏰ Deadlines ≤ 3j :\n- Coordinateur(trice) Administratif & Financier (2026-11-24)\n- Ingénieur Électrique – Schématique & Appareillages (AUTOCAD) (2026-11-24)\n- Juriste H/F (2026-11-24)\n- Agent Commercial H/F (2026-11-24)\n- Ingénieur DevOps (F/H) (2026-11-24)\n📊 Total suivi : 2408 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 40,
+        "concours": 0,
+        "total": 2408
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795489836737",
+      "at": "2026-11-24T03:10:36.737Z",
+      "title": "+28 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 28 nouveauté(s) (cloud)\n💼 Chargé de relation clientèle — CDG- Branche Epargne-Prévoyance (Rabat) ⏰2026-12-07\n💼 Gestionnaire Logistique — CDG- Branche Epargne-Prévoyance (Rabat) ⏰2026-12-07\n💼 Field Support Technician — Inyad (Casablanca) ⏰2026-12-12\n💼 Assistant Administratif et Financier — Inyad (Casablanca) ⏰2026-11-30\n💼 Coursier — Inyad (Casablanca) ⏰2026-12-08\n💼 Product Owner / Business Analyst — Inyad (Casablanca) ⏰2027-01-03\n💼 Commercial Terrain - Marrakech — Inyad (Marrakech) ⏰2026-12-22\n💼 Commercial Terrain - Tanger — Inyad (Tanger) ⏰2026-12-22\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Coordinateur(trice) Administratif & Financier (2026-11-24)\n- Ingénieur Électrique – Schématique & Appareillages (AUTOCAD) (2026-11-24)\n- Juriste H/F (2026-11-24)\n- Agent Commercial H/F (2026-11-24)\n- Ingénieur DevOps (F/H) (2026-11-24)\n📊 Total suivi : 2368 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 28,
+        "concours": 4,
+        "total": 2368
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795448527336",
+      "at": "2026-11-23T15:42:07.336Z",
+      "title": "+47 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 47 nouveauté(s) (cloud)\n💼 Conseiller bilingue FR/ENG — Teleperformance - TP (Marrakech) ⏰2026-12-29\n💼 Chargé de Clientèle francophone pour un leader en Télécom — Teleperformance - TP (Marrakech) ⏰2026-12-29\n💼 Télévendeur - Marrakech — Teleperformance - TP (Marrakech) ⏰2027-01-03\n💼 Sous-Chef Junior — Jardin Majorelle (Marrakech) ⏰2027-01-23\n💼 Consultant Senior Boomi (Intégration & API Management) — DXC - CDG (Casablanca) ⏰2027-01-23\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-23\n💼 Responsable Systèmes d'Information — Domino HR Morocco (Agadir) ⏰2027-01-23\n💼 Responsable Groupe d'Agence — Fondation Arrawaj (Tétouan) ⏰2027-01-23\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Emirates Cabin Crew (2026-11-23)\n- Technicien Usinage Aéronautique (2026-11-23)\n- Ingénieur DevOps (F/H) (2026-11-23)\n- Personal Assistant (2026-11-23)\n- Concours — Maître de conférences grade A - echelle 11 (2026-11-23)\n📊 Total suivi : 2346 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 47,
+        "concours": 4,
+        "total": 2346
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795385934701",
+      "at": "2026-11-22T22:18:54.701Z",
+      "title": "+27 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Responsable BAF - Clinique — AKDITAL (Al Hoceima) ⏰2027-01-22\n💼 Responsable Comptable Administratif Comptabilité —  (Casablanca)\n💼 Vendeuses expérimente à Aéroport SALE —  (Salé)\n💼 Technicien Informatique (IT) - CASABLANCA —  (Casablanca)\n💼 Analyste Financier Junior (H/F) —  (Casablanca)\n💼 Magasinier-Livreur et administratif —  (Casablanca)\n💼 Responsable administrative (f) a marrakech —  (Marrakech)\n💼 ASSISTANTE COMMERCIAL —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Responsable service formation en Assurance (H/F) Tanger (2026-11-22)\n- Gestionnaire de paie et Administration du personnel (ADP) (2026-11-22)\n- chargé du contrôle des flux de trésorerie (2026-11-22)\n- Lead Technique Devops N3 (F/H) (2026-11-22)\n- Concours — متصرف من الدرجة الثالثة بكلية العلوم الإنسانية و الإجتماعية بالسمارة تخصص لغات أجنبية (2026-11-22)\n📊 Total suivi : 2303 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 27,
+        "concours": 0,
+        "total": 2303
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795352756094",
+      "at": "2026-11-22T13:05:56.094Z",
+      "title": "+12 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 12 nouveauté(s) (cloud)\n🏛️ Concours — Maître de conférences grade A - echelle 11 — Ecole Nationale d’Agriculture de Meknès (Meknès) ⏰2026-11-23\n🏛️ Concours — Technicien de 3ème grade - echelle 9 — Ecole Nationale Supérieure des Mines de Rabat (Rabat) ⏰2026-11-23\n🏛️ Concours — TELECONSEILLER — Atlas On Line /groupe RAM (Maroc) ⏰2026-11-23\n🏛️ Concours — Adjoint administratif 2ème grade — Archives du Maroc (Maroc) ⏰2026-11-23\n💼 Chauffeur Permis C Nador —  (Nador)\n💼 Aide livreur permis C à Meknès —  (Meknès)\n💼 Techniciens maintenance multitechnique – Marrakech —  (Marrakech)\n💼 Aide en pharmacie —  (Marrakech)\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Responsable service formation en Assurance (H/F) Tanger (2026-11-22)\n- Gestionnaire de paie et Administration du personnel (ADP) (2026-11-22)\n- chargé du contrôle des flux de trésorerie (2026-11-22)\n- Lead Technique Devops N3 (F/H) (2026-11-22)\n- Concours — متصرف من الدرجة الثالثة بكلية العلوم الإنسانية و الإجتماعية بالسمارة تخصص لغات أجنبية (2026-11-22)\n📊 Total suivi : 2276 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 12,
+        "concours": 4,
+        "total": 2276
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795298578897",
+      "at": "2026-11-21T22:02:58.897Z",
+      "title": "+14 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 14 nouveauté(s) (cloud)\n💼 Secrétaire Médicale — AKDITAL (Tanger) ⏰2027-01-21\n💼 Infographiste Packaging - LISSASFA —  (Casablanca)\n💼 Chauffeur Permis C Safi —  (Safi)\n💼 Manutentionnaire à Marrakech- Harbil —  (Marrakech)\n💼 Magasinier Pièces de Rechange / Acheteur —  (Casablanca)\n💼 Préparateur de commandes à Tit Mellil - Mediouna —  (Mediouna)\n💼 Chauffeur Permis C Nador —  (Nador)\n💼 Aide livreur permis C à Meknès —  (Meknès)\n⏰ Deadlines ≤ 3j :\n- Chargé(e) de recrutement IT (2026-11-21)\n- Concours — (Chef de pôle des Opérations - Errachidia (RH 153/2026 (2026-11-21)\n- Concours — (Chef de pôle gestion et commerce - Errachidia (RH 154/2026 (2026-11-21)\n- Concours — (Chef de pôle Tourisme et Hôtellerie -Errachidia (RH 155/2026 (2026-11-21)\n- Concours — (Conseiller(ère) Carrière- Errachidia (RH 156/2026 (2026-11-21)\n📊 Total suivi : 2268 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 14,
+        "concours": 0,
+        "total": 2268
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795266918439",
+      "at": "2026-11-21T13:15:18.439Z",
+      "title": "+14 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 14 nouveauté(s) (cloud)\n💼 Agent Réseau 24/7 (F/H) — CGI Technologies et Solutions Maroc (Fès) ⏰2027-01-21\n💼 Consultant Senior Devops — CGI Technologies et Solutions Maroc (Casablanca) ⏰2027-01-21\n🏛️ Concours — متصرف من الدرجة الثالثة بكلية العلوم الإنسانية و الإجتماعية بالسمارة تخصص لغات أجنبية — Université Ibn Zohr - Agadir (Agadir) ⏰2026-11-22\n🏛️ Concours — Administrateur 3ème grade à la FS Agadir spécialité Physique — Université Ibn Zohr - Agadir (Agadir) ⏰2026-11-22\n🏛️ Concours — Technicien 3ème grade à la Faculté Chariâa d’Agadir spécialité Informatique — Université Ibn Zohr - Agadir (Agadir) ⏰2026-11-22\n🏛️ Concours — تقني من الدرجة الثالثة بكلية الآداب و العلوم الإنسانية بأكادير تخصص Informatique — Université Ibn Zohr - Agadir (Agadir) ⏰2026-11-22\n💼 RESPONSABLE DE DÉVELOPPEMENT – QAI —  (Casablanca)\n💼 RECRUTEMENT – CHEF DE PARTIE —  (Marrakech)\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chargé(e) de recrutement IT (2026-11-21)\n- Concours — (Chef de pôle des Opérations - Errachidia (RH 153/2026 (2026-11-21)\n- Concours — (Chef de pôle gestion et commerce - Errachidia (RH 154/2026 (2026-11-21)\n- Concours — (Chef de pôle Tourisme et Hôtellerie -Errachidia (RH 155/2026 (2026-11-21)\n- Concours — (Conseiller(ère) Carrière- Errachidia (RH 156/2026 (2026-11-21)\n📊 Total suivi : 2254 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 14,
+        "concours": 4,
+        "total": 2254
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795215504906",
+      "at": "2026-11-20T22:58:24.906Z",
+      "title": "+31 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 31 nouveauté(s) (cloud)\n💼 Ingénieur IAM / CIAM — Excel Management Conseil (Rabat) ⏰2027-01-20\n💼 Facilities Analyst — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Customer Experience Manager — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Human Resource Manager — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Ingénieur Marque Industrielle — Safran Nacelles (Casablanca) ⏰2027-01-20\n💼 Real Time Analyst — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Operations Team Leader — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Operations Quality Analyst — Telus Digital (Casablanca) ⏰2027-01-20\n⏰ Deadlines ≤ 3j :\n- Emirates Cabin Crew (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n📊 Total suivi : 2244 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 31,
+        "concours": 0,
+        "total": 2244
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795182669160",
+      "at": "2026-11-20T13:51:09.160Z",
+      "title": "+27 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Magasinier-Cariste — Pratt & Whitney (Nouaceur) ⏰2026-12-07\n💼 Coordinateur(trice) Juridique (H/F) — McDonald's Maroc (Casablanca) ⏰2027-01-20\n💼 Juriste Senior – Immobilier & Développement (H/F) — McDonald's Maroc (Casablanca) ⏰2027-01-20\n💼 Ingénieur Hydraulicien expérimenté — Société de Développement des Services Publics de distribution (Béni Mellal) ⏰2027-01-20\n💼 Directeur Commercial —  (Casablanca) ⏰2027-02-20\n💼 Chef de Produit —  (Casablanca) ⏰2027-01-20\n💼 Chef Comptable —  (Casablanca) ⏰2027-01-20\n💼 Réceptionniste Projet immobilier —  (Casablanca) ⏰2027-01-20\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Emirates Cabin Crew (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n📊 Total suivi : 2213 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 27,
+        "concours": 4,
+        "total": 2213
+      },
+      "kind": "nouvelles-offres"
+    },
+    {
+      "id": "n1795130692805",
+      "at": "2026-11-19T23:24:52.805Z",
+      "title": "+27 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Délégué(e) Commercial(e) – Dispositifs Médicaux — Longevitek (Casablanca) ⏰2027-01-19\n💼 Délégué(e) Commercial(e) – Dispositifs Médicaux — Longevitek (Rabat) ⏰2027-01-19\n💼 Responsable Planification et Pilotage — Excel Management Conseil (Salé) ⏰2027-01-19\n💼 Responsable Comptabilité Bancaire — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-19\n💼 Logistic Support - Contrat Projet — Manpower Agences (Casablanca) ⏰2027-01-19\n💼 Assistante Comptable — Foods and Goods (Bouskoura) ⏰2027-01-19\n💼 Brand Manager (H/F) - Sales & Marketing — Foods and Goods (Bouskoura) ⏰2027-01-19\n💼 Chargé (e) de l'administration RH et paie H/F — Université Internationale de Rabat (UIR) (Rabat) ⏰2027-01-19\n⏰ Deadlines ≤ 3j :\n- Concours — (Conseiller en Orientation - Errachidia (RH 140/2026 (2026-11-19)\n- Concours — (Responsable de la ferme pédagogique - Guelmim (RH 141/2026 (2026-11-19)\n- Concours — (Formateur en Management hôtelier - Errachidia (RH 142/2026 (2026-11-19)\n- Emirates Cabin Crew (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n📊 Total suivi : 2189 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 27,
+        "concours": 0,
+        "total": 2189
+      },
+      "kind": "nouvelles-offres"
     }
   ]
 }
