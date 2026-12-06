@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1796598371742",
+    "at": "2026-12-06T23:06:11.742Z",
+    "kind": "nouvelles-offres",
+    "title": "+7 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 7 nouveauté(s) (cloud)\n💼 Superviseur Réseau - Salé — Groupe Label'Vie - Carrefour (Salé) ⏰2027-02-06\n💼 Formateur senior secteur industriel —  (Casablanca)\n💼 Pré vendeur détail à Laayoune —  (Laayoune)\n💼 Livreur détail à Laayoune —  (Laayoune)\n💼 Merchandiser circuit traditionnel à Casablanca —  (Casablanca)\n💼 Cyber Operations Practice Leader (H/F) – audit offensif et PASSI | Rabat — S & SkillZ (Rabat)\n💼 Chargé(e) d’assistance et de coordination technique (H/F) – réseaux fibre optique FTTH, formation rémunérée, débutant(e) accepté(e) | Oujda — Kyntus Morocco (Oujda)\n⏰ Deadlines ≤ 3j :\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- اطار في البيئة و التنمية المستدامة (2026-12-06)\n- اطار في التقنين (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n📊 Total suivi : 2917 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 7,
+      "concours": 0,
+      "total": 2917
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1796573547359",
     "at": "2026-12-06T16:12:27.360Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 33,
       "concours": 0,
       "total": 1781
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794316592175",
-    "at": "2026-11-10T13:16:32.175Z",
-    "kind": "nouvelles-offres",
-    "title": "+30 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 30 nouveauté(s) (cloud)\n💼 Directeur Groupe Achats — CRIT (Casablanca) ⏰2027-01-10\n💼 INGENIEUR EN AUTOMATISME ET INFORMATIQUE INDUSTRIELLE — Mogesse Banking Solutions - MBS (Casablanca) ⏰2027-01-10\n💼 Technicien Qualité (H/F) — Manpower Agences (Contrat Projet) ⏰2027-01-10\n💼 Responsable Enfouissement — Somagec (Rabat) ⏰2027-01-10\n💼 DIRECTEUR GROUPE ACHAT (H/F) — CRIT (Casablanca) ⏰2027-01-10\n💼 Chargé de portefeuille (H/F) — Fondation Arrawaj (Fnideq) ⏰2027-01-10\n💼 Chargé(e) Comptable — Groupe Label'Vie - Carrefour (Casablanca) ⏰2026-12-01\n💼 Attaché Commercial Auto - CDD — Manpower Agences (Casablanca) ⏰2026-12-20\n⏰ Deadlines ≤ 3j :\n- Formateur Germanophone (2026-11-10)\n- Gérant Station de Services (2026-11-10)\n- Chef de Projet Senior Innovation & Intelligence Artificielle (H/F) (2026-11-11)\n- Concours — Chargé(e) scolarité (2026-11-11)\n- Concours — maitre de conférence (2026-11-11)\n📊 Total suivi : 1748 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 30,
-      "concours": 0,
-      "total": 1748
     },
     "trigger": "cloud"
   }

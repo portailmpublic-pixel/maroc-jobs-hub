@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-06T16:12:27.365Z",
+  "updatedAt": "2026-12-06T23:06:11.743Z",
   "phone": "212663369080",
-  "total": 2910,
+  "total": 2917,
   "alerts": [
+    {
+      "id": "n1796598371742",
+      "at": "2026-12-06T23:06:11.742Z",
+      "title": "+7 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 7 nouveauté(s) (cloud)\n💼 Superviseur Réseau - Salé — Groupe Label'Vie - Carrefour (Salé) ⏰2027-02-06\n💼 Formateur senior secteur industriel —  (Casablanca)\n💼 Pré vendeur détail à Laayoune —  (Laayoune)\n💼 Livreur détail à Laayoune —  (Laayoune)\n💼 Merchandiser circuit traditionnel à Casablanca —  (Casablanca)\n💼 Cyber Operations Practice Leader (H/F) – audit offensif et PASSI | Rabat — S & SkillZ (Rabat)\n💼 Chargé(e) d’assistance et de coordination technique (H/F) – réseaux fibre optique FTTH, formation rémunérée, débutant(e) accepté(e) | Oujda — Kyntus Morocco (Oujda)\n⏰ Deadlines ≤ 3j :\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- اطار في البيئة و التنمية المستدامة (2026-12-06)\n- اطار في التقنين (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n📊 Total suivi : 2917 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 7,
+        "concours": 0,
+        "total": 2917
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796573547359",
       "at": "2026-12-06T16:12:27.360Z",
@@ -348,18 +360,6 @@
         "new": 31,
         "concours": 0,
         "total": 2244
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795182669160",
-      "at": "2026-11-20T13:51:09.160Z",
-      "title": "+27 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Magasinier-Cariste — Pratt & Whitney (Nouaceur) ⏰2026-12-07\n💼 Coordinateur(trice) Juridique (H/F) — McDonald's Maroc (Casablanca) ⏰2027-01-20\n💼 Juriste Senior – Immobilier & Développement (H/F) — McDonald's Maroc (Casablanca) ⏰2027-01-20\n💼 Ingénieur Hydraulicien expérimenté — Société de Développement des Services Publics de distribution (Béni Mellal) ⏰2027-01-20\n💼 Directeur Commercial —  (Casablanca) ⏰2027-02-20\n💼 Chef de Produit —  (Casablanca) ⏰2027-01-20\n💼 Chef Comptable —  (Casablanca) ⏰2027-01-20\n💼 Réceptionniste Projet immobilier —  (Casablanca) ⏰2027-01-20\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Emirates Cabin Crew (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n📊 Total suivi : 2213 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 27,
-        "concours": 4,
-        "total": 2213
       },
       "kind": "nouvelles-offres"
     }
