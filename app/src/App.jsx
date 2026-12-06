@@ -3148,6 +3148,22 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
 
   useEffect(() => { setupNotifications(); refresh(false); checkUpdate(); checkAccessNow(); trackServer('ping', session); }, []);
 
+  // Première ouverture : propose l'exclusion de l'optimisation de batterie
+  // pour que les alertes arrivent même après une longue période sans ouvrir
+  // l'application. Une seule fois, puis l'utilisateur peut y revenir via
+  // Profil → Arrière-plan.
+  useEffect(() => {
+    (async () => {
+      try {
+        if (localStorage.getItem('mjh_bg_prompt_v1')) return;
+        const { Capacitor } = await import('@capacitor/core');
+        if (!Capacitor.isNativePlatform()) return;
+        localStorage.setItem('mjh_bg_prompt_v1', '1');
+        setTimeout(() => { ensureAlwaysOn(true); }, 2500);
+      } catch {}
+    })();
+  }, []);
+
   // À chaque ouverture de la page CONCOURS (max. 1 fois / 10 min), on
   // resynchronise la liste officielle : les nouveaux concours apparaissent et
   // les concours clôturés sont retirés sans action de l'utilisateur.

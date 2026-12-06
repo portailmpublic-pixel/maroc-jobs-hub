@@ -1,16 +1,16 @@
 {
-  "versionCode": 46,
-  "versionName": "1.9.19",
+  "versionCode": 47,
+  "versionName": "1.9.20",
   "url": "https://raw.githubusercontent.com/portailmpublic-pixel/maroc-jobs-hub/master/docs/ASSOULI-AUTOX.apk",
   "mirror": "https://portailmpublic-pixel.github.io/maroc-jobs-hub/ASSOULI-AUTOX.apk",
   "mirrors": [
-    "https://cdn.jsdelivr.net/gh/portailmpublic-pixel/maroc-jobs-hub@v1.9.19/docs/ASSOULI-AUTOX.apk",
-    "https://portailmpublic-pixel.github.io/maroc-jobs-hub/ASSOULI-AUTOX.apk?v=46",
-    "https://raw.githubusercontent.com/portailmpublic-pixel/maroc-jobs-hub/master/docs/ASSOULI-AUTOX.apk?v=46",
-    "https://github.com/portailmpublic-pixel/maroc-jobs-hub/releases/download/v1.9.19/ASSOULI-AUTOX.apk"
+    "https://cdn.jsdelivr.net/gh/portailmpublic-pixel/maroc-jobs-hub@v1.9.20/docs/ASSOULI-AUTOX.apk",
+    "https://portailmpublic-pixel.github.io/maroc-jobs-hub/ASSOULI-AUTOX.apk?v=47",
+    "https://raw.githubusercontent.com/portailmpublic-pixel/maroc-jobs-hub/master/docs/ASSOULI-AUTOX.apk?v=47",
+    "https://github.com/portailmpublic-pixel/maroc-jobs-hub/releases/download/v1.9.20/ASSOULI-AUTOX.apk"
   ],
-  "size": 15014896,
-  "sha256": "7efac053b99279f069b0011d2309888a01dad11695a1f48801c326442edcc4df",
-  "notes": "Notifications fiables : une alerte par nouvelle offre (emploi, stage, concours, marché), uniquement les offres inédites, et un toucher ouvre directement la fiche dans l'app. Réception renforcée en arrière-plan (contrôle toutes les 15 min, réveil de secours et autorisation batterie).",
-  "publishedAt": "2026-12-06T18:10:11Z"
+  "size": 15015079,
+  "sha256": "295bae061a06ba257dcbdfc36d238822ddc7db3c18d3cf30373cabf56fdcc851",
+  "notes": "Notifications fiables : une alerte par nouvelle offre (emploi, stage, concours, marché), uniquement les offres inédites, et un toucher ouvre directement la fiche. Réception renforcée en arrière-plan : l'app propose automatiquement l'autorisation batterie au premier lancement.",
+  "publishedAt": "2026-12-06T18:12:47Z"
 }
