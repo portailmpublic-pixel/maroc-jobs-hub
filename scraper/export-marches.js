@@ -227,10 +227,12 @@ const alertOffers = list
   .map((o) => ({
     id: o.id,
     objet: String(o.objet || '').slice(0, 160),
+    organisme: String(o.organisme || '').slice(0, 120),
     ville: o.ville || '',
     region: regionOf(o.ville),
     categorie: o.categorie || '',
     modePassation: o.modePassation || '',
+    keywords: Array.isArray(o.keywords) ? o.keywords.slice(0, 8) : [],
     dateLimiteIso: o.dateLimiteIso || '',
     firstSeenAt: o.firstSeenAt || '',
     status: o.status || '',

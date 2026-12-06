@@ -1481,6 +1481,7 @@ function loadMarchesAlertPrefs(email) {
     regions: Array.isArray(p.regions) ? p.regions.filter(Boolean) : [],
     cities: Array.isArray(p.cities) ? p.cities.filter(Boolean) : [],
     types: Array.isArray(p.types) ? p.types.filter(Boolean) : [],
+    keywords: Array.isArray(p.keywords) ? p.keywords.filter(Boolean).slice(0, 20) : [],
     seen: Array.isArray(p.seen) ? p.seen.map(String) : [],
     seeded: !!p.seeded,
   };
@@ -1503,6 +1504,7 @@ function syncNativeMarchesPrefs(prefs) {
       regions: prefs.scope === 'regions' ? (prefs.regions || []) : [],
       cities: prefs.scope === 'cities' ? (prefs.cities || []) : [],
       types: prefs.types || [],
+      keywords: Array.isArray(prefs.keywords) ? prefs.keywords : [],
     }),
   });
 }
@@ -1526,6 +1528,17 @@ function marcheAlertMatches(m, p) {
     const mode = normTxt(m.modePassation);
     const ok = types.some((x) => cat === x || cat.includes(x) || x.includes(cat) || mode === x);
     if (!ok) return false;
+  }
+  // Mots-clés choisis par l'utilisateur : au moins un doit apparaître dans
+  // l'objet, l'organisme, la catégorie, la ville ou les étiquettes du marché.
+  const kws = Array.isArray(p.keywords) ? p.keywords : [];
+  if (kws.length) {
+    const hay = [
+      m.objet, m.categorie, m.typeProcedure, m.modePassation, m.organisme,
+      m.ville, m.ref,
+      ...(Array.isArray(m.keywords) ? m.keywords.map(kwLabel) : []),
+    ].filter(Boolean).join(' ');
+    if (!matchesAlertKeywords(kws, hay)) return false;
   }
   if (p.scope === 'country') return true;
   if (p.scope === 'regions') {
@@ -1887,6 +1900,34 @@ function matchesKeyword(terms, text) {
   });
 }
 
+// Normalisation des mots-clés d'alerte : contrairement à normText (limité à
+// l'alphabet latin), on conserve les lettres arabes pour que l'utilisateur
+// puisse saisir un mot-clé dans les deux langues.
+function normAlertKw(s) {
+  return String(s || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[’']/g, ' ')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim();
+}
+
+// Vrai si au moins un des mots-clés est présent dans le texte (préfixe pour
+// les mots de plus de 3 lettres, correspondance exacte pour les plus courts).
+function matchesAlertKeywords(keywords, text) {
+  const terms = (keywords || []).map(normAlertKw).filter(Boolean);
+  if (!terms.length) return true;
+  const hay = normAlertKw(text);
+  if (!hay) return false;
+  const tokens = hay.split(' ').filter(Boolean);
+  return terms.some((t) => {
+    if (t.includes(' ')) return hay.includes(t);
+    if (t.length <= 3) return tokens.includes(t);
+    return tokens.some((tok) => tok.startsWith(t));
+  });
+}
+
 function catSlug(s) {
   return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
@@ -1969,6 +2010,7 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
   const mAlertMarchesRef = useRef(null);
   const mAlertLastSeenRef = useRef('');
   const [mAlertCity, setMAlertCity] = useState('');
+  const [mAlertKeyword, setMAlertKeyword] = useState('');
   const [pendingMarcheId, setPendingMarcheId] = useState('');
   const updateInfoRef = useRef(null);
   const updateAutoRef = useRef('');
@@ -2571,15 +2613,42 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
     setMAlertCity('');
   }
 
+  function addMAlertKeyword(raw) {
+    const k = String(raw == null ? '' : raw).trim().replace(/\s+/g, ' ').slice(0, 40);
+    if (!k) return;
+    const cur = mAlertRef.current;
+    const list = Array.isArray(cur.keywords) ? cur.keywords : [];
+    const exists = list.some((x) => normAlertKw(x) === normAlertKw(k));
+    if (!exists && list.length < 20) {
+      const next = { ...cur, keywords: [...list, k] };
+      persistMAlert(next);
+      syncNativeMarchesPrefs(next);
+    }
+    setMAlertKeyword('');
+  }
+
+  function toggleMAlertKeyword(k) {
+    const cur = mAlertRef.current;
+    const list = Array.isArray(cur.keywords) ? cur.keywords : [];
+    const has = list.some((x) => normAlertKw(x) === normAlertKw(k));
+    const nextList = has
+      ? list.filter((x) => normAlertKw(x) !== normAlertKw(k))
+      : (list.length < 20 ? [...list, k] : list);
+    const next = { ...cur, keywords: nextList };
+    persistMAlert(next);
+    syncNativeMarchesPrefs(next);
+  }
+
   function clearMAlertFilters() {
-    const next = { ...mAlertRef.current, scope: 'country', regions: [], cities: [], types: [] };
+    const next = { ...mAlertRef.current, scope: 'country', regions: [], cities: [], types: [], keywords: [] };
     persistMAlert(next);
     syncNativeMarchesPrefs(next);
     showToast('Filtres Marchés réinitialisés');
   }
 
   async function testMAlertNotification() {
-    const sample = marches.find((m) => m.status !== 'closed') || marches[0];
+    const matching = marches.filter((m) => m.status !== 'closed' && marcheAlertMatches(m, mAlertRef.current));
+    const sample = matching[0] || marches.find((m) => m.status !== 'closed') || marches[0];
     const body = sample
       ? `${sample.objet || 'Consultation'} — ${sample.ville || 'Maroc'}`
       : 'Exemple de nouvelle consultation. Touchez pour ouvrir l’offre directement.';
@@ -3415,12 +3484,12 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
     return () => { alive = false; };
   }, [session.email]);
 
-  const mAlertKey = `${mAlert.enabled}|${mAlert.scope}|${mAlert.regions.join(',')}|${mAlert.cities.join(',')}|${mAlert.types.join(',')}`;
+  const mAlertKey = `${mAlert.enabled}|${mAlert.scope}|${mAlert.regions.join(',')}|${mAlert.cities.join(',')}|${mAlert.types.join(',')}|${mAlert.keywords.join(',')}`;
   useEffect(() => {
     if (!mAlertReady) return;
     if (!mArchAllowed) {
       // Accès retiré (ou pas encore accordé) : on coupe les alertes natives.
-      syncNativeMarchesPrefs({ enabled: false, scope: 'country', regions: [], cities: [], types: [] });
+      syncNativeMarchesPrefs({ enabled: false, scope: 'country', regions: [], cities: [], types: [], keywords: [] });
       return;
     }
     syncNativeMarchesPrefs(mAlertRef.current);
@@ -3428,7 +3497,7 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
 
   // Déconnexion : le worker ne doit plus notifier pour ce compte.
   useEffect(() => () => {
-    syncNativeMarchesPrefs({ enabled: false, scope: 'country', regions: [], cities: [], types: [] });
+    syncNativeMarchesPrefs({ enabled: false, scope: 'country', regions: [], cities: [], types: [], keywords: [] });
   }, []);
 
   // Chaque nouvelle consultation correspondant aux filtres déclenche une
@@ -3636,7 +3705,8 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
         ? (mAlert.regions.length ? mAlert.regions.join(', ') : 'aucune région sélectionnée')
         : (mAlert.cities.length ? mAlert.cities.join(', ') : 'aucune ville sélectionnée');
     const types = mAlert.types.length ? mAlert.types.join(', ') : 'tous les types';
-    return `Alertes : ${types} — ${zone}.`;
+    const kws = mAlert.keywords.length ? `mots-clés : ${mAlert.keywords.join(', ')}` : 'tous les mots-clés';
+    return `Alertes : ${types} — ${zone} — ${kws}.`;
   }, [mAlert]);
 
   function mDeadline(m) {
@@ -4128,6 +4198,31 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
                   ))}
                 </div>
               </div>
+              <div className="smart-group">
+                <div className="smart-head"><b>Mots-clés</b><span>{mAlert.keywords.length ? `${mAlert.keywords.length} choisi${mAlert.keywords.length > 1 ? 's' : ''}` : 'Tous (aucun filtre)'}</span></div>
+                {mAlert.keywords.length > 0 && (
+                  <div className="smart-chips">
+                    {mAlert.keywords.map((k) => (
+                      <button key={k} className="on" onClick={() => toggleMAlertKeyword(k)}>{k}<small>×</small></button>
+                    ))}
+                  </div>
+                )}
+                <div className="smart-chips">
+                  {mTopKws.filter((k) => !mAlert.keywords.some((x) => normAlertKw(x) === normAlertKw(k.label))).map((k) => (
+                    <button key={k.id} onClick={() => toggleMAlertKeyword(k.label)}>{k.label}<small>{mKwCounts[k.id] || 0}</small></button>
+                  ))}
+                </div>
+                <div className="m-alert-city-add">
+                  <input
+                    value={mAlertKeyword}
+                    onChange={(e) => setMAlertKeyword(e.target.value)}
+                    placeholder="Ex : topographie, eau, informatique…"
+                    onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); addMAlertKeyword(mAlertKeyword); } }}
+                  />
+                  <button onClick={() => addMAlertKeyword(mAlertKeyword)}><Icon n="plus" size={16} />Ajouter</button>
+                </div>
+                <p className="setup-note smart-note" style={{ marginTop: 8 }}>Laissez vide pour recevoir tous les marchés de votre zone. Chaque mot-clé saisi filtre les notifications : l’offre doit en contenir au moins un.</p>
+              </div>
               <div className="smart-summary"><Icon n="target" size={14} /><span>{mAlertSummary}</span></div>
               <div className="smart-actions">
                 <button className="smart-test" onClick={testMAlertNotification}><Icon n="bell" size={16} />Tester l’alerte Marchés</button>
@@ -4135,7 +4230,7 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
               </div>
             </>
           ) : (
-            <p className="smart-off">Activez l’interrupteur pour choisir le type de marché, une ou plusieurs régions, des villes précises ou tout le Maroc.</p>
+            <p className="smart-off">Activez l’interrupteur pour choisir le type de marché, une ou plusieurs régions, des villes précises ou tout le Maroc, puis ajoutez vos mots-clés pour ne recevoir que les offres qui vous intéressent.</p>
           )}
         </section>
       )}

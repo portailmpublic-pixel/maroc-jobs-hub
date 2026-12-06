@@ -178,7 +178,7 @@ public class AppControlPlugin extends Plugin {
 
     // ---- Alertes Marchés publics (accès admin requis côté WebView) ----
 
-    /** Enregistre les filtres Marchés (type, régions, villes, pays). */
+    /** Enregistre les filtres Marchés (type, régions, villes, pays, mots-clés). */
     @PluginMethod
     public void saveMarchesPrefs(PluginCall call) {
         JSObject ret = new JSObject();

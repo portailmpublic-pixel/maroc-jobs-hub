@@ -297,11 +297,12 @@ public class UpdateWorker extends Worker {
         JSONArray types = p.optJSONArray("types");
         JSONArray regions = p.optJSONArray("regions");
         JSONArray cities = p.optJSONArray("cities");
+        JSONArray keywords = p.optJSONArray("keywords");
         boolean allCountry = p.optBoolean("allCountry", true);
 
         List<JSONObject> matched = new ArrayList<>();
         for (JSONObject o : fresh) {
-            if (marcheMatches(o, types, regions, cities, allCountry)) matched.add(o);
+            if (marcheMatches(o, types, regions, cities, allCountry, keywords)) matched.add(o);
         }
         if (matched.isEmpty()) return true;
 
@@ -330,7 +331,7 @@ public class UpdateWorker extends Worker {
 
     /** Vrai si la consultation correspond au type et à la zone choisis. */
     private static boolean marcheMatches(JSONObject o, JSONArray types, JSONArray regions,
-                                         JSONArray cities, boolean allCountry) {
+                                         JSONArray cities, boolean allCountry, JSONArray keywords) {
         if ("closed".equalsIgnoreCase(o.optString("status", ""))) return false;
 
         if (types != null && types.length() > 0) {
@@ -346,6 +347,25 @@ public class UpdateWorker extends Worker {
                 }
             }
             if (!ok) return false;
+        }
+
+        // Mots-clés choisis par l'utilisateur : au moins un doit apparaître
+        // dans le texte du marché (objet, organisme, catégorie, ville, tags).
+        if (keywords != null && keywords.length() > 0) {
+            StringBuilder sb = new StringBuilder();
+            sb.append(o.optString("objet", "")).append(' ')
+              .append(o.optString("categorie", "")).append(' ')
+              .append(o.optString("modePassation", "")).append(' ')
+              .append(o.optString("organisme", "")).append(' ')
+              .append(o.optString("ville", "")).append(' ')
+              .append(o.optString("region", ""));
+            JSONArray tags = o.optJSONArray("keywords");
+            if (tags != null) {
+                for (int i = 0; i < tags.length(); i++) {
+                    sb.append(' ').append(tags.optString(i, ""));
+                }
+            }
+            if (!matchesAlertKeywords(keywords, sb.toString())) return false;
         }
 
         if (allCountry) return true;
@@ -519,6 +539,35 @@ public class UpdateWorker extends Worker {
         if (s == null) return "";
         String n = Normalizer.normalize(s, Normalizer.Form.NFD).replaceAll("\\p{M}", "");
         return n.toLowerCase(Locale.ROOT).replaceAll("\\s+", " ").trim();
+    }
+
+    /** Normalise en conservant les lettres arabes (mots-clés d'alerte). */
+    private static String normKw(String s) {
+        if (s == null) return "";
+        String n = Normalizer.normalize(s, Normalizer.Form.NFD).replaceAll("\\p{M}", "");
+        n = n.toLowerCase(Locale.ROOT);
+        // Tout caractere non alphanumerique (apostrophes, tirets, ponctuation)
+        // devient un espace : les lettres arabes restent intactes.
+        return n.replaceAll("[^\\p{L}\\p{N}]+", " ").trim();
+    }
+
+    /** Vrai si au moins un mot-clé est contenu dans le texte (préfixe > 3 lettres). */
+    private static boolean matchesAlertKeywords(JSONArray keywords, String text) {
+        String hay = normKw(text);
+        if (hay.isEmpty()) return false;
+        String[] tokens = hay.split(" ");
+        for (int i = 0; i < keywords.length(); i++) {
+            String t = normKw(keywords.optString(i, ""));
+            if (t.isEmpty()) continue;
+            if (t.contains(" ")) {
+                if (hay.contains(t)) return true;
+            } else if (t.length() <= 3) {
+                for (String tok : tokens) if (tok.equals(t)) return true;
+            } else {
+                for (String tok : tokens) if (tok.startsWith(t)) return true;
+            }
+        }
+        return false;
     }
 
     private static Set<String> readSeen(SharedPreferences sp) {
