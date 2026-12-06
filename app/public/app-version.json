@@ -1,16 +1,16 @@
 {
-  "versionCode": 44,
-  "versionName": "1.9.17",
+  "versionCode": 45,
+  "versionName": "1.9.18",
   "url": "https://raw.githubusercontent.com/portailmpublic-pixel/maroc-jobs-hub/master/docs/ASSOULI-AUTOX.apk",
   "mirror": "https://portailmpublic-pixel.github.io/maroc-jobs-hub/ASSOULI-AUTOX.apk",
   "mirrors": [
-    "https://cdn.jsdelivr.net/gh/portailmpublic-pixel/maroc-jobs-hub@v1.9.17/docs/ASSOULI-AUTOX.apk",
-    "https://portailmpublic-pixel.github.io/maroc-jobs-hub/ASSOULI-AUTOX.apk?v=44",
-    "https://raw.githubusercontent.com/portailmpublic-pixel/maroc-jobs-hub/master/docs/ASSOULI-AUTOX.apk?v=44",
-    "https://github.com/portailmpublic-pixel/maroc-jobs-hub/releases/download/v1.9.17/ASSOULI-AUTOX.apk"
+    "https://cdn.jsdelivr.net/gh/portailmpublic-pixel/maroc-jobs-hub@v1.9.18/docs/ASSOULI-AUTOX.apk",
+    "https://portailmpublic-pixel.github.io/maroc-jobs-hub/ASSOULI-AUTOX.apk?v=45",
+    "https://raw.githubusercontent.com/portailmpublic-pixel/maroc-jobs-hub/master/docs/ASSOULI-AUTOX.apk?v=45",
+    "https://github.com/portailmpublic-pixel/maroc-jobs-hub/releases/download/v1.9.18/ASSOULI-AUTOX.apk"
   ],
-  "size": 14310340,
-  "sha256": "1ea1a2bad5ace88e34d2ae0dfb550f266b177ea22fbb365718668a991a12bb3d",
-  "notes": "Mise à jour obligatoire vers v1.9.17 : Concours publics depuis Emploi Public (emploi-public.ma/fr/concours-liste) + noms arabes des ministères. Marchés Publics actualisés quotidiennement.",
-  "publishedAt": "2026-11-15T17:13:43Z"
+  "size": 15012976,
+  "sha256": "2fa807c1e75460dceb0ca07ade955fa8bd3b6539ae6218651851add84caf6e37",
+  "notes": "Concours officiels Emploi Public uniquement (fin des offres Dreamjob), sujets & corrigés mis à jour, et alertes Marchés publics filtrables par vos propres mots-clés.",
+  "publishedAt": "2026-12-06T16:36:31Z"
 }
