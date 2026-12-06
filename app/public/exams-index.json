@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:40:42.435Z",
+  "updatedAt": "2026-12-06T16:12:29.976Z",
   "years": [
     2022,
     2023,
@@ -7,108 +7,16 @@
     2025,
     2026
   ],
-  "total": 2,
+  "total": 24,
   "offers": [
     {
-      "id": "dreamjob-hassan1er",
-      "title": "Concours Université Hassan 1er — 12 postes",
-      "company": "Université Hassan 1er",
-      "specialty": "",
-      "fonction": "",
-      "city": "Settat",
-      "url": "https://www.dreamjob.ma",
-      "familyLabel": "Éducation / Enseignement",
-      "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/dreamjob-hassan1er-2022-sujet-v7.pdf",
-          "size": 9377
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/dreamjob-hassan1er-2022-corrige-v7.pdf",
-          "size": 6892
-        },
-        {
-          "year": 2023,
-          "kind": "sujet",
-          "title": "Sujet 2023",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/dreamjob-hassan1er-2023-sujet-v7.pdf",
-          "size": 9417
-        },
-        {
-          "year": 2023,
-          "kind": "corrige",
-          "title": "Corrigé 2023",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/dreamjob-hassan1er-2023-corrige-v7.pdf",
-          "size": 6892
-        },
-        {
-          "year": 2024,
-          "kind": "sujet",
-          "title": "Sujet 2024",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/dreamjob-hassan1er-2024-sujet-v7.pdf",
-          "size": 9428
-        },
-        {
-          "year": 2024,
-          "kind": "corrige",
-          "title": "Corrigé 2024",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/dreamjob-hassan1er-2024-corrige-v7.pdf",
-          "size": 6885
-        },
-        {
-          "year": 2025,
-          "kind": "sujet",
-          "title": "Sujet 2025",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/dreamjob-hassan1er-2025-sujet-v7.pdf",
-          "size": 9400
-        },
-        {
-          "year": 2025,
-          "kind": "corrige",
-          "title": "Corrigé 2025",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/dreamjob-hassan1er-2025-corrige-v7.pdf",
-          "size": 6882
-        },
-        {
-          "year": 2026,
-          "kind": "sujet",
-          "title": "Sujet 2026",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/dreamjob-hassan1er-2026-sujet-v7.pdf",
-          "size": 9420
-        },
-        {
-          "year": 2026,
-          "kind": "corrige",
-          "title": "Corrigé 2026",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/dreamjob-hassan1er-2026-corrige-v7.pdf",
-          "size": 6898
-        }
-      ]
-    },
-    {
-      "id": "dreamjob-sntl10",
-      "title": "Concours SNTL 2026 — 10 postes",
-      "company": "SNTL",
-      "specialty": "",
-      "fonction": "",
-      "city": "Maroc",
-      "url": "https://www.dreamjob.ma",
+      "id": "emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358",
+      "title": "تقني من الدرجة الثالثة - سُلمْ 9",
+      "company": "وزارة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة",
+      "specialty": "- التعمير والهندسة المعمارية والهندسة المدنية والبناء أو رسام مساح في البناء، - تدبير المقاولات أو المحاسبة والمالية أو مسير مكتب، - الشبكات المعلوماتية، - البرمجة المعلوماتية، - تقنيات كتابة الإدارة، - السمعي البصري تخص",
+      "fonction": "تقني من الدرجة الثالثة - سُلمْ 9",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358",
       "familyLabel": "Culture générale + logique",
       "files": [
         {
@@ -116,99 +24,1571 @@
           "kind": "sujet",
           "title": "Sujet 2022",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/dreamjob-sntl10-2022-sujet-v7.pdf",
-          "size": 9098
+          "file": "exams/emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358-2022-sujet-v7.pdf",
+          "size": 9454
         },
         {
           "year": 2022,
           "kind": "corrige",
           "title": "Corrigé 2022",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/dreamjob-sntl10-2022-corrige-v7.pdf",
-          "size": 6461
+          "file": "exams/emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358-2022-corrige-v7.pdf",
+          "size": 6816
         },
         {
           "year": 2023,
           "kind": "sujet",
           "title": "Sujet 2023",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/dreamjob-sntl10-2023-sujet-v7.pdf",
-          "size": 9108
+          "file": "exams/emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358-2023-sujet-v7.pdf",
+          "size": 9464
         },
         {
           "year": 2023,
           "kind": "corrige",
           "title": "Corrigé 2023",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/dreamjob-sntl10-2023-corrige-v7.pdf",
-          "size": 6467
+          "file": "exams/emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358-2023-corrige-v7.pdf",
+          "size": 6822
         },
         {
           "year": 2024,
           "kind": "sujet",
           "title": "Sujet 2024",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/dreamjob-sntl10-2024-sujet-v7.pdf",
-          "size": 9152
+          "file": "exams/emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358-2024-sujet-v7.pdf",
+          "size": 9508
         },
         {
           "year": 2024,
           "kind": "corrige",
           "title": "Corrigé 2024",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/dreamjob-sntl10-2024-corrige-v7.pdf",
-          "size": 6499
+          "file": "exams/emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358-2024-corrige-v7.pdf",
+          "size": 6854
         },
         {
           "year": 2025,
           "kind": "sujet",
           "title": "Sujet 2025",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/dreamjob-sntl10-2025-sujet-v7.pdf",
-          "size": 9124
+          "file": "exams/emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358-2025-sujet-v7.pdf",
+          "size": 9480
         },
         {
           "year": 2025,
           "kind": "corrige",
           "title": "Corrigé 2025",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/dreamjob-sntl10-2025-corrige-v7.pdf",
-          "size": 6507
+          "file": "exams/emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358-2025-corrige-v7.pdf",
+          "size": 6862
         },
         {
           "year": 2026,
           "kind": "sujet",
           "title": "Sujet 2026",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/dreamjob-sntl10-2026-sujet-v7.pdf",
-          "size": 9116
+          "file": "exams/emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358-2026-sujet-v7.pdf",
+          "size": 9472
         },
         {
           "year": 2026,
           "kind": "corrige",
           "title": "Corrigé 2026",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/dreamjob-sntl10-2026-corrige-v7.pdf",
-          "size": 6508
+          "file": "exams/emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358-2026-corrige-v7.pdf",
+          "size": 6863
         }
       ]
     },
     {
-      "id": "emploi-public-08b09353-5bd4-41ea-a636-890ac5fc5896",
-      "title": "Concours — Maitre de conférences à la Faculté des sciences appliquées à Ouarzazate spécialité Informatique",
-      "company": "Université Ibn Zohr - Agadir",
-      "specialty": "Informatique",
-      "fonction": "Maitre de conférences à la Faculté des sciences appliquées à Ouarzazate spécialité Informatique",
-      "city": "Ouarzazate",
-      "url": "https://www.emploi-public.ma/fr/concours/details/08b09353-5bd4-41ea-a636-890ac5fc5896",
-      "familyLabel": "Informatique / Développement",
+      "id": "emploi-public-5af8bed9-4956-466b-89f1-b1bb561a16fe",
+      "title": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "company": "وزارة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة",
+      "specialty": "- قانون العقود والعقار، - الأداء السياسي والمؤسساتي، - قانون الأعمال والجبايات، - الهندسة المالية والمحاسباتية، - إنتاج المحتوى السمعي البصري والرقمي، - العلاقات والتعاون الدولي",
+      "fonction": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/5af8bed9-4956-466b-89f1-b1bb561a16fe",
+      "familyLabel": "Culture générale + logique",
       "files": [
         {
           "year": 2022,
           "kind": "sujet",
           "title": "Sujet 2022",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-08b09353-5bd4-41ea-a636-890ac5fc5896-2022-sujet-v7.pdf",
+          "file": "exams/emploi-public-5af8bed9-4956-466b-89f1-b1bb561a16fe-2022-sujet-v7.pdf",
+          "size": 9378
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-5af8bed9-4956-466b-89f1-b1bb561a16fe-2022-corrige-v7.pdf",
+          "size": 6740
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-5af8bed9-4956-466b-89f1-b1bb561a16fe-2023-sujet-v7.pdf",
+          "size": 9388
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-5af8bed9-4956-466b-89f1-b1bb561a16fe-2023-corrige-v7.pdf",
+          "size": 6746
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-5af8bed9-4956-466b-89f1-b1bb561a16fe-2024-sujet-v7.pdf",
+          "size": 9432
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-5af8bed9-4956-466b-89f1-b1bb561a16fe-2024-corrige-v7.pdf",
+          "size": 6778
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-5af8bed9-4956-466b-89f1-b1bb561a16fe-2025-sujet-v7.pdf",
+          "size": 9404
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-5af8bed9-4956-466b-89f1-b1bb561a16fe-2025-corrige-v7.pdf",
+          "size": 6786
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-5af8bed9-4956-466b-89f1-b1bb561a16fe-2026-sujet-v7.pdf",
+          "size": 9396
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-5af8bed9-4956-466b-89f1-b1bb561a16fe-2026-corrige-v7.pdf",
+          "size": 6787
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-33d57a78-3cc1-4712-8369-bcf43e9c1173",
+      "title": "مهندس دولة من الدرجة الأولى - سُلمْ 11",
+      "company": "وزارة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة",
+      "specialty": "- نظم المعلومات الجغرافية، - الطبوغرافيا، - هندسة المباني أو المباني والقناطر والطرق، - الإحصاء، - نظم المعلومات وقواعد البيانات",
+      "fonction": "مهندس دولة من الدرجة الأولى - سُلمْ 11",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/33d57a78-3cc1-4712-8369-bcf43e9c1173",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-33d57a78-3cc1-4712-8369-bcf43e9c1173-2022-sujet-v7.pdf",
+          "size": 9333
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-33d57a78-3cc1-4712-8369-bcf43e9c1173-2022-corrige-v7.pdf",
+          "size": 6695
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-33d57a78-3cc1-4712-8369-bcf43e9c1173-2023-sujet-v7.pdf",
+          "size": 9343
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-33d57a78-3cc1-4712-8369-bcf43e9c1173-2023-corrige-v7.pdf",
+          "size": 6701
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-33d57a78-3cc1-4712-8369-bcf43e9c1173-2024-sujet-v7.pdf",
+          "size": 9387
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-33d57a78-3cc1-4712-8369-bcf43e9c1173-2024-corrige-v7.pdf",
+          "size": 6733
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-33d57a78-3cc1-4712-8369-bcf43e9c1173-2025-sujet-v7.pdf",
+          "size": 9359
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-33d57a78-3cc1-4712-8369-bcf43e9c1173-2025-corrige-v7.pdf",
+          "size": 6741
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-33d57a78-3cc1-4712-8369-bcf43e9c1173-2026-sujet-v7.pdf",
+          "size": 9351
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-33d57a78-3cc1-4712-8369-bcf43e9c1173-2026-corrige-v7.pdf",
+          "size": 6742
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-e1a586c9-a947-44b0-8c70-c5b21f8cfe95",
+      "title": "مساعد تقني من الدرجة الثانية",
+      "company": "وزارة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة",
+      "specialty": "- ميكانيك السيرات ومصلح العربات",
+      "fonction": "مساعد تقني من الدرجة الثانية",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/e1a586c9-a947-44b0-8c70-c5b21f8cfe95",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-e1a586c9-a947-44b0-8c70-c5b21f8cfe95-2022-sujet-v7.pdf",
+          "size": 9190
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-e1a586c9-a947-44b0-8c70-c5b21f8cfe95-2022-corrige-v7.pdf",
+          "size": 6553
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-e1a586c9-a947-44b0-8c70-c5b21f8cfe95-2023-sujet-v7.pdf",
+          "size": 9200
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-e1a586c9-a947-44b0-8c70-c5b21f8cfe95-2023-corrige-v7.pdf",
+          "size": 6559
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-e1a586c9-a947-44b0-8c70-c5b21f8cfe95-2024-sujet-v7.pdf",
+          "size": 9244
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-e1a586c9-a947-44b0-8c70-c5b21f8cfe95-2024-corrige-v7.pdf",
+          "size": 6591
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-e1a586c9-a947-44b0-8c70-c5b21f8cfe95-2025-sujet-v7.pdf",
+          "size": 9216
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-e1a586c9-a947-44b0-8c70-c5b21f8cfe95-2025-corrige-v7.pdf",
+          "size": 6599
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-e1a586c9-a947-44b0-8c70-c5b21f8cfe95-2026-sujet-v7.pdf",
+          "size": 9208
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-e1a586c9-a947-44b0-8c70-c5b21f8cfe95-2026-corrige-v7.pdf",
+          "size": 6600
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-4d1c1105-cae9-43b3-b290-e759505a302a",
+      "title": "مهندس معماري من الدرجة الأولى - سُلمْ 11",
+      "company": "وزارة إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة",
+      "specialty": "- الهندسة المعمارية",
+      "fonction": "مهندس معماري من الدرجة الأولى - سُلمْ 11",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/4d1c1105-cae9-43b3-b290-e759505a302a",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4d1c1105-cae9-43b3-b290-e759505a302a-2022-sujet-v7.pdf",
+          "size": 9190
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4d1c1105-cae9-43b3-b290-e759505a302a-2022-corrige-v7.pdf",
+          "size": 6553
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4d1c1105-cae9-43b3-b290-e759505a302a-2023-sujet-v7.pdf",
+          "size": 9200
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4d1c1105-cae9-43b3-b290-e759505a302a-2023-corrige-v7.pdf",
+          "size": 6559
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4d1c1105-cae9-43b3-b290-e759505a302a-2024-sujet-v7.pdf",
+          "size": 9244
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4d1c1105-cae9-43b3-b290-e759505a302a-2024-corrige-v7.pdf",
+          "size": 6591
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4d1c1105-cae9-43b3-b290-e759505a302a-2025-sujet-v7.pdf",
+          "size": 9216
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4d1c1105-cae9-43b3-b290-e759505a302a-2025-corrige-v7.pdf",
+          "size": 6599
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4d1c1105-cae9-43b3-b290-e759505a302a-2026-sujet-v7.pdf",
+          "size": 9208
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4d1c1105-cae9-43b3-b290-e759505a302a-2026-corrige-v7.pdf",
+          "size": 6600
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-86a279ff-f686-4348-ad71-dfec56eff637",
+      "title": "ممرض من الدرجة الأولى - سُلمْ 10",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- مممرضين",
+      "fonction": "ممرض من الدرجة الأولى - سُلمْ 10",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/86a279ff-f686-4348-ad71-dfec56eff637",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-86a279ff-f686-4348-ad71-dfec56eff637-2022-sujet-v7.pdf",
+          "size": 9110
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-86a279ff-f686-4348-ad71-dfec56eff637-2022-corrige-v7.pdf",
+          "size": 6473
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-86a279ff-f686-4348-ad71-dfec56eff637-2023-sujet-v7.pdf",
+          "size": 9120
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-86a279ff-f686-4348-ad71-dfec56eff637-2023-corrige-v7.pdf",
+          "size": 6479
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-86a279ff-f686-4348-ad71-dfec56eff637-2024-sujet-v7.pdf",
+          "size": 9164
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-86a279ff-f686-4348-ad71-dfec56eff637-2024-corrige-v7.pdf",
+          "size": 6511
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-86a279ff-f686-4348-ad71-dfec56eff637-2025-sujet-v7.pdf",
+          "size": 9136
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-86a279ff-f686-4348-ad71-dfec56eff637-2025-corrige-v7.pdf",
+          "size": 6519
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-86a279ff-f686-4348-ad71-dfec56eff637-2026-sujet-v7.pdf",
+          "size": 9128
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-86a279ff-f686-4348-ad71-dfec56eff637-2026-corrige-v7.pdf",
+          "size": 6520
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-cba82f29-a071-4361-8de6-52b03ebe7104",
+      "title": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "company": "وزارة التعليم العالي والبحث العلمي والابتكار",
+      "specialty": "- علوم التدبير",
+      "fonction": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/cba82f29-a071-4361-8de6-52b03ebe7104",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-cba82f29-a071-4361-8de6-52b03ebe7104-2022-sujet-v7.pdf",
+          "size": 9130
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-cba82f29-a071-4361-8de6-52b03ebe7104-2022-corrige-v7.pdf",
+          "size": 6493
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-cba82f29-a071-4361-8de6-52b03ebe7104-2023-sujet-v7.pdf",
+          "size": 9140
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-cba82f29-a071-4361-8de6-52b03ebe7104-2023-corrige-v7.pdf",
+          "size": 6499
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-cba82f29-a071-4361-8de6-52b03ebe7104-2024-sujet-v7.pdf",
+          "size": 9184
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-cba82f29-a071-4361-8de6-52b03ebe7104-2024-corrige-v7.pdf",
+          "size": 6531
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-cba82f29-a071-4361-8de6-52b03ebe7104-2025-sujet-v7.pdf",
+          "size": 9156
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-cba82f29-a071-4361-8de6-52b03ebe7104-2025-corrige-v7.pdf",
+          "size": 6539
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-cba82f29-a071-4361-8de6-52b03ebe7104-2026-sujet-v7.pdf",
+          "size": 9148
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-cba82f29-a071-4361-8de6-52b03ebe7104-2026-corrige-v7.pdf",
+          "size": 6540
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-7e420de1-8966-4368-90fb-d80f4e230cd0",
+      "title": "ملحق قضائي - سُلمْ 10",
+      "company": "المجلس الأعلى للسلطة القضائية",
+      "specialty": "- القضاء العادي",
+      "fonction": "ملحق قضائي - سُلمْ 10",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7e420de1-8966-4368-90fb-d80f4e230cd0",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-7e420de1-8966-4368-90fb-d80f4e230cd0-2022-sujet-v7.pdf",
+          "size": 9103
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-7e420de1-8966-4368-90fb-d80f4e230cd0-2022-corrige-v7.pdf",
+          "size": 6466
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-7e420de1-8966-4368-90fb-d80f4e230cd0-2023-sujet-v7.pdf",
+          "size": 9113
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-7e420de1-8966-4368-90fb-d80f4e230cd0-2023-corrige-v7.pdf",
+          "size": 6472
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-7e420de1-8966-4368-90fb-d80f4e230cd0-2024-sujet-v7.pdf",
+          "size": 9157
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-7e420de1-8966-4368-90fb-d80f4e230cd0-2024-corrige-v7.pdf",
+          "size": 6504
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-7e420de1-8966-4368-90fb-d80f4e230cd0-2025-sujet-v7.pdf",
+          "size": 9129
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-7e420de1-8966-4368-90fb-d80f4e230cd0-2025-corrige-v7.pdf",
+          "size": 6512
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-7e420de1-8966-4368-90fb-d80f4e230cd0-2026-sujet-v7.pdf",
+          "size": 9121
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-7e420de1-8966-4368-90fb-d80f4e230cd0-2026-corrige-v7.pdf",
+          "size": 6513
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-32478282-4603-43aa-954e-d392e3e2ff29",
+      "title": "صيدلي من الدرجة الأولى - سُلمْ 11",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- صيادلة",
+      "fonction": "صيدلي من الدرجة الأولى - سُلمْ 11",
+      "city": "جهة الداخلة وادي الذهب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/32478282-4603-43aa-954e-d392e3e2ff29",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-32478282-4603-43aa-954e-d392e3e2ff29-2022-sujet-v7.pdf",
+          "size": 9110
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-32478282-4603-43aa-954e-d392e3e2ff29-2022-corrige-v7.pdf",
+          "size": 6473
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-32478282-4603-43aa-954e-d392e3e2ff29-2023-sujet-v7.pdf",
+          "size": 9120
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-32478282-4603-43aa-954e-d392e3e2ff29-2023-corrige-v7.pdf",
+          "size": 6479
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-32478282-4603-43aa-954e-d392e3e2ff29-2024-sujet-v7.pdf",
+          "size": 9164
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-32478282-4603-43aa-954e-d392e3e2ff29-2024-corrige-v7.pdf",
+          "size": 6511
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-32478282-4603-43aa-954e-d392e3e2ff29-2025-sujet-v7.pdf",
+          "size": 9136
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-32478282-4603-43aa-954e-d392e3e2ff29-2025-corrige-v7.pdf",
+          "size": 6519
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-32478282-4603-43aa-954e-d392e3e2ff29-2026-sujet-v7.pdf",
+          "size": 9128
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-32478282-4603-43aa-954e-d392e3e2ff29-2026-corrige-v7.pdf",
+          "size": 6520
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-46848b75-a509-4f90-a5c4-3a1b67f0f6f9",
+      "title": "اطار في البيئة و التنمية المستدامة",
+      "company": "الوكالة الوطنية للموانئ",
+      "specialty": "",
+      "fonction": "اطار في البيئة و التنمية المستدامة",
+      "city": "جهة مراكش - أسفي",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/46848b75-a509-4f90-a5c4-3a1b67f0f6f9",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-46848b75-a509-4f90-a5c4-3a1b67f0f6f9-2022-sujet-v7.pdf",
+          "size": 9129
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-46848b75-a509-4f90-a5c4-3a1b67f0f6f9-2022-corrige-v7.pdf",
+          "size": 6492
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-46848b75-a509-4f90-a5c4-3a1b67f0f6f9-2023-sujet-v7.pdf",
+          "size": 9139
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-46848b75-a509-4f90-a5c4-3a1b67f0f6f9-2023-corrige-v7.pdf",
+          "size": 6498
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-46848b75-a509-4f90-a5c4-3a1b67f0f6f9-2024-sujet-v7.pdf",
+          "size": 9183
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-46848b75-a509-4f90-a5c4-3a1b67f0f6f9-2024-corrige-v7.pdf",
+          "size": 6530
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-46848b75-a509-4f90-a5c4-3a1b67f0f6f9-2025-sujet-v7.pdf",
+          "size": 9155
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-46848b75-a509-4f90-a5c4-3a1b67f0f6f9-2025-corrige-v7.pdf",
+          "size": 6538
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-46848b75-a509-4f90-a5c4-3a1b67f0f6f9-2026-sujet-v7.pdf",
+          "size": 9147
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-46848b75-a509-4f90-a5c4-3a1b67f0f6f9-2026-corrige-v7.pdf",
+          "size": 6539
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-a5c0c683-2674-468d-b8a5-f4410d28a30c",
+      "title": "اطار في التقنين",
+      "company": "الوكالة الوطنية للموانئ",
+      "specialty": "",
+      "fonction": "اطار في التقنين",
+      "city": "جهة الدرالبيضاء - سطات",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/a5c0c683-2674-468d-b8a5-f4410d28a30c",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-a5c0c683-2674-468d-b8a5-f4410d28a30c-2022-sujet-v7.pdf",
+          "size": 9091
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-a5c0c683-2674-468d-b8a5-f4410d28a30c-2022-corrige-v7.pdf",
+          "size": 6454
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-a5c0c683-2674-468d-b8a5-f4410d28a30c-2023-sujet-v7.pdf",
+          "size": 9101
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-a5c0c683-2674-468d-b8a5-f4410d28a30c-2023-corrige-v7.pdf",
+          "size": 6460
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-a5c0c683-2674-468d-b8a5-f4410d28a30c-2024-sujet-v7.pdf",
+          "size": 9145
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-a5c0c683-2674-468d-b8a5-f4410d28a30c-2024-corrige-v7.pdf",
+          "size": 6492
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-a5c0c683-2674-468d-b8a5-f4410d28a30c-2025-sujet-v7.pdf",
+          "size": 9117
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-a5c0c683-2674-468d-b8a5-f4410d28a30c-2025-corrige-v7.pdf",
+          "size": 6500
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-a5c0c683-2674-468d-b8a5-f4410d28a30c-2026-sujet-v7.pdf",
+          "size": 9109
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-a5c0c683-2674-468d-b8a5-f4410d28a30c-2026-corrige-v7.pdf",
+          "size": 6501
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b",
+      "title": "منصبان (مهندس رئيس مشروع في البيئة وسائق)",
+      "company": "المختبر العمومي للتجارب والدراسات",
+      "specialty": "- هندسة الهيدروليك والبيئة / هندسة العمليات والبيئة / علم الأحياء المائية",
+      "fonction": "منصبان (مهندس رئيس مشروع في البيئة وسائق)",
+      "city": "جهة الدرالبيضاء - سطات",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b-2022-sujet-v7.pdf",
+          "size": 9222
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b-2022-corrige-v7.pdf",
+          "size": 6585
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b-2023-sujet-v7.pdf",
+          "size": 9232
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b-2023-corrige-v7.pdf",
+          "size": 6591
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b-2024-sujet-v7.pdf",
+          "size": 9276
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b-2024-corrige-v7.pdf",
+          "size": 6623
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b-2025-sujet-v7.pdf",
+          "size": 9248
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b-2025-corrige-v7.pdf",
+          "size": 6631
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b-2026-sujet-v7.pdf",
+          "size": 9240
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b-2026-corrige-v7.pdf",
+          "size": 6632
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-3fa18601-690a-4adc-bc53-f5b4636cacdf",
+      "title": "إطار",
+      "company": "وكالة تهيئة ضفتي أبي رقراق",
+      "specialty": "- إدارة الميزانية، - مراقب تسيير، - إداري",
+      "fonction": "إطار",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/3fa18601-690a-4adc-bc53-f5b4636cacdf",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-3fa18601-690a-4adc-bc53-f5b4636cacdf-2022-sujet-v7.pdf",
+          "size": 9144
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-3fa18601-690a-4adc-bc53-f5b4636cacdf-2022-corrige-v7.pdf",
+          "size": 6507
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-3fa18601-690a-4adc-bc53-f5b4636cacdf-2023-sujet-v7.pdf",
+          "size": 9154
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-3fa18601-690a-4adc-bc53-f5b4636cacdf-2023-corrige-v7.pdf",
+          "size": 6513
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-3fa18601-690a-4adc-bc53-f5b4636cacdf-2024-sujet-v7.pdf",
+          "size": 9198
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-3fa18601-690a-4adc-bc53-f5b4636cacdf-2024-corrige-v7.pdf",
+          "size": 6545
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-3fa18601-690a-4adc-bc53-f5b4636cacdf-2025-sujet-v7.pdf",
+          "size": 9170
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-3fa18601-690a-4adc-bc53-f5b4636cacdf-2025-corrige-v7.pdf",
+          "size": 6553
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-3fa18601-690a-4adc-bc53-f5b4636cacdf-2026-sujet-v7.pdf",
+          "size": 9162
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-3fa18601-690a-4adc-bc53-f5b4636cacdf-2026-corrige-v7.pdf",
+          "size": 6554
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-4a766760-a2c7-424b-be18-811cecb52459",
+      "title": "طبيب من الدرجة الأولى - سُلمْ 11",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- أطباء",
+      "fonction": "طبيب من الدرجة الأولى - سُلمْ 11",
+      "city": "جهة الداخلة وادي الذهب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/4a766760-a2c7-424b-be18-811cecb52459",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4a766760-a2c7-424b-be18-811cecb52459-2022-sujet-v7.pdf",
+          "size": 9108
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4a766760-a2c7-424b-be18-811cecb52459-2022-corrige-v7.pdf",
+          "size": 6471
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4a766760-a2c7-424b-be18-811cecb52459-2023-sujet-v7.pdf",
+          "size": 9118
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4a766760-a2c7-424b-be18-811cecb52459-2023-corrige-v7.pdf",
+          "size": 6477
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4a766760-a2c7-424b-be18-811cecb52459-2024-sujet-v7.pdf",
+          "size": 9162
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4a766760-a2c7-424b-be18-811cecb52459-2024-corrige-v7.pdf",
+          "size": 6509
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4a766760-a2c7-424b-be18-811cecb52459-2025-sujet-v7.pdf",
+          "size": 9134
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4a766760-a2c7-424b-be18-811cecb52459-2025-corrige-v7.pdf",
+          "size": 6517
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4a766760-a2c7-424b-be18-811cecb52459-2026-sujet-v7.pdf",
+          "size": 9126
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4a766760-a2c7-424b-be18-811cecb52459-2026-corrige-v7.pdf",
+          "size": 6518
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e",
+      "title": "تقني من الدرجة الثالثة - سُلمْ 9",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- تقني",
+      "fonction": "تقني من الدرجة الثالثة - سُلمْ 9",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/91221b77-0392-49e0-8e6c-b1ca9bb70b9e",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2022-sujet-v7.pdf",
+          "size": 9107
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2022-corrige-v7.pdf",
+          "size": 6470
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2023-sujet-v7.pdf",
+          "size": 9117
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2023-corrige-v7.pdf",
+          "size": 6476
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2024-sujet-v7.pdf",
+          "size": 9161
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2024-corrige-v7.pdf",
+          "size": 6508
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2025-sujet-v7.pdf",
+          "size": 9133
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2025-corrige-v7.pdf",
+          "size": 6516
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2026-sujet-v7.pdf",
+          "size": 9125
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2026-corrige-v7.pdf",
+          "size": 6517
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-7d32403a-c665-4897-9772-13e69b32b643",
+      "title": "صيدلي من الدرجة الأولى - سُلمْ 11",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- صيادلة",
+      "fonction": "صيدلي من الدرجة الأولى - سُلمْ 11",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7d32403a-c665-4897-9772-13e69b32b643",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-7d32403a-c665-4897-9772-13e69b32b643-2022-sujet-v7.pdf",
+          "size": 9110
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-7d32403a-c665-4897-9772-13e69b32b643-2022-corrige-v7.pdf",
+          "size": 6473
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-7d32403a-c665-4897-9772-13e69b32b643-2023-sujet-v7.pdf",
+          "size": 9120
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-7d32403a-c665-4897-9772-13e69b32b643-2023-corrige-v7.pdf",
+          "size": 6479
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-7d32403a-c665-4897-9772-13e69b32b643-2024-sujet-v7.pdf",
+          "size": 9164
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-7d32403a-c665-4897-9772-13e69b32b643-2024-corrige-v7.pdf",
+          "size": 6511
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-7d32403a-c665-4897-9772-13e69b32b643-2025-sujet-v7.pdf",
+          "size": 9136
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-7d32403a-c665-4897-9772-13e69b32b643-2025-corrige-v7.pdf",
+          "size": 6519
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-7d32403a-c665-4897-9772-13e69b32b643-2026-sujet-v7.pdf",
+          "size": 9128
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-7d32403a-c665-4897-9772-13e69b32b643-2026-corrige-v7.pdf",
+          "size": 6520
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922",
+      "title": "طبيب من الدرجة الأولى - سُلمْ 11",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- أطباء",
+      "fonction": "طبيب من الدرجة الأولى - سُلمْ 11",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9d21f49c-97f2-47af-83e0-33d28ee13922",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922-2022-sujet-v7.pdf",
+          "size": 9108
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922-2022-corrige-v7.pdf",
+          "size": 6471
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922-2023-sujet-v7.pdf",
+          "size": 9118
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922-2023-corrige-v7.pdf",
+          "size": 6477
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922-2024-sujet-v7.pdf",
+          "size": 9162
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922-2024-corrige-v7.pdf",
+          "size": 6509
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922-2025-sujet-v7.pdf",
+          "size": 9134
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922-2025-corrige-v7.pdf",
+          "size": 6517
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922-2026-sujet-v7.pdf",
+          "size": 9126
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922-2026-corrige-v7.pdf",
+          "size": 6518
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d",
+      "title": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "company": "وزارة الفلاحة والصيد البحري والسيادة الغذائية - قطاع الفلاحة",
+      "specialty": "- - التدبير الإداري والمالي / التدبير المالي والمحاسباتي / المالية / المحاسبة؛، - - الموارد البشرية، - - التسويق الاستراتيجي، - - التواصل، - - القانون الدولي /العلاقات الدولية، - - هندسة البيانات / البيانات الضخمة / علوم",
+      "fonction": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/a1c6e668-6fb2-470a-818c-6d6b8d5f574d",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2022-sujet-v7.pdf",
           "size": 9458
         },
         {
@@ -216,635 +1596,83 @@
           "kind": "corrige",
           "title": "Corrigé 2022",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-08b09353-5bd4-41ea-a636-890ac5fc5896-2022-corrige-v7.pdf",
-          "size": 6992
+          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2022-corrige-v7.pdf",
+          "size": 6820
         },
         {
           "year": 2023,
           "kind": "sujet",
           "title": "Sujet 2023",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-08b09353-5bd4-41ea-a636-890ac5fc5896-2023-sujet-v7.pdf",
-          "size": 9493
+          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2023-sujet-v7.pdf",
+          "size": 9468
         },
         {
           "year": 2023,
           "kind": "corrige",
           "title": "Corrigé 2023",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-08b09353-5bd4-41ea-a636-890ac5fc5896-2023-corrige-v7.pdf",
-          "size": 7000
+          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2023-corrige-v7.pdf",
+          "size": 6826
         },
         {
           "year": 2024,
           "kind": "sujet",
           "title": "Sujet 2024",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-08b09353-5bd4-41ea-a636-890ac5fc5896-2024-sujet-v7.pdf",
-          "size": 9443
+          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2024-sujet-v7.pdf",
+          "size": 9512
         },
         {
           "year": 2024,
           "kind": "corrige",
           "title": "Corrigé 2024",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-08b09353-5bd4-41ea-a636-890ac5fc5896-2024-corrige-v7.pdf",
-          "size": 6918
+          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2024-corrige-v7.pdf",
+          "size": 6858
         },
         {
           "year": 2025,
           "kind": "sujet",
           "title": "Sujet 2025",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-08b09353-5bd4-41ea-a636-890ac5fc5896-2025-sujet-v7.pdf",
-          "size": 9397
+          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2025-sujet-v7.pdf",
+          "size": 9484
         },
         {
           "year": 2025,
           "kind": "corrige",
           "title": "Corrigé 2025",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-08b09353-5bd4-41ea-a636-890ac5fc5896-2025-corrige-v7.pdf",
-          "size": 6861
+          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2025-corrige-v7.pdf",
+          "size": 6866
         },
         {
           "year": 2026,
           "kind": "sujet",
           "title": "Sujet 2026",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-08b09353-5bd4-41ea-a636-890ac5fc5896-2026-sujet-v7.pdf",
-          "size": 9389
+          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2026-sujet-v7.pdf",
+          "size": 9476
         },
         {
           "year": 2026,
           "kind": "corrige",
           "title": "Corrigé 2026",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-08b09353-5bd4-41ea-a636-890ac5fc5896-2026-corrige-v7.pdf",
-          "size": 6842
+          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2026-corrige-v7.pdf",
+          "size": 6867
         }
       ]
     },
     {
-      "id": "emploi-public-a082b027-6772-43c0-b60e-e9437140229f",
-      "title": "Concours — Maitre de conférences à la Fac.d'Economie et de Gestion de Taroudant Spécialité Mathématiques appliquéess",
-      "company": "Université Ibn Zohr - Agadir",
-      "specialty": "Mathématiques appliquéess",
-      "fonction": "Maitre de conférences à la Fac.d'Economie et de Gestion de Taroudant Spécialité Mathématiques appliquéess",
-      "city": "Taroudant",
-      "url": "https://www.emploi-public.ma/fr/concours/details/a082b027-6772-43c0-b60e-e9437140229f",
-      "familyLabel": "Administration / Gestion",
-      "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-a082b027-6772-43c0-b60e-e9437140229f-2022-sujet-v7.pdf",
-          "size": 9675
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-a082b027-6772-43c0-b60e-e9437140229f-2022-corrige-v7.pdf",
-          "size": 6960
-        },
-        {
-          "year": 2023,
-          "kind": "sujet",
-          "title": "Sujet 2023",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-a082b027-6772-43c0-b60e-e9437140229f-2023-sujet-v7.pdf",
-          "size": 9616
-        },
-        {
-          "year": 2023,
-          "kind": "corrige",
-          "title": "Corrigé 2023",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-a082b027-6772-43c0-b60e-e9437140229f-2023-corrige-v7.pdf",
-          "size": 6864
-        },
-        {
-          "year": 2024,
-          "kind": "sujet",
-          "title": "Sujet 2024",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-a082b027-6772-43c0-b60e-e9437140229f-2024-sujet-v7.pdf",
-          "size": 9604
-        },
-        {
-          "year": 2024,
-          "kind": "corrige",
-          "title": "Corrigé 2024",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-a082b027-6772-43c0-b60e-e9437140229f-2024-corrige-v7.pdf",
-          "size": 6839
-        },
-        {
-          "year": 2025,
-          "kind": "sujet",
-          "title": "Sujet 2025",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-a082b027-6772-43c0-b60e-e9437140229f-2025-sujet-v7.pdf",
-          "size": 9625
-        },
-        {
-          "year": 2025,
-          "kind": "corrige",
-          "title": "Corrigé 2025",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-a082b027-6772-43c0-b60e-e9437140229f-2025-corrige-v7.pdf",
-          "size": 6861
-        },
-        {
-          "year": 2026,
-          "kind": "sujet",
-          "title": "Sujet 2026",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-a082b027-6772-43c0-b60e-e9437140229f-2026-sujet-v7.pdf",
-          "size": 9627
-        },
-        {
-          "year": 2026,
-          "kind": "corrige",
-          "title": "Corrigé 2026",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-a082b027-6772-43c0-b60e-e9437140229f-2026-corrige-v7.pdf",
-          "size": 6860
-        }
-      ]
-    },
-    {
-      "id": "emploi-public-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1",
-      "title": "Concours — Maîtres de Conférences en Médecine et Pharmacie session 10 Décembre 2026 à la Faculté de Médecine et Pharmacie Tanger",
-      "company": "Université Abdelmalek Essaâdi - Tétouan",
-      "specialty": "s médicales, pharmaceutiques ou odontologiques et de cinq ans pour les spécialités chirurgicales ou la spécialité de médecine interne. 2 ; Dossier de candidature : ; Demande manuscrite adressée au doyen de la faculté de ",
-      "fonction": "Maîtres de Conférences en Médecine et Pharmacie session 10 Décembre 2026 à la Faculté de Médecine et Pharmacie Tanger",
-      "city": "Tanger",
-      "url": "https://www.emploi-public.ma/fr/concours/details/debd09a4-a7a0-44e6-ab97-9b17ee80e6e1",
-      "familyLabel": "Éducation / Enseignement",
-      "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1-2022-sujet-v7.pdf",
-          "size": 9805
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1-2022-corrige-v7.pdf",
-          "size": 7320
-        },
-        {
-          "year": 2023,
-          "kind": "sujet",
-          "title": "Sujet 2023",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1-2023-sujet-v7.pdf",
-          "size": 9845
-        },
-        {
-          "year": 2023,
-          "kind": "corrige",
-          "title": "Corrigé 2023",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1-2023-corrige-v7.pdf",
-          "size": 7320
-        },
-        {
-          "year": 2024,
-          "kind": "sujet",
-          "title": "Sujet 2024",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1-2024-sujet-v7.pdf",
-          "size": 9856
-        },
-        {
-          "year": 2024,
-          "kind": "corrige",
-          "title": "Corrigé 2024",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1-2024-corrige-v7.pdf",
-          "size": 7313
-        },
-        {
-          "year": 2025,
-          "kind": "sujet",
-          "title": "Sujet 2025",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1-2025-sujet-v7.pdf",
-          "size": 9828
-        },
-        {
-          "year": 2025,
-          "kind": "corrige",
-          "title": "Corrigé 2025",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1-2025-corrige-v7.pdf",
-          "size": 7310
-        },
-        {
-          "year": 2026,
-          "kind": "sujet",
-          "title": "Sujet 2026",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1-2026-sujet-v7.pdf",
-          "size": 9848
-        },
-        {
-          "year": 2026,
-          "kind": "corrige",
-          "title": "Corrigé 2026",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-debd09a4-a7a0-44e6-ab97-9b17ee80e6e1-2026-corrige-v7.pdf",
-          "size": 7326
-        }
-      ]
-    },
-    {
-      "id": "emploi-public-7779f529-6e55-4b06-bebd-0976c1c2429d",
-      "title": "Concours — Maitre de conférence au profit de la Faculté de Médecine et de Pharmacie Beni Mellal",
-      "company": "Université Hassan II - Casablanca",
-      "specialty": "",
-      "fonction": "Maitre de conférence au profit de la Faculté de Médecine et de Pharmacie Beni Mellal",
-      "city": "Casablanca",
-      "url": "https://www.emploi-public.ma/fr/concours/details/7779f529-6e55-4b06-bebd-0976c1c2429d",
-      "familyLabel": "Éducation / Enseignement",
-      "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-7779f529-6e55-4b06-bebd-0976c1c2429d-2022-sujet-v7.pdf",
-          "size": 9526
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-7779f529-6e55-4b06-bebd-0976c1c2429d-2022-corrige-v7.pdf",
-          "size": 7041
-        },
-        {
-          "year": 2023,
-          "kind": "sujet",
-          "title": "Sujet 2023",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-7779f529-6e55-4b06-bebd-0976c1c2429d-2023-sujet-v7.pdf",
-          "size": 9566
-        },
-        {
-          "year": 2023,
-          "kind": "corrige",
-          "title": "Corrigé 2023",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-7779f529-6e55-4b06-bebd-0976c1c2429d-2023-corrige-v7.pdf",
-          "size": 7041
-        },
-        {
-          "year": 2024,
-          "kind": "sujet",
-          "title": "Sujet 2024",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-7779f529-6e55-4b06-bebd-0976c1c2429d-2024-sujet-v7.pdf",
-          "size": 9577
-        },
-        {
-          "year": 2024,
-          "kind": "corrige",
-          "title": "Corrigé 2024",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-7779f529-6e55-4b06-bebd-0976c1c2429d-2024-corrige-v7.pdf",
-          "size": 7034
-        },
-        {
-          "year": 2025,
-          "kind": "sujet",
-          "title": "Sujet 2025",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-7779f529-6e55-4b06-bebd-0976c1c2429d-2025-sujet-v7.pdf",
-          "size": 9549
-        },
-        {
-          "year": 2025,
-          "kind": "corrige",
-          "title": "Corrigé 2025",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-7779f529-6e55-4b06-bebd-0976c1c2429d-2025-corrige-v7.pdf",
-          "size": 7031
-        },
-        {
-          "year": 2026,
-          "kind": "sujet",
-          "title": "Sujet 2026",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-7779f529-6e55-4b06-bebd-0976c1c2429d-2026-sujet-v7.pdf",
-          "size": 9569
-        },
-        {
-          "year": 2026,
-          "kind": "corrige",
-          "title": "Corrigé 2026",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-7779f529-6e55-4b06-bebd-0976c1c2429d-2026-corrige-v7.pdf",
-          "size": 7047
-        }
-      ]
-    },
-    {
-      "id": "emploi-public-d565309c-3507-4e51-8e97-51382c5c8f37",
-      "title": "Concours — Technicien de 4ème grade - echelle 8",
-      "company": "Province de Boulemane",
-      "specialty": "ou travaux publics Génie civil ; Gestion informatique ou Développement informatique ou système et réseau informatiqueu ; l&#039;urbanisme et l’architecture ; Mécanique des véhicule",
-      "fonction": "Technicien de 4ème grade - echelle 8",
-      "city": "Maroc",
-      "url": "https://www.emploi-public.ma/fr/concours/details/d565309c-3507-4e51-8e97-51382c5c8f37",
-      "familyLabel": "Informatique / Développement",
-      "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-d565309c-3507-4e51-8e97-51382c5c8f37-2022-sujet-v7.pdf",
-          "size": 9596
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-d565309c-3507-4e51-8e97-51382c5c8f37-2022-corrige-v7.pdf",
-          "size": 7129
-        },
-        {
-          "year": 2023,
-          "kind": "sujet",
-          "title": "Sujet 2023",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-d565309c-3507-4e51-8e97-51382c5c8f37-2023-sujet-v7.pdf",
-          "size": 9631
-        },
-        {
-          "year": 2023,
-          "kind": "corrige",
-          "title": "Corrigé 2023",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-d565309c-3507-4e51-8e97-51382c5c8f37-2023-corrige-v7.pdf",
-          "size": 7137
-        },
-        {
-          "year": 2024,
-          "kind": "sujet",
-          "title": "Sujet 2024",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-d565309c-3507-4e51-8e97-51382c5c8f37-2024-sujet-v7.pdf",
-          "size": 9581
-        },
-        {
-          "year": 2024,
-          "kind": "corrige",
-          "title": "Corrigé 2024",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-d565309c-3507-4e51-8e97-51382c5c8f37-2024-corrige-v7.pdf",
-          "size": 7055
-        },
-        {
-          "year": 2025,
-          "kind": "sujet",
-          "title": "Sujet 2025",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-d565309c-3507-4e51-8e97-51382c5c8f37-2025-sujet-v7.pdf",
-          "size": 9535
-        },
-        {
-          "year": 2025,
-          "kind": "corrige",
-          "title": "Corrigé 2025",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-d565309c-3507-4e51-8e97-51382c5c8f37-2025-corrige-v7.pdf",
-          "size": 6998
-        },
-        {
-          "year": 2026,
-          "kind": "sujet",
-          "title": "Sujet 2026",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-d565309c-3507-4e51-8e97-51382c5c8f37-2026-sujet-v7.pdf",
-          "size": 9527
-        },
-        {
-          "year": 2026,
-          "kind": "corrige",
-          "title": "Corrigé 2026",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-d565309c-3507-4e51-8e97-51382c5c8f37-2026-corrige-v7.pdf",
-          "size": 6979
-        }
-      ]
-    },
-    {
-      "id": "emploi-public-ebbcc173-f644-4bd5-9643-86cce4abfc14",
-      "title": "Concours — Technicien de 4ème grade - echelle 8",
-      "company": "Province de Boulemane",
-      "specialty": "Génie civil ou travaux publics ou gros oeuvre ; Gestion informatique ou Développement informatique ou système et réseau informatiqueu",
-      "fonction": "Technicien de 4ème grade - echelle 8",
-      "city": "Maroc",
-      "url": "https://www.emploi-public.ma/fr/concours/details/ebbcc173-f644-4bd5-9643-86cce4abfc14",
-      "familyLabel": "Informatique / Développement",
-      "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-ebbcc173-f644-4bd5-9643-86cce4abfc14-2022-sujet-v7.pdf",
-          "size": 9549
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-ebbcc173-f644-4bd5-9643-86cce4abfc14-2022-corrige-v7.pdf",
-          "size": 7082
-        },
-        {
-          "year": 2023,
-          "kind": "sujet",
-          "title": "Sujet 2023",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-ebbcc173-f644-4bd5-9643-86cce4abfc14-2023-sujet-v7.pdf",
-          "size": 9584
-        },
-        {
-          "year": 2023,
-          "kind": "corrige",
-          "title": "Corrigé 2023",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-ebbcc173-f644-4bd5-9643-86cce4abfc14-2023-corrige-v7.pdf",
-          "size": 7090
-        },
-        {
-          "year": 2024,
-          "kind": "sujet",
-          "title": "Sujet 2024",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-ebbcc173-f644-4bd5-9643-86cce4abfc14-2024-sujet-v7.pdf",
-          "size": 9534
-        },
-        {
-          "year": 2024,
-          "kind": "corrige",
-          "title": "Corrigé 2024",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-ebbcc173-f644-4bd5-9643-86cce4abfc14-2024-corrige-v7.pdf",
-          "size": 7008
-        },
-        {
-          "year": 2025,
-          "kind": "sujet",
-          "title": "Sujet 2025",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-ebbcc173-f644-4bd5-9643-86cce4abfc14-2025-sujet-v7.pdf",
-          "size": 9488
-        },
-        {
-          "year": 2025,
-          "kind": "corrige",
-          "title": "Corrigé 2025",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-ebbcc173-f644-4bd5-9643-86cce4abfc14-2025-corrige-v7.pdf",
-          "size": 6951
-        },
-        {
-          "year": 2026,
-          "kind": "sujet",
-          "title": "Sujet 2026",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-ebbcc173-f644-4bd5-9643-86cce4abfc14-2026-sujet-v7.pdf",
-          "size": 9480
-        },
-        {
-          "year": 2026,
-          "kind": "corrige",
-          "title": "Corrigé 2026",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-ebbcc173-f644-4bd5-9643-86cce4abfc14-2026-corrige-v7.pdf",
-          "size": 6932
-        }
-      ]
-    },
-    {
-      "id": "emploi-public-202fdbb1-e902-4179-bafa-50e95cd181b3",
-      "title": "Concours — Technicien de 4ème grade - echelle 8",
-      "company": "Province de Boulemane",
-      "specialty": "ou travaux publics Génie civil ; Gestion informatique ou Développement informatique ou système et réseau informatique",
-      "fonction": "Technicien de 4ème grade - echelle 8",
-      "city": "Maroc",
-      "url": "https://www.emploi-public.ma/fr/concours/details/202fdbb1-e902-4179-bafa-50e95cd181b3",
-      "familyLabel": "Informatique / Développement",
-      "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-202fdbb1-e902-4179-bafa-50e95cd181b3-2022-sujet-v7.pdf",
-          "size": 9497
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-202fdbb1-e902-4179-bafa-50e95cd181b3-2022-corrige-v7.pdf",
-          "size": 7031
-        },
-        {
-          "year": 2023,
-          "kind": "sujet",
-          "title": "Sujet 2023",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-202fdbb1-e902-4179-bafa-50e95cd181b3-2023-sujet-v7.pdf",
-          "size": 9532
-        },
-        {
-          "year": 2023,
-          "kind": "corrige",
-          "title": "Corrigé 2023",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-202fdbb1-e902-4179-bafa-50e95cd181b3-2023-corrige-v7.pdf",
-          "size": 7039
-        },
-        {
-          "year": 2024,
-          "kind": "sujet",
-          "title": "Sujet 2024",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-202fdbb1-e902-4179-bafa-50e95cd181b3-2024-sujet-v7.pdf",
-          "size": 9482
-        },
-        {
-          "year": 2024,
-          "kind": "corrige",
-          "title": "Corrigé 2024",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-202fdbb1-e902-4179-bafa-50e95cd181b3-2024-corrige-v7.pdf",
-          "size": 6957
-        },
-        {
-          "year": 2025,
-          "kind": "sujet",
-          "title": "Sujet 2025",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-202fdbb1-e902-4179-bafa-50e95cd181b3-2025-sujet-v7.pdf",
-          "size": 9436
-        },
-        {
-          "year": 2025,
-          "kind": "corrige",
-          "title": "Corrigé 2025",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-202fdbb1-e902-4179-bafa-50e95cd181b3-2025-corrige-v7.pdf",
-          "size": 6900
-        },
-        {
-          "year": 2026,
-          "kind": "sujet",
-          "title": "Sujet 2026",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-202fdbb1-e902-4179-bafa-50e95cd181b3-2026-sujet-v7.pdf",
-          "size": 9428
-        },
-        {
-          "year": 2026,
-          "kind": "corrige",
-          "title": "Corrigé 2026",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-202fdbb1-e902-4179-bafa-50e95cd181b3-2026-corrige-v7.pdf",
-          "size": 6881
-        }
-      ]
-    },
-    {
-      "id": "emploi-public-7a067110-eb46-4c15-b12f-bfff189a431c",
-      "title": "Concours — Architecte",
-      "company": "Agence urbaine d'Oued Eddahab Aouserd",
-      "specialty": "",
-      "fonction": "Architecte",
-      "city": "Maroc",
-      "url": "https://www.emploi-public.ma/fr/concours/details/7a067110-eb46-4c15-b12f-bfff189a431c",
+      "id": "emploi-public-6e348f23-624f-4bc8-b7cd-049507d4c8f8",
+      "title": "طبيب من الدرجة الأولى - سُلمْ 11",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- أطباء",
+      "fonction": "طبيب من الدرجة الأولى - سُلمْ 11",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/6e348f23-624f-4bc8-b7cd-049507d4c8f8",
       "familyLabel": "Culture générale + logique",
       "files": [
         {
@@ -852,80 +1680,540 @@
           "kind": "sujet",
           "title": "Sujet 2022",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-7a067110-eb46-4c15-b12f-bfff189a431c-2022-sujet-v7.pdf",
-          "size": 9095
+          "file": "exams/emploi-public-6e348f23-624f-4bc8-b7cd-049507d4c8f8-2022-sujet-v7.pdf",
+          "size": 9108
         },
         {
           "year": 2022,
           "kind": "corrige",
           "title": "Corrigé 2022",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-7a067110-eb46-4c15-b12f-bfff189a431c-2022-corrige-v7.pdf",
-          "size": 6458
+          "file": "exams/emploi-public-6e348f23-624f-4bc8-b7cd-049507d4c8f8-2022-corrige-v7.pdf",
+          "size": 6471
         },
         {
           "year": 2023,
           "kind": "sujet",
           "title": "Sujet 2023",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-7a067110-eb46-4c15-b12f-bfff189a431c-2023-sujet-v7.pdf",
-          "size": 9105
+          "file": "exams/emploi-public-6e348f23-624f-4bc8-b7cd-049507d4c8f8-2023-sujet-v7.pdf",
+          "size": 9118
         },
         {
           "year": 2023,
           "kind": "corrige",
           "title": "Corrigé 2023",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-7a067110-eb46-4c15-b12f-bfff189a431c-2023-corrige-v7.pdf",
-          "size": 6464
+          "file": "exams/emploi-public-6e348f23-624f-4bc8-b7cd-049507d4c8f8-2023-corrige-v7.pdf",
+          "size": 6477
         },
         {
           "year": 2024,
           "kind": "sujet",
           "title": "Sujet 2024",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-7a067110-eb46-4c15-b12f-bfff189a431c-2024-sujet-v7.pdf",
-          "size": 9149
+          "file": "exams/emploi-public-6e348f23-624f-4bc8-b7cd-049507d4c8f8-2024-sujet-v7.pdf",
+          "size": 9162
         },
         {
           "year": 2024,
           "kind": "corrige",
           "title": "Corrigé 2024",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-7a067110-eb46-4c15-b12f-bfff189a431c-2024-corrige-v7.pdf",
-          "size": 6496
+          "file": "exams/emploi-public-6e348f23-624f-4bc8-b7cd-049507d4c8f8-2024-corrige-v7.pdf",
+          "size": 6509
         },
         {
           "year": 2025,
           "kind": "sujet",
           "title": "Sujet 2025",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-7a067110-eb46-4c15-b12f-bfff189a431c-2025-sujet-v7.pdf",
-          "size": 9121
+          "file": "exams/emploi-public-6e348f23-624f-4bc8-b7cd-049507d4c8f8-2025-sujet-v7.pdf",
+          "size": 9134
         },
         {
           "year": 2025,
           "kind": "corrige",
           "title": "Corrigé 2025",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-7a067110-eb46-4c15-b12f-bfff189a431c-2025-corrige-v7.pdf",
-          "size": 6504
+          "file": "exams/emploi-public-6e348f23-624f-4bc8-b7cd-049507d4c8f8-2025-corrige-v7.pdf",
+          "size": 6517
         },
         {
           "year": 2026,
           "kind": "sujet",
           "title": "Sujet 2026",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-7a067110-eb46-4c15-b12f-bfff189a431c-2026-sujet-v7.pdf",
-          "size": 9113
+          "file": "exams/emploi-public-6e348f23-624f-4bc8-b7cd-049507d4c8f8-2026-sujet-v7.pdf",
+          "size": 9126
         },
         {
           "year": 2026,
           "kind": "corrige",
           "title": "Corrigé 2026",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-7a067110-eb46-4c15-b12f-bfff189a431c-2026-corrige-v7.pdf",
+          "file": "exams/emploi-public-6e348f23-624f-4bc8-b7cd-049507d4c8f8-2026-corrige-v7.pdf",
+          "size": 6518
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca",
+      "title": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- متصرفين",
+      "fonction": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/452b86be-aaab-4f8d-aa06-cf054908b8ca",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2022-sujet-v7.pdf",
+          "size": 9112
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2022-corrige-v7.pdf",
+          "size": 6475
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2023-sujet-v7.pdf",
+          "size": 9122
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2023-corrige-v7.pdf",
+          "size": 6481
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2024-sujet-v7.pdf",
+          "size": 9166
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2024-corrige-v7.pdf",
+          "size": 6513
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2025-sujet-v7.pdf",
+          "size": 9138
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2025-corrige-v7.pdf",
+          "size": 6521
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2026-sujet-v7.pdf",
+          "size": 9130
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2026-corrige-v7.pdf",
+          "size": 6522
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34",
+      "title": "متصرف من الدرجة الثالثة - سُلمْ 10",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- متصرفين",
+      "fonction": "متصرف من الدرجة الثالثة - سُلمْ 10",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/b69d525c-df85-47d0-b9fc-ed1f3e891f34",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2022-sujet-v7.pdf",
+          "size": 9112
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2022-corrige-v7.pdf",
+          "size": 6475
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2023-sujet-v7.pdf",
+          "size": 9122
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2023-corrige-v7.pdf",
+          "size": 6481
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2024-sujet-v7.pdf",
+          "size": 9166
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2024-corrige-v7.pdf",
+          "size": 6513
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2025-sujet-v7.pdf",
+          "size": 9138
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2025-corrige-v7.pdf",
+          "size": 6521
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2026-sujet-v7.pdf",
+          "size": 9130
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2026-corrige-v7.pdf",
+          "size": 6522
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-4fe77b06-0d8f-4386-a08a-63f0c7878849",
+      "title": "مهندس دولة من الدرجة الأولى - سُلمْ 11",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- مهندسي",
+      "fonction": "مهندس دولة من الدرجة الأولى - سُلمْ 11",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/4fe77b06-0d8f-4386-a08a-63f0c7878849",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4fe77b06-0d8f-4386-a08a-63f0c7878849-2022-sujet-v7.pdf",
+          "size": 9115
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4fe77b06-0d8f-4386-a08a-63f0c7878849-2022-corrige-v7.pdf",
+          "size": 6478
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4fe77b06-0d8f-4386-a08a-63f0c7878849-2023-sujet-v7.pdf",
+          "size": 9125
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4fe77b06-0d8f-4386-a08a-63f0c7878849-2023-corrige-v7.pdf",
+          "size": 6484
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4fe77b06-0d8f-4386-a08a-63f0c7878849-2024-sujet-v7.pdf",
+          "size": 9169
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4fe77b06-0d8f-4386-a08a-63f0c7878849-2024-corrige-v7.pdf",
+          "size": 6516
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4fe77b06-0d8f-4386-a08a-63f0c7878849-2025-sujet-v7.pdf",
+          "size": 9141
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4fe77b06-0d8f-4386-a08a-63f0c7878849-2025-corrige-v7.pdf",
+          "size": 6524
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-4fe77b06-0d8f-4386-a08a-63f0c7878849-2026-sujet-v7.pdf",
+          "size": 9133
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-4fe77b06-0d8f-4386-a08a-63f0c7878849-2026-corrige-v7.pdf",
+          "size": 6525
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
+      "title": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- تقني",
+      "fonction": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2022-sujet-v7.pdf",
+          "size": 9107
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2022-corrige-v7.pdf",
+          "size": 6470
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2023-sujet-v7.pdf",
+          "size": 9117
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2023-corrige-v7.pdf",
+          "size": 6476
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2024-sujet-v7.pdf",
+          "size": 9161
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2024-corrige-v7.pdf",
+          "size": 6508
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2025-sujet-v7.pdf",
+          "size": 9133
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2025-corrige-v7.pdf",
+          "size": 6516
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2026-sujet-v7.pdf",
+          "size": 9125
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2026-corrige-v7.pdf",
+          "size": 6517
+        }
+      ]
+    },
+    {
+      "id": "emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72",
+      "title": "مساعد تقني من الدرجة الثانية",
+      "company": "وزارة الصحة والحماية الاجتماعية",
+      "specialty": "- مساعد",
+      "fonction": "مساعد تقني من الدرجة الثانية",
+      "city": "المغرب",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/06f2df84-0753-47a3-95b9-4aa040df8c72",
+      "familyLabel": "Culture générale + logique",
+      "files": [
+        {
+          "year": 2022,
+          "kind": "sujet",
+          "title": "Sujet 2022",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2022-sujet-v7.pdf",
+          "size": 9104
+        },
+        {
+          "year": 2022,
+          "kind": "corrige",
+          "title": "Corrigé 2022",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2022-corrige-v7.pdf",
+          "size": 6467
+        },
+        {
+          "year": 2023,
+          "kind": "sujet",
+          "title": "Sujet 2023",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2023-sujet-v7.pdf",
+          "size": 9114
+        },
+        {
+          "year": 2023,
+          "kind": "corrige",
+          "title": "Corrigé 2023",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2023-corrige-v7.pdf",
+          "size": 6473
+        },
+        {
+          "year": 2024,
+          "kind": "sujet",
+          "title": "Sujet 2024",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2024-sujet-v7.pdf",
+          "size": 9158
+        },
+        {
+          "year": 2024,
+          "kind": "corrige",
+          "title": "Corrigé 2024",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2024-corrige-v7.pdf",
           "size": 6505
+        },
+        {
+          "year": 2025,
+          "kind": "sujet",
+          "title": "Sujet 2025",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2025-sujet-v7.pdf",
+          "size": 9130
+        },
+        {
+          "year": 2025,
+          "kind": "corrige",
+          "title": "Corrigé 2025",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2025-corrige-v7.pdf",
+          "size": 6513
+        },
+        {
+          "year": 2026,
+          "kind": "sujet",
+          "title": "Sujet 2026",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2026-sujet-v7.pdf",
+          "size": 9122
+        },
+        {
+          "year": 2026,
+          "kind": "corrige",
+          "title": "Corrigé 2026",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2026-corrige-v7.pdf",
+          "size": 6514
         }
       ]
     }
