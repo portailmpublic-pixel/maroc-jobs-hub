@@ -1319,6 +1319,16 @@ function isStageJob(j) {
   return t.includes('stagiaire') || /(^|[\s(-])stage([\s).,-]|$)/.test(t);
 }
 
+// Concours affichés : uniquement la source officielle Emploi Public et
+// uniquement tant que la date limite n'est pas dépassée. Un concours clôturé
+// disparaît donc automatiquement, même si le cache du téléphone est ancien.
+function isLiveConcours(j) {
+  if (!j || j.kind !== 'concours') return false;
+  if (String(j.source || '').toLowerCase() !== 'emploi-public') return false;
+  const d = daysUntil(j.deadline);
+  return d !== null && d >= 0;
+}
+
 // ============================================================
 //  AUTH — comptes locaux + code de vérification par e-mail
 //  L'e-mail est envoyé DEPUIS portailm.public@gmail.com (SMTP Gmail)
@@ -1924,7 +1934,13 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
   const boot = bootCache();
   const [rawJobs, setRawJobs] = useState(boot.jobs || []);
   // Complète les champs « Informations clés » absents des flux sources.
-  const jobs = useMemo(() => enrichJobs(rawJobs), [rawJobs]);
+  // Les concours clôturés (ou provenant d'une autre source) sont retirés de
+  // toute l'application : la page CONCOURS ne garde que les offres actives
+  // d'Emploi Public jusqu'à leur date limite.
+  const jobs = useMemo(
+    () => enrichJobs(rawJobs).filter((j) => j.kind !== 'concours' || isLiveConcours(j)),
+    [rawJobs]
+  );
   const [updatedAt, setUpdatedAt] = useState(boot.jobsUpdated || '');
   const [loading, setLoading] = useState(!(boot.jobs || []).length);
   const [offline, setOffline] = useState(() => { try { return !navigator.onLine; } catch { return false; } });
@@ -2024,6 +2040,7 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
   const [mGateErr, setMGateErr] = useState('');
   const [mGateMsg, setMGateMsg] = useState('');
   const closingRef = useRef(false);
+  const concoursRefreshRef = useRef(0);
 
   // ---- Fiches locales (pas de sortie vers le navigateur) ----
   function openDetail(type, id) {
@@ -2056,7 +2073,7 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
   const detailRelated = useMemo(() => {
     if (!detailJob) return [];
     const sameFamily = (j) => {
-      if (detail.type === 'concours') return j.kind === 'concours';
+      if (detail.type === 'concours') return isLiveConcours(j);
       if (detail.type === 'stage') return isStageJob(j);
       return j.kind !== 'concours' && !isStageJob(j);
     };
@@ -3042,6 +3059,17 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
 
   useEffect(() => { setupNotifications(); refresh(false); checkUpdate(); checkAccessNow(); trackServer('ping', session); }, []);
 
+  // À chaque ouverture de la page CONCOURS (max. 1 fois / 10 min), on
+  // resynchronise la liste officielle : les nouveaux concours apparaissent et
+  // les concours clôturés sont retirés sans action de l'utilisateur.
+  useEffect(() => {
+    if (tab !== 'concours') return;
+    const now = Date.now();
+    if (now - concoursRefreshRef.current < 10 * 60 * 1000) return;
+    concoursRefreshRef.current = now;
+    refresh(false, true);
+  }, [tab]);
+
   // Fusionne l'historique « déjà vu » du worker Android avec celui du WebView :
   // une offre notifiée en arrière-plan ne sera pas renotifiée à l'ouverture.
   useEffect(() => {
@@ -3207,7 +3235,7 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
 
   // Contextual filter lists: options follow the current page (concours page → concours values, stages → stages values…)
   const baseJobs = useMemo(() => {
-    if (tab === 'concours') return jobs.filter((j) => j.kind === 'concours');
+    if (tab === 'concours') return jobs.filter(isLiveConcours);
     if (tab === 'stages') return jobs.filter(isStageJob);
     if (tab === 'jobs') return jobs.filter((j) => j.kind !== 'concours' && !isStageJob(j));
     return jobs;
@@ -3238,7 +3266,7 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
       if (j.publishedDate && new Date(j.publishedDate) >= weekAgo) thisWeek++;
       const d = daysUntil(j.deadline);
       if (d !== null && d >= 0 && d <= 7) urgent++;
-      if (j.kind === 'concours') concours++;
+      if (isLiveConcours(j)) concours++;
       if (isStageJob(j)) stages++;
     });
     return { total: jobs.length, thisWeek, urgent, concours, stages };
@@ -3304,7 +3332,7 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
   const kinds = useMemo(() => {
     let emploi = 0, concours = 0, stages = 0;
     jobs.forEach((j) => {
-      if (j.kind === 'concours') concours++;
+      if (isLiveConcours(j)) concours++;
       else if (isStageJob(j)) stages++;
       else emploi++;
     });
@@ -4271,13 +4299,20 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
 
       {tab === 'concours' && (
         <main className="feed">
+          <div className="stage-lead">
+            <span className="stage-lead-ic"><Icon n="landmark" size={20} /></span>
+            <div>
+              <b>Concours actifs — Emploi Public</b>
+              <p>Liste officielle emploi-public.ma. Tous les concours encore ouverts sont affichés ; ils disparaissent automatiquement dès la fin de la date limite.</p>
+            </div>
+          </div>
           <div className="list-head">
-            <div><b>{filtered.length}</b><span>concours {query || city || source || specialty || urgentOnly ? 'filtré' + (filtered.length > 1 ? 's' : '') : 'disponible' + (filtered.length > 1 ? 's' : '')}</span></div>
+            <div><b>{filtered.length}</b><span>concours {query || city || source || specialty || urgentOnly ? 'filtré' + (filtered.length > 1 ? 's' : '') : 'actif' + (filtered.length > 1 ? 's' : '')}</span></div>
             <span className="list-sort"><Icon n="calendar" size={13} />Par date limite</span>
           </div>
           {loading && <div className="skeleton-wrap">{[1, 2, 3].map((i) => <div key={i} className="skeleton" />)}</div>}
-          {!loading && filtered.length === 0 && <div className="empty">Aucun concours. Touchez ↻ pour actualiser.</div>}
-          {filtered.slice(0, 80).map((j) => (
+          {!loading && filtered.length === 0 && <div className="empty">Aucun concours actif. Touchez ↻ pour actualiser.</div>}
+          {filtered.map((j) => (
             <OfferCard key={j.id} job={j} type="concours" onOpen={openDetail} saved={isFavorite('concours', j.id)} onSave={toggleFavorite} />
           ))}
         </main>

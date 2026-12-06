@@ -236,10 +236,14 @@ function occupation(job) {
 }
 
 function classify(job) {
-  if (job.kind === 'concours' || job.kind === 'emploi') return job.kind;
-  if (job.source === 'emploi-public') return 'concours';
-  const blob = fold([job.title, job.contract].join(' '));
-  if (blob.includes('concours')) return 'concours';
+  // Seule source de concours autorisée : Emploi Public (emploi-public.ma).
+  const source = String(job.source || '').toLowerCase();
+  if (source === 'emploi-public') {
+    job.source = 'emploi-public';
+    job.sourceLabel = 'Emploi Public';
+    return 'concours';
+  }
+  if (job.kind === 'concours' || job.kind === 'emplois') job.kind = 'emploi';
   return 'emploi';
 }
 

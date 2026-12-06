@@ -31,9 +31,21 @@ function purgeExpiredConcours() {
   const kept = [];
   let purged = 0;
   for (const j of db.jobs) {
-    if (classify(j) === 'concours' && j.deadline && j.deadline < today) {
+    const legacy = /dreamjob/i.test(String(j.source || ''))
+      && (/concours/i.test(String(j.title || '')) || /concours/i.test(String(j.contract || '')));
+    if (legacy) {
       purged++;
       continue;
+    }
+    if (classify(j) === 'concours') {
+      if (!j.deadline || j.deadline < today) {
+        purged++;
+        continue;
+      }
+      if (String(j.source || '') !== 'emploi-public') {
+        purged++;
+        continue;
+      }
     }
     kept.push(j);
   }
@@ -42,6 +54,26 @@ function purgeExpiredConcours() {
     save(db);
   }
   return purged;
+}
+
+function pruneConcours(keepIds) {
+  const db = load();
+  const keep = new Set((keepIds || []).map(String));
+  let removed = 0;
+  db.jobs = db.jobs.filter((j) => {
+    if (classify(j) !== 'concours') return true;
+    if (String(j.source || '') !== 'emploi-public') {
+      removed++;
+      return false;
+    }
+    if (!keep.has(String(j.id))) {
+      removed++;
+      return false;
+    }
+    return true;
+  });
+  if (removed) save(db);
+  return removed;
 }
 
 function save(db) {
@@ -99,4 +131,4 @@ function remove(id) {
   return true;
 }
 
-module.exports = { load, save, upsert, all, insert, remove, purgeExpiredConcours };
+module.exports = { load, save, upsert, all, insert, remove, purgeExpiredConcours, pruneConcours };

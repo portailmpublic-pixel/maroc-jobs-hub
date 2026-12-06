@@ -1,4 +1,4 @@
-const { upsert, load } = require('./db');
+const { upsert, load, pruneConcours } = require('./db');
 const { runAll, SCRAPERS } = require('./scrapers');
 
 const SEED = [
@@ -45,6 +45,10 @@ async function scrapeAndStore(selected) {
   let allJobs = [];
   for (const r of results) allJobs = allJobs.concat(r.jobs);
   const sum = upsert(allJobs);
+  const ep = results.find((r) => r.source === 'emploi-public');
+  if (ep && ep.ok && ep.jobs.length) {
+    sum.prunedConcours = pruneConcours(ep.jobs.map((j) => j.id));
+  }
   console.log(JSON.stringify({ results: results.map((r) => ({ source: r.source, ok: r.ok, count: r.count, error: r.error || null })), store: sum }, null, 2));
 }
 
