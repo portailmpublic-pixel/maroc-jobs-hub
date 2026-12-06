@@ -127,11 +127,17 @@ public class AppControlPlugin extends Plugin {
                 call.resolve(ret);
                 return;
             }
-            UpdateWorker.notifySmartNow(
-                getContext(),
-                "Alerte intelligente",
-                "Exemple : Développeur — Casablanca (CDI). Cette notification utilise une icône différente des alertes générales."
-            );
+            String id = call.getString("id", "");
+            String title = call.getString("title", "Alerte intelligente");
+            String body = call.getString("body", "");
+            if (body == null || body.isEmpty()) {
+                body = "Exemple : Développeur — Casablanca (CDI). Cette notification utilise une icône différente des alertes générales.";
+            }
+            if (id != null && !id.trim().isEmpty()) {
+                UpdateWorker.notifyJobNow(getContext(), "⭐ " + title, body, id.trim(), true);
+            } else {
+                UpdateWorker.notifySmartNow(getContext(), title, body);
+            }
             ret.put("ok", true);
         } catch (Exception ignored) {}
         call.resolve(ret);
@@ -266,24 +272,86 @@ public class AppControlPlugin extends Plugin {
     }
 
     /**
-     * Consomme l'offre Marchés ouverte par un toucher de notification.
-     * MainActivity stocke l'identifiant dans « mjh_pending_open ».
+     * Consomme l'élément ouvert par un toucher de notification.
+     * MainActivity stocke la cible dans « mjh_pending_open ».
      */
     @PluginMethod
     public void getPendingOpen(PluginCall call) {
         JSObject ret = new JSObject();
+        ret.put("jobId", "");
         ret.put("marcheId", "");
+        ret.put("tab", "");
         ret.put("at", 0);
         try {
             SharedPreferences sp = getContext().getSharedPreferences("mjh_pending_open", Context.MODE_PRIVATE);
-            String id = sp.getString("marcheId", "");
+            String jobId = sp.getString("jobId", "");
+            String marcheId = sp.getString("marcheId", "");
+            String tab = sp.getString("tab", "");
             long at = sp.getLong("at", 0);
-            if (id != null && !id.isEmpty()) {
-                sp.edit().remove("marcheId").remove("at").apply();
-                ret.put("marcheId", id);
+            boolean hasJob = jobId != null && !jobId.isEmpty();
+            boolean hasMarche = marcheId != null && !marcheId.isEmpty();
+            boolean hasTab = tab != null && !tab.isEmpty();
+            if (hasJob || hasMarche || hasTab) {
+                sp.edit().remove("jobId").remove("marcheId").remove("tab").remove("at").apply();
+                ret.put("jobId", hasJob ? jobId : "");
+                ret.put("marcheId", hasMarche ? marcheId : "");
+                ret.put("tab", hasTab ? tab : "");
                 ret.put("at", at);
             }
         } catch (Exception ignored) {}
+        call.resolve(ret);
+    }
+
+    /** Vrai si l'application est déjà exclue de l'optimisation de batterie. */
+    @PluginMethod
+    public void isBatteryExempt(PluginCall call) {
+        JSObject ret = new JSObject();
+        ret.put("exempt", false);
+        try {
+            android.os.PowerManager pm =
+                (android.os.PowerManager) getContext().getSystemService(Context.POWER_SERVICE);
+            ret.put("exempt", pm != null && pm.isIgnoringBatteryOptimizations(getContext().getPackageName()));
+        } catch (Exception ignored) {}
+        call.resolve(ret);
+    }
+
+    /**
+     * Demande directement l'exclusion de l'optimisation de batterie : sans
+     * elle, certains téléphones (Xiaomi, Huawei, Samsung…) endorment l'app et
+     * les notifications de fond arrivent en retard ou pas du tout.
+     */
+    @PluginMethod
+    public void requestBatteryExemption(PluginCall call) {
+        JSObject ret = new JSObject();
+        ret.put("ok", false);
+        ret.put("already", false);
+        try {
+            Context ctx = getContext();
+            android.os.PowerManager pm =
+                (android.os.PowerManager) ctx.getSystemService(Context.POWER_SERVICE);
+            if (pm != null && pm.isIgnoringBatteryOptimizations(ctx.getPackageName())) {
+                ret.put("ok", true);
+                ret.put("already", true);
+                call.resolve(ret);
+                return;
+            }
+            Activity activity = getActivity();
+            if (activity == null) { call.resolve(ret); return; }
+            Intent i = new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS);
+            i.setData(Uri.parse("package:" + ctx.getPackageName()));
+            activity.startActivity(i);
+            ret.put("ok", true);
+        } catch (Exception e) {
+            // Certains constructeurs ne proposent pas la demande directe :
+            // on ouvre la liste des applications à exclure.
+            try {
+                Activity activity = getActivity();
+                if (activity != null) {
+                    activity.startActivity(new Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS));
+                    ret.put("ok", true);
+                }
+            } catch (Exception ignored) {}
+        }
         call.resolve(ret);
     }
 }

@@ -4,6 +4,7 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
+import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.os.Build;
 import android.os.Bundle;
@@ -28,38 +29,53 @@ public class MainActivity extends BridgeActivity {
         UpdateWorker.schedule(this);
         askNotificationPermission();
         registerAccessReceiver();
-        captureMarcheIntent(getIntent());
+        captureOpenIntent(getIntent());
     }
 
     /**
-     * Une notification Marchés transmet l'identifiant de l'offre dans l'extra
-     * « mjh_open_marche ». On le stocke pour la WebView (qui peut ne pas être
-     * encore prête) et on prévient l'interface si elle est déjà ouverte.
+     * Une notification transmet l'élément à ouvrir :
+     *  - « mjh_open_job »    : identifiant d'une offre (emploi/stage/concours) ;
+     *  - « mjh_open_marche » : identifiant d'un marché public ;
+     *  - « mjh_open_tab »    : onglet cible (ex. « new ») pour un résumé.
+     * On mémorise la cible pour la WebView (qui peut ne pas être encore prête)
+     * et on prévient l'interface si elle est déjà ouverte.
      */
-    private void captureMarcheIntent(Intent intent) {
+    private void captureOpenIntent(Intent intent) {
         if (intent == null) return;
-        String id = intent.getStringExtra("mjh_open_marche");
-        if (id == null || id.trim().isEmpty()) return;
-        id = id.trim();
-        intent.removeExtra("mjh_open_marche");
-        getSharedPreferences("mjh_pending_open", Context.MODE_PRIVATE)
-            .edit().putString("marcheId", id).putLong("at", System.currentTimeMillis()).apply();
-        dispatchMarcheOpen();
+        String jobId = intent.getStringExtra("mjh_open_job");
+        String marcheId = intent.getStringExtra("mjh_open_marche");
+        String tab = intent.getStringExtra("mjh_open_tab");
+        if (jobId != null) intent.removeExtra("mjh_open_job");
+        if (marcheId != null) intent.removeExtra("mjh_open_marche");
+        if (tab != null) intent.removeExtra("mjh_open_tab");
+
+        jobId = jobId == null ? "" : jobId.trim();
+        marcheId = marcheId == null ? "" : marcheId.trim();
+        tab = tab == null ? "" : tab.trim();
+        if (jobId.isEmpty() && marcheId.isEmpty() && tab.isEmpty()) return;
+
+        SharedPreferences.Editor e = getSharedPreferences("mjh_pending_open", Context.MODE_PRIVATE).edit();
+        if (!jobId.isEmpty()) e.putString("jobId", jobId);
+        if (!marcheId.isEmpty()) e.putString("marcheId", marcheId);
+        if (!tab.isEmpty()) e.putString("tab", tab);
+        e.putLong("at", System.currentTimeMillis()).apply();
+        dispatchOpenTarget();
     }
 
-    private void dispatchMarcheOpen() {
+    private void dispatchOpenTarget() {
         if (bridge == null) return;
         final WebView web = bridge.getWebView();
         if (web == null) return;
         web.post(() -> web.evaluateJavascript(
-            "window.dispatchEvent(new Event('mjh-open-marche'));", null));
+            "window.dispatchEvent(new Event('mjh-open-target'));"
+                + "window.dispatchEvent(new Event('mjh-open-marche'));", null));
     }
 
     @Override
     public void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         setIntent(intent);
-        captureMarcheIntent(intent);
+        captureOpenIntent(intent);
     }
 
     /** Android 13+ : sans cette permission, aucune notification ne peut s'afficher. */

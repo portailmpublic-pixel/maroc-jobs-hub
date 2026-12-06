@@ -1329,6 +1329,14 @@ function isLiveConcours(j) {
   return d !== null && d >= 0;
 }
 
+// Type de fiche à ouvrir pour une offre (utilisé par les liens directs des
+// notifications : emploi, stage ou concours).
+function jobDetailType(j) {
+  if (!j) return 'job';
+  if (j.kind === 'concours') return 'concours';
+  return isStageJob(j) ? 'stage' : 'job';
+}
+
 // ============================================================
 //  AUTH — comptes locaux + code de vérification par e-mail
 //  L'e-mail est envoyé DEPUIS portailm.public@gmail.com (SMTP Gmail)
@@ -2012,6 +2020,8 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
   const [mAlertCity, setMAlertCity] = useState('');
   const [mAlertKeyword, setMAlertKeyword] = useState('');
   const [pendingMarcheId, setPendingMarcheId] = useState('');
+  const [pendingJobId, setPendingJobId] = useState('');
+  const [pendingTab, setPendingTab] = useState('');
   const updateInfoRef = useRef(null);
   const updateAutoRef = useRef('');
   const updatingRef = useRef(false);
@@ -2525,6 +2535,8 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
       next.seeded = true;
       pushSmartSeenNative(next.seen);
       showToast('Alertes intelligentes activées');
+      // Garantit la réception même après une longue période sans ouvrir l'app.
+      ensureAlwaysOn(true);
     } else {
       showToast('Alertes intelligentes désactivées');
     }
@@ -2549,8 +2561,14 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
   }
 
   async function testSmartNotification() {
-    const native = await nativeSmartCall('smartTest');
-    if (native && native.ok) { showToast('Alerte intelligente envoyée'); return; }
+    const p = smartRef.current;
+    const sample = jobs.find((j) => smartMatches(j, p)) || jobs[0];
+    const native = await nativeSmartCall('smartTest', sample ? {
+      id: String(sample.id),
+      title: sample.title || 'Alerte intelligente',
+      body: [sample.city, sample.contract].filter(Boolean).join(' • ') || 'Touchez pour ouvrir la fiche de cette offre.',
+    } : {});
+    if (native && native.ok) { showToast('Alerte intelligente envoyée — touchez-la pour ouvrir l’offre'); return; }
     await setupNotifications();
     const ok = await notifyPhone(
       'Alerte intelligente',
@@ -2579,6 +2597,7 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
       next.seeded = true;
       pushMarchesSeenNative(next.seen);
       showToast('Alertes Marchés activées');
+      ensureAlwaysOn(true);
     } else {
       showToast('Alertes Marchés désactivées');
     }
@@ -2674,13 +2693,28 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
     } catch { showToast('Ouvrez les réglages de notifications Android'); }
   }
 
-  async function allowBackground() {
+  async function ensureAlwaysOn(silent) {
     try {
-      const { Capacitor, registerPlugin } = await import('@capacitor/core');
-      if (!Capacitor.isNativePlatform()) { showToast('Disponible sur Android'); return; }
-      const P = registerPlugin('AppControl');
-      await P.background();
-    } catch { showToast('Ouvrez les réglages Android > Batterie'); }
+      const res = await nativeSmartCall('isBatteryExempt');
+      if (res && res.exempt) {
+        if (!silent) showToast('Notifications d’arrière-plan déjà autorisées ✓');
+        return true;
+      }
+      const req = await nativeSmartCall('requestBatteryExemption');
+      if (!silent) {
+        showToast(req && req.already
+          ? 'Notifications d’arrière-plan déjà autorisées ✓'
+          : 'Autorisez ASSOULI AUTOX à fonctionner en arrière-plan');
+      }
+      return !!(req && req.ok);
+    } catch {
+      if (!silent) showToast('Ouvrez les réglages Android > Batterie');
+      return false;
+    }
+  }
+
+  async function allowBackground() {
+    await ensureAlwaysOn(false);
   }
 
   function clearCache() {
@@ -3061,19 +3095,6 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
         setAlertsUpdated(data.updatedAt || '');
         writeCached('alerts', list);
         writeCached('alertsUpdated', data.updatedAt || '');
-        // Notification immédiate si l'alerte contient de vraies nouveautés
-        try {
-          const top = list[0];
-          if (top && top.at) {
-            const lastAt = localStorage.getItem('mjh_last_alert_at') || '';
-            const fresh = top.counts ? Number(top.counts.new || 0) > 0 : true;
-            localStorage.setItem('mjh_last_alert_at', top.at);
-            if (lastAt && top.at > lastAt && fresh) {
-              const body = String(top.body || '').split('\n').filter(Boolean).slice(0, 3).join(' • ').slice(0, 220);
-              notifyPhone(top.title || 'Alerte nouveautés', body || 'Nouvelles offres disponibles');
-            }
-          }
-        } catch {}
       }
     } catch {}
   }
@@ -3090,11 +3111,10 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
           list = Array.isArray(data) ? data : data.jobs || [];
           upd = data.updatedAt || new Date().toISOString();
           if (list.length) {
-            const prevCount = Number(localStorage.getItem('mjh_last_remote_jobs') || 0);
+            // Les notifications « nouvelle offre » sont gérées par le worker
+            // Android (une par offre, avec ouverture directe de la fiche) :
+            // pas de second avis ici pour éviter les doublons.
             localStorage.setItem('mjh_last_remote_jobs', String(list.length));
-            if (prevCount > 0 && list.length > prevCount) {
-              notifyPhone(`Nouvelles offres • ${list.length - prevCount}`, `${list.length} offres suivies. Ouvrez ASSOULI AUTOX pour les consulter.`);
-            }
             setRawJobs(list); setUpdatedAt(upd); setOffline(false);
             writeCached('jobs', list); writeCached('jobsUpdated', upd);
             if (!silent) showToast(`Actualisé (distant) • ${list.length} offres`);
@@ -3190,15 +3210,22 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
     if (seedOnly || !p.enabled || !fresh.length) return;
     const matched = fresh.filter((j) => smartMatches(j, p));
     if (!matched.length) return;
-    const top = matched.slice(0, 3)
-      .map((j) => `${j.title || 'Offre'}${j.city ? ' — ' + j.city : ''}`)
-      .join(' • ');
-    const extra = matched.length > 3 ? ` • +${matched.length - 3}` : '';
-    notifyPhone(
-      `Alerte intelligente • ${matched.length} nouvelle${matched.length > 1 ? 's' : ''}`,
-      (top + extra).slice(0, 240),
-      { smart: true }
-    );
+    matched.slice(0, 5).forEach((j) => {
+      const sub = [j.city, j.contract].filter(Boolean).join(' • ');
+      notifyPhone(
+        `⭐ ${j.title || 'Nouvelle offre'}`,
+        `${sub || 'Correspond à votre alerte'} — touchez pour ouvrir la fiche`,
+        { smart: true, extra: { jobId: String(j.id) } }
+      );
+    });
+    if (matched.length > 5) {
+      const rest = matched.length - 5;
+      notifyPhone(
+        `Alerte intelligente • ${rest} autre${rest > 1 ? 's' : ''}`,
+        'Touchez pour consulter toutes les nouvelles offres.',
+        { smart: true, extra: { tab: 'new' } }
+      );
+    }
   }, [jobs, smartReady, session.email]);
   // Registre central : envoie la fiche du compte à la boîte Gmail (admin).
   useEffect(() => { registerAccountRecord(session, appVer); }, [appVer]);
@@ -3537,12 +3564,24 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
       notifyPhone(
         `🏛️ Marchés publics • ${rest} autre${rest > 1 ? 's' : ''}`,
         'De nouvelles consultations correspondent à vos filtres.',
-        { marches: true }
+        { marches: true, extra: { tab: 'marches' } }
       );
     }
   }, [marches, mAlertReady, mArchAllowed, session.email]);
 
   // Ouvre l'offre ciblée dès que le catalogue est disponible.
+  useEffect(() => {
+    if (!pendingJobId || !jobs.length) return;
+    const found = jobs.find((j) => String(j.id) === String(pendingJobId));
+    if (found) {
+      setDetail({ type: jobDetailType(found), id: String(found.id) });
+    } else {
+      showToast('Cette offre n’est plus disponible');
+    }
+    setPendingJobId('');
+  }, [pendingJobId, jobs]);
+
+  // Ouvre le marché ciblé dès que le catalogue est disponible.
   useEffect(() => {
     if (!pendingMarcheId || !mArchAllowed) return;
     const found = marches.find((m) => String(m.id) === String(pendingMarcheId));
@@ -3558,28 +3597,38 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
     }
   }, [pendingMarcheId, marches, mArchAllowed]);
 
-  // Récupère l'offre mémorisée par MainActivity lors d'un toucher de
+  // Résumé de notification : ouvre l'onglet demandé (ex. « new »).
+  useEffect(() => {
+    if (!pendingTab) return;
+    if (pendingTab === 'marches' && !mArchAllowed) { setPendingTab(''); return; }
+    goTab(pendingTab);
+    setPendingTab('');
+  }, [pendingTab, mArchAllowed]);
+
+  // Récupère la cible mémorisée par MainActivity lors d'un toucher de
   // notification (démarrage à froid ou retour au premier plan).
   useEffect(() => {
-    if (!mArchAllowed) return undefined;
     let alive = true;
     const consume = async () => {
       const res = await nativeSmartCall('getPendingOpen');
       if (!alive || !res) return;
-      const id = res.marcheId || '';
-      if (id) setPendingMarcheId(String(id));
+      if (res.jobId) setPendingJobId(String(res.jobId));
+      if (res.marcheId) setPendingMarcheId(String(res.marcheId));
+      if (res.tab) setPendingTab(String(res.tab));
     };
     consume();
     const onOpen = () => consume();
+    window.addEventListener('mjh-open-target', onOpen);
     window.addEventListener('mjh-open-marche', onOpen);
     const onVis = () => { if (document.visibilityState === 'visible') consume(); };
     document.addEventListener('visibilitychange', onVis);
     return () => {
       alive = false;
+      window.removeEventListener('mjh-open-target', onOpen);
       window.removeEventListener('mjh-open-marche', onOpen);
       document.removeEventListener('visibilitychange', onVis);
     };
-  }, [mArchAllowed]);
+  }, []);
 
   // Notifications programmées par la WebView : le toucher fournit l'extra
   // « marcheId » via le plugin Capacitor.
@@ -3593,8 +3642,9 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
         const { LocalNotifications } = await import('@capacitor/local-notifications');
         const h = await LocalNotifications.addListener('localNotificationActionPerformed', (action) => {
           const extra = (action && action.notification && action.notification.extra) || {};
-          const id = extra.marcheId || '';
-          if (id) setPendingMarcheId(String(id));
+          if (extra.jobId) setPendingJobId(String(extra.jobId));
+          if (extra.marcheId) setPendingMarcheId(String(extra.marcheId));
+          if (extra.tab) setPendingTab(String(extra.tab));
         });
         if (cancelled) { try { h.remove(); } catch {} return; }
         remove = () => { try { h.remove(); } catch {} };
@@ -4147,7 +4197,7 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
               aria-label="Activer les alertes Marchés publics"
             ><span /></button>
           </div>
-          <p className="setup-note smart-note">Recevez chaque nouvelle consultation qui correspond à vos filtres, avec une <b>icône ambre</b> dédiée. Touchez la notification pour ouvrir l’offre directement dans l’application.</p>
+          <p className="setup-note smart-note">Recevez chaque nouvelle consultation qui correspond à vos filtres, avec une <b>icône ambre</b> dédiée. Touchez la notification pour ouvrir l'offre directement dans l'application. Les contrôles continuent même si l'app est fermée — activez <b>Arrière-plan</b> dans le profil pour une réception garantie.</p>
           {mAlert.enabled ? (
             <>
               <div className="smart-group">
@@ -4626,7 +4676,7 @@ function MainApp({ session, onLogout, themePref, onThemeChange }) {
               <h3><Icon n="bell" size={18} /> Alertes intelligentes</h3>
               <button className={`smart-switch ${smart.enabled ? 'on' : ''}`} onClick={toggleSmartEnabled} role="switch" aria-checked={smart.enabled} aria-label="Activer les alertes intelligentes"><span /></button>
             </div>
-            <p className="setup-note smart-note">Recevez seulement les nouveautés qui vous correspondent. Ces alertes arrivent avec une <b>icône violette</b>, différente des notifications générales.</p>
+            <p className="setup-note smart-note">Recevez seulement les nouveautés qui vous correspondent. Ces alertes arrivent avec une <b>icône violette</b>, différente des notifications générales, et chaque toucher ouvre directement l’offre. Les contrôles continuent même si l’app est fermée — activez <b>Arrière-plan</b> dans le profil pour une réception garantie.</p>
             {smart.enabled ? (
               <>
                 <div className="smart-group">

@@ -68,75 +68,24 @@ public class UpdateWorker extends Worker {
     public Result doWork() {
         Context ctx = getApplicationContext();
         boolean ok = false;
-        String alertsUpdatedAt = "";
 
+        // 1. Emplois / stages / concours : une notification par offre inédite,
+        //    chacune ouvrant directement sa fiche au toucher.
         try {
-            JSONObject root = new JSONObject(http(ALERTS_URL));
-            String updatedAt = root.optString("updatedAt", "");
-            alertsUpdatedAt = updatedAt;
-            int total = root.optInt("total", 0);
-            JSONArray alerts = root.optJSONArray("alerts");
-
-            int newCount = 0;
-            String title = "Nouveautés ASSOULI AUTOX";
-            String text = "";
-
-            if (alerts != null && alerts.length() > 0) {
-                JSONObject a = alerts.optJSONObject(0);
-                if (a != null) {
-                    JSONObject counts = a.optJSONObject("counts");
-                    newCount = counts != null ? counts.optInt("new", 0) : 0;
-                    text = a.optString("body", "");
-                    String t = a.optString("title", "");
-                    if (t.length() > 0) title = t;
-                }
-            }
-
-            SharedPreferences sp = ctx.getSharedPreferences("mjh_notify", Context.MODE_PRIVATE);
-            String last = sp.getString("updatedAt", "");
-
-            if (!updatedAt.isEmpty() && !updatedAt.equals(last)) {
-                sp.edit().putString("updatedAt", updatedAt).apply();
-                if (!last.isEmpty() && newCount > 0) {
-                    String body = text.replaceAll("\\s+", " ").trim();
-                    if (body.length() > 220) body = body.substring(0, 217) + "…";
-                    if (body.isEmpty()) body = newCount + " nouvelle(s) offre(s) — " + total + " suivies";
-                    notifyNow(ctx, newCount + " nouvelle(s) offre(s) • " + total + " suivies", body);
-                }
-            }
-            ok = true;
+            if (checkJobs(ctx)) ok = true;
         } catch (Exception ignored) {}
 
-        // Marchés publics : petit fichier meta (pas les 2 Mo du catalogue).
-        // « newestAt » ne change que lorsqu'une consultation inédite arrive.
+        // 2. Marchés publics : petit fichier meta (pas les 2 Mo du catalogue)
+        //    qui sert de signal pour les alertes ciblées (accès admin requis).
         String marchesNewestAt = "";
         try {
             JSONObject meta = new JSONObject(http(MARCHES_META_URL));
-            String newestAt = meta.optString("newestAt", "");
-            marchesNewestAt = newestAt;
-            int new24 = meta.optInt("new24h", 0);
-            int open = meta.optInt("open", 0);
-            SharedPreferences sp = ctx.getSharedPreferences("mjh_notify", Context.MODE_PRIVATE);
-            String lastMarch = sp.getString("marchesNewestAt", "");
-            if (!newestAt.isEmpty() && !newestAt.equals(lastMarch)) {
-                sp.edit().putString("marchesNewestAt", newestAt).apply();
-                if (!lastMarch.isEmpty() && new24 > 0) {
-                    notifyNow(ctx,
-                        "Marchés publics • " + new24 + " nouveau(x)",
-                        new24 + " nouvelle(s) consultation(s) — " + open + " marchés ouverts à consulter.");
-                }
-            }
+            marchesNewestAt = meta.optString("newestAt", "");
             ok = true;
         } catch (Exception ignored) {}
 
-        // Alertes Marchés ciblées : type / région / villes (accès admin requis).
         try {
             if (checkMarches(ctx, marchesNewestAt)) ok = true;
-        } catch (Exception ignored) {}
-
-        // Alertes intelligentes : uniquement si l'utilisateur les a activées.
-        try {
-            if (checkSmart(ctx, alertsUpdatedAt)) ok = true;
         } catch (Exception ignored) {}
 
         return ok ? Result.success() : Result.retry();
@@ -158,6 +107,21 @@ public class UpdateWorker extends Worker {
                 WORK_NAME, ExistingPeriodicWorkPolicy.UPDATE, req);
 
             // Une vérification rapide à chaque ouverture de l'app.
+            enqueueNow(ctx);
+
+            // Filet de sécurité : même en veille profonde, un réveil toutes les
+            // ~15 min relance le worker si le système a différé WorkManager.
+            AlarmScheduler.schedule(ctx);
+        } catch (Exception ignored) {}
+    }
+
+    /** Lance une vérification immédiate (ouverture de l'app, alarme de secours). */
+    static void enqueueNow(Context ctx) {
+        try {
+            ensureChannel(ctx);
+            Constraints c = new Constraints.Builder()
+                .setRequiredNetworkType(NetworkType.CONNECTED)
+                .build();
             OneTimeWorkRequest once = new OneTimeWorkRequest.Builder(UpdateWorker.class)
                 .setConstraints(c)
                 .setBackoffCriteria(BackoffPolicy.EXPONENTIAL, 15, TimeUnit.MINUTES)
@@ -274,7 +238,7 @@ public class UpdateWorker extends Worker {
             sp.edit().putString("marchesAlertsAt", marchesNewestAt).apply();
         }
 
-        Set<String> seen = readSeen(sp);
+        Set<String> seen = readSeen(sp, "seen");
         boolean seeded = sp.getBoolean("seeded", false);
         List<JSONObject> fresh = new ArrayList<>();
         Set<String> current = new LinkedHashSet<>();
@@ -286,7 +250,7 @@ public class UpdateWorker extends Worker {
             current.add(id);
             if (!seen.contains(id)) fresh.add(o);
         }
-        saveSeen(sp, current);
+        saveSeen(sp, "seen", current);
 
         if (!seeded) {
             sp.edit().putBoolean("seeded", true).apply();
@@ -395,38 +359,27 @@ public class UpdateWorker extends Worker {
     }
 
     /**
-     * Compare jobs.json avec les identifiants déjà vus et notifie uniquement
-     * les nouvelles offres qui correspondent aux filtres enregistrés.
-     * Le premier passage amorce l'historique sans notifier.
+     * Compare jobs-smart.json avec les identifiants déjà vus et notifie
+     * uniquement les offres inédites : une notification par offre (max. 6),
+     * chacune ouvrant directement sa fiche dans l'application. Au-delà, un
+     * résumé ouvre l'onglet « Nouvelles offres ».
+     *
+     * Le premier passage amorce l'historique sans notifier. Quand les alertes
+     * intelligentes sont actives, seules les offres correspondant aux filtres
+     * sont notifiées (le canal général est mis en veille pour éviter les
+     * doublons sur la même offre).
      */
-    private static boolean checkSmart(Context ctx, String alertsUpdatedAt) {
-        SharedPreferences sp = ctx.getSharedPreferences(SMART_PREFS, Context.MODE_PRIVATE);
-        String raw = sp.getString("prefs", "");
-        if (raw == null || raw.isEmpty()) return true;
-        JSONObject p;
-        try { p = new JSONObject(raw); } catch (Exception e) { return true; }
-        if (!p.optBoolean("enabled", false)) return true;
-
-        // Le petit alerts.json sert de signal : s'il n'a pas changé depuis la
-        // dernière vérification, inutile de retélécharger jobs-smart.json.
-        String lastSmartAt = sp.getString("smartAlertsAt", "");
-        if (alertsUpdatedAt != null && !alertsUpdatedAt.isEmpty() && alertsUpdatedAt.equals(lastSmartAt)) {
-            return true;
-        }
-
-        JSONArray cities = p.optJSONArray("cities");
-        JSONArray types = p.optJSONArray("types");
-        JSONArray contracts = p.optJSONArray("contracts");
-
+    private static boolean checkJobs(Context ctx) {
+        SharedPreferences spN = ctx.getSharedPreferences("mjh_notify", Context.MODE_PRIVATE);
         HttpResult res;
         try {
-            res = httpCached(JOBS_URL, sp.getString("jobsEtag", ""));
+            res = httpCached(JOBS_URL, spN.getString("jobsEtag", ""));
         } catch (Exception e) {
             return false;
         }
         if (res.notModified) return true;
         if (res.etag != null && !res.etag.isEmpty()) {
-            sp.edit().putString("jobsEtag", res.etag).apply();
+            spN.edit().putString("jobsEtag", res.etag).apply();
         }
 
         JSONArray jobs;
@@ -442,13 +395,22 @@ public class UpdateWorker extends Worker {
             return false;
         }
         if (jobs == null) return true;
-        if (alertsUpdatedAt != null && !alertsUpdatedAt.isEmpty()) {
-            sp.edit().putString("smartAlertsAt", alertsUpdatedAt).apply();
-        }
 
-        Set<String> seen = readSeen(sp);
-        boolean seeded = sp.getBoolean("seeded", false);
-        List<JSONObject> fresh = new ArrayList<>();
+        SharedPreferences spS = ctx.getSharedPreferences(SMART_PREFS, Context.MODE_PRIVATE);
+        JSONObject smartP = null;
+        try {
+            String raw = spS.getString("prefs", "");
+            if (raw != null && !raw.isEmpty()) smartP = new JSONObject(raw);
+        } catch (Exception ignored) {}
+        boolean smartEnabled = smartP != null && smartP.optBoolean("enabled", false);
+
+        Set<String> seenN = readSeen(spN, "seenJobs");
+        Set<String> seenS = readSeen(spS, "seen");
+        boolean seededN = spN.getBoolean("jobsSeeded", false);
+        boolean seededS = spS.getBoolean("seeded", false);
+
+        List<JSONObject> freshN = new ArrayList<>();
+        List<JSONObject> freshS = new ArrayList<>();
         Set<String> current = new LinkedHashSet<>();
         for (int i = 0; i < jobs.length(); i++) {
             JSONObject j = jobs.optJSONObject(i);
@@ -456,36 +418,70 @@ public class UpdateWorker extends Worker {
             String id = j.optString("id", "");
             if (id.isEmpty()) continue;
             current.add(id);
-            if (!seen.contains(id)) fresh.add(j);
+            if (seededN && !seenN.contains(id)) freshN.add(j);
+            if (seededS && !seenS.contains(id)) freshS.add(j);
         }
-        saveSeen(sp, current);
 
-        if (!seeded) {
-            sp.edit().putBoolean("seeded", true).apply();
-            return true;
-        }
-        if (fresh.isEmpty()) return true;
+        // Historique mis à jour avant notification : une offre n'est notifiée
+        // qu'une seule fois, même si le worker repasse plusieurs fois.
+        saveSeen(spN, "seenJobs", current);
+        spN.edit().putBoolean("jobsSeeded", true).apply();
+        saveSeen(spS, "seen", current);
+        spS.edit().putBoolean("seeded", true).apply();
 
-        List<JSONObject> matched = new ArrayList<>();
-        for (JSONObject j : fresh) {
-            if (smartMatches(j, cities, types, contracts)) matched.add(j);
+        if (smartEnabled) {
+            List<JSONObject> matched = new ArrayList<>();
+            JSONArray cities = smartP.optJSONArray("cities");
+            JSONArray types = smartP.optJSONArray("types");
+            JSONArray contracts = smartP.optJSONArray("contracts");
+            for (JSONObject j : freshS) {
+                if (smartMatches(j, cities, types, contracts)) matched.add(j);
+            }
+            notifyJobList(ctx, matched, true);
+        } else {
+            notifyJobList(ctx, freshN, false);
         }
-        if (matched.isEmpty()) return true;
-
-        String title = "Alerte intelligente • " + matched.size() + " nouvelle" + (matched.size() > 1 ? "s" : "");
-        StringBuilder body = new StringBuilder();
-        for (int i = 0; i < matched.size() && i < 3; i++) {
-            JSONObject j = matched.get(i);
-            if (i > 0) body.append(" • ");
-            body.append(j.optString("title", "Offre"));
-            String city = j.optString("city", "");
-            if (!city.isEmpty()) body.append(" — ").append(city);
-        }
-        if (matched.size() > 3) body.append(" • +").append(matched.size() - 3);
-        String text = body.toString();
-        if (text.length() > 240) text = text.substring(0, 237) + "…";
-        notifySmartNow(ctx, title, text);
         return true;
+    }
+
+    /** Une notification par offre (max. 6) et un résumé pour le reste. */
+    private static void notifyJobList(Context ctx, List<JSONObject> list, boolean smart) {
+        if (list == null || list.isEmpty()) return;
+        int max = 6;
+        int direct = Math.min(list.size(), max);
+        for (int i = 0; i < direct; i++) {
+            JSONObject j = list.get(i);
+            String id = j.optString("id", "");
+            String title = j.optString("title", "Nouvelle offre");
+            if (title.length() > 70) title = title.substring(0, 67) + "…";
+            String city = j.optString("city", "");
+            String contract = j.optString("contract", "");
+            String kind = j.optString("kind", "emploi");
+            String body;
+            if (!city.isEmpty() && !contract.isEmpty()) body = city + " • " + contract;
+            else if (!city.isEmpty()) body = city;
+            else if (!contract.isEmpty()) body = contract;
+            else body = "concours".equalsIgnoreCase(kind) ? "Concours public"
+                : "stage".equalsIgnoreCase(kind) ? "Stage" : "Offre d'emploi";
+            if (smart) {
+                notifyJobNow(ctx, "⭐ " + title, body + " — correspond à votre alerte", id, true);
+            } else {
+                String prefix = "concours".equalsIgnoreCase(kind) ? "🎓 Nouveau concours • "
+                    : "stage".equalsIgnoreCase(kind) ? "🎯 Nouveau stage • " : "💼 Nouvelle offre • ";
+                notifyJobNow(ctx, prefix + title, body, id, false);
+            }
+        }
+        if (list.size() > direct) {
+            int rest = list.size() - direct;
+            notifyTabNow(
+                ctx,
+                (smart ? "⭐ Alertes intelligentes" : "🔔 Nouvelles offres") + " • " + rest
+                    + " autre" + (rest > 1 ? "s" : ""),
+                "Touchez pour consulter toutes les nouvelles offres.",
+                "new",
+                smart
+            );
+        }
     }
 
     private static boolean smartMatches(JSONObject j, JSONArray cities, JSONArray types, JSONArray contracts) {
@@ -570,10 +566,10 @@ public class UpdateWorker extends Worker {
         return false;
     }
 
-    private static Set<String> readSeen(SharedPreferences sp) {
+    private static Set<String> readSeen(SharedPreferences sp, String key) {
         Set<String> set = new LinkedHashSet<>();
         try {
-            JSONArray a = new JSONArray(sp.getString("seen", "[]"));
+            JSONArray a = new JSONArray(sp.getString(key, "[]"));
             for (int i = 0; i < a.length(); i++) {
                 String s = a.optString(i, "");
                 if (!s.isEmpty()) set.add(s);
@@ -582,10 +578,10 @@ public class UpdateWorker extends Worker {
         return set;
     }
 
-    private static void saveSeen(SharedPreferences sp, Collection<String> ids) {
+    private static void saveSeen(SharedPreferences sp, String key, Collection<String> ids) {
         List<String> list = new ArrayList<>(ids);
         if (list.size() > 6000) list = new ArrayList<>(list.subList(list.size() - 6000, list.size()));
-        sp.edit().putString("seen", new JSONArray(list).toString()).apply();
+        sp.edit().putString(key, new JSONArray(list).toString()).apply();
     }
 
     private static String http(String url) throws Exception {
@@ -645,20 +641,45 @@ public class UpdateWorker extends Worker {
         }
     }
 
-    static void notifyNow(Context ctx, String title, String text) {
+    /** Vrai si l'utilisateur autorise les notifications de l'application. */
+    private static boolean notificationsEnabled(Context ctx) {
+        try {
+            NotificationManager nm = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
+            if (nm == null) return false;
+            if (Build.VERSION.SDK_INT >= 24) return nm.areNotificationsEnabled();
+            return true;
+        } catch (Exception e) {
+            return true;
+        }
+    }
+
+    /** Notification « nouvelle offre » : toucher ouvre directement la fiche. */
+    static void notifyJobNow(Context ctx, String title, String text, String jobId, boolean smart) {
         try {
             ensureChannel(ctx);
+            if (!notificationsEnabled(ctx)) return;
             NotificationManager nm = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
             if (nm == null) return;
+            String id = jobId == null ? "" : jobId.trim();
+
             Intent intent = ctx.getPackageManager().getLaunchIntentForPackage(ctx.getPackageName());
+            if (intent == null) intent = new Intent();
+            intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+            if (!id.isEmpty()) intent.putExtra("mjh_open_job", id);
+
             int flags = PendingIntent.FLAG_UPDATE_CURRENT;
             if (Build.VERSION.SDK_INT >= 23) flags |= PendingIntent.FLAG_IMMUTABLE;
-            PendingIntent pi = PendingIntent.getActivity(ctx, 0, intent == null ? new Intent() : intent, flags);
+            int req = smart
+                ? 1000000 + Math.abs(id.hashCode() % 400000)
+                : 500000 + Math.abs(id.hashCode() % 400000);
+            PendingIntent pi = PendingIntent.getActivity(ctx, req, intent, flags);
 
-            NotificationCompat.Builder b = new NotificationCompat.Builder(ctx, CHANNEL_ID)
-                .setSmallIcon(R.drawable.ic_stat_autox)
-                .setLargeIcon(BitmapFactory.decodeResource(ctx.getResources(), R.drawable.ic_notif_large))
-                .setColor(0xFF14E0B4)
+            NotificationCompat.Builder b = new NotificationCompat.Builder(
+                ctx, smart ? SMART_CHANNEL_ID : CHANNEL_ID)
+                .setSmallIcon(smart ? R.drawable.ic_stat_smart : R.drawable.ic_stat_autox)
+                .setLargeIcon(BitmapFactory.decodeResource(ctx.getResources(),
+                    smart ? R.drawable.ic_notif_smart_large : R.drawable.ic_notif_large))
+                .setColor(smart ? 0xFF7C5CFF : 0xFF14E0B4)
                 .setContentTitle(title)
                 .setContentText(text)
                 .setStyle(new NotificationCompat.BigTextStyle().bigText(text))
@@ -667,41 +688,63 @@ public class UpdateWorker extends Worker {
                 .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
                 .setShowWhen(true)
                 .setWhen(System.currentTimeMillis())
+                .setOnlyAlertOnce(false)
                 .setAutoCancel(true)
                 .setContentIntent(pi);
+            if (Build.VERSION.SDK_INT < 26) b.setDefaults(NotificationCompat.DEFAULT_ALL);
 
-            nm.notify((int) (System.currentTimeMillis() % 100000), b.build());
+            nm.notify(req, b.build());
         } catch (Exception ignored) {}
+    }
+
+    /** Résumé : toucher ouvre un onglet précis (ex. « new »). */
+    static void notifyTabNow(Context ctx, String title, String text, String tab, boolean smart) {
+        try {
+            ensureChannel(ctx);
+            if (!notificationsEnabled(ctx)) return;
+            NotificationManager nm = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
+            if (nm == null) return;
+
+            Intent intent = ctx.getPackageManager().getLaunchIntentForPackage(ctx.getPackageName());
+            if (intent == null) intent = new Intent();
+            intent.setFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+            if (tab != null && !tab.isEmpty()) intent.putExtra("mjh_open_tab", tab);
+
+            int flags = PendingIntent.FLAG_UPDATE_CURRENT;
+            if (Build.VERSION.SDK_INT >= 23) flags |= PendingIntent.FLAG_IMMUTABLE;
+            int req = smart ? 1400001 : 400001;
+            PendingIntent pi = PendingIntent.getActivity(ctx, req, intent, flags);
+
+            NotificationCompat.Builder b = new NotificationCompat.Builder(
+                ctx, smart ? SMART_CHANNEL_ID : CHANNEL_ID)
+                .setSmallIcon(smart ? R.drawable.ic_stat_smart : R.drawable.ic_stat_autox)
+                .setLargeIcon(BitmapFactory.decodeResource(ctx.getResources(),
+                    smart ? R.drawable.ic_notif_smart_large : R.drawable.ic_notif_large))
+                .setColor(smart ? 0xFF7C5CFF : 0xFF14E0B4)
+                .setContentTitle(title)
+                .setContentText(text)
+                .setStyle(new NotificationCompat.BigTextStyle().bigText(text))
+                .setPriority(NotificationCompat.PRIORITY_HIGH)
+                .setCategory(NotificationCompat.CATEGORY_RECOMMENDATION)
+                .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+                .setShowWhen(true)
+                .setWhen(System.currentTimeMillis())
+                .setOnlyAlertOnce(false)
+                .setAutoCancel(true)
+                .setContentIntent(pi);
+            if (Build.VERSION.SDK_INT < 26) b.setDefaults(NotificationCompat.DEFAULT_ALL);
+
+            nm.notify(req, b.build());
+        } catch (Exception ignored) {}
+    }
+
+    static void notifyNow(Context ctx, String title, String text) {
+        notifyTabNow(ctx, title, text, "", false);
     }
 
     /** Notification d'alerte intelligente : canal et icône volontairement différents. */
     static void notifySmartNow(Context ctx, String title, String text) {
-        try {
-            ensureSmartChannel(ctx);
-            NotificationManager nm = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
-            if (nm == null) return;
-            Intent intent = ctx.getPackageManager().getLaunchIntentForPackage(ctx.getPackageName());
-            int flags = PendingIntent.FLAG_UPDATE_CURRENT;
-            if (Build.VERSION.SDK_INT >= 23) flags |= PendingIntent.FLAG_IMMUTABLE;
-            PendingIntent pi = PendingIntent.getActivity(ctx, 2, intent == null ? new Intent() : intent, flags);
-
-            NotificationCompat.Builder b = new NotificationCompat.Builder(ctx, SMART_CHANNEL_ID)
-                .setSmallIcon(R.drawable.ic_stat_smart)
-                .setLargeIcon(BitmapFactory.decodeResource(ctx.getResources(), R.drawable.ic_notif_smart_large))
-                .setColor(0xFF7C5CFF)
-                .setContentTitle(title)
-                .setContentText(text)
-                .setStyle(new NotificationCompat.BigTextStyle().bigText(text))
-                .setPriority(NotificationCompat.PRIORITY_HIGH)
-                .setCategory(NotificationCompat.CATEGORY_RECOMMENDATION)
-                .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
-                .setShowWhen(true)
-                .setWhen(System.currentTimeMillis())
-                .setAutoCancel(true)
-                .setContentIntent(pi);
-
-            nm.notify(70000 + (int) (System.currentTimeMillis() % 1000), b.build());
-        } catch (Exception ignored) {}
+        notifyTabNow(ctx, title, text, "", true);
     }
 
     /**
@@ -712,6 +755,7 @@ public class UpdateWorker extends Worker {
     static void notifyMarcheNow(Context ctx, String title, String text, String marcheId) {
         try {
             ensureMarchesChannel(ctx);
+            if (!notificationsEnabled(ctx)) return;
             NotificationManager nm = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
             if (nm == null) return;
 
@@ -738,6 +782,7 @@ public class UpdateWorker extends Worker {
                 .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
                 .setShowWhen(true)
                 .setWhen(System.currentTimeMillis())
+                .setOnlyAlertOnce(false)
                 .setAutoCancel(true)
                 .setContentIntent(pi);
 
