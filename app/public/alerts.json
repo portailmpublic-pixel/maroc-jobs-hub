@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-11-29T20:40:40.427Z",
+  "updatedAt": "2026-12-06T16:12:27.365Z",
   "phone": "212663369080",
-  "total": 1072,
+  "total": 2910,
   "alerts": [
+    {
+      "id": "n1796573547359",
+      "at": "2026-12-06T16:12:27.360Z",
+      "title": "+825 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 825 nouveauté(s) (cloud)\n💼 Project Manager — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-01-13\n💼 Responsable prospection - Marrakech — Groupe Label'Vie - Carrefour (Marrakech) ⏰2027-01-13\n💼 Offre d’emploi – Technicien en Impression & Person —  (Marrakech)\n💼 COMMERCIAL SPÉCIALISÉ EN PROSPECTION DE FREElANCES —  (Rabat)\n💼 Chauffeur Transport Personnel - Casablanca Permis —  (Casablanca)\n💼 Pre vendeur endeur détail à Safi —  (Safi)\n💼 Manutentionnaires à El Jadida —  (El Jadida)\n💼 Aide chauffeur à Casablanca permis C —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- اطار في البيئة و التنمية المستدامة (2026-12-06)\n- اطار في التقنين (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n📊 Total suivi : 2910 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 825,
+        "concours": 0,
+        "total": 2910
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796566324565",
       "at": "2026-12-06T14:12:04.565Z",
@@ -348,18 +360,6 @@
         "new": 27,
         "concours": 4,
         "total": 2213
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795130692805",
-      "at": "2026-11-19T23:24:52.805Z",
-      "title": "+27 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Délégué(e) Commercial(e) – Dispositifs Médicaux — Longevitek (Casablanca) ⏰2027-01-19\n💼 Délégué(e) Commercial(e) – Dispositifs Médicaux — Longevitek (Rabat) ⏰2027-01-19\n💼 Responsable Planification et Pilotage — Excel Management Conseil (Salé) ⏰2027-01-19\n💼 Responsable Comptabilité Bancaire — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-19\n💼 Logistic Support - Contrat Projet — Manpower Agences (Casablanca) ⏰2027-01-19\n💼 Assistante Comptable — Foods and Goods (Bouskoura) ⏰2027-01-19\n💼 Brand Manager (H/F) - Sales & Marketing — Foods and Goods (Bouskoura) ⏰2027-01-19\n💼 Chargé (e) de l'administration RH et paie H/F — Université Internationale de Rabat (UIR) (Rabat) ⏰2027-01-19\n⏰ Deadlines ≤ 3j :\n- Concours — (Conseiller en Orientation - Errachidia (RH 140/2026 (2026-11-19)\n- Concours — (Responsable de la ferme pédagogique - Guelmim (RH 141/2026 (2026-11-19)\n- Concours — (Formateur en Management hôtelier - Errachidia (RH 142/2026 (2026-11-19)\n- Emirates Cabin Crew (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n📊 Total suivi : 2189 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 27,
-        "concours": 0,
-        "total": 2189
       },
       "kind": "nouvelles-offres"
     }

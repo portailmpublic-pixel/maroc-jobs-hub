@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1796573547359",
+    "at": "2026-12-06T16:12:27.360Z",
+    "kind": "nouvelles-offres",
+    "title": "+825 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 825 nouveauté(s) (cloud)\n💼 Project Manager — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-01-13\n💼 Responsable prospection - Marrakech — Groupe Label'Vie - Carrefour (Marrakech) ⏰2027-01-13\n💼 Offre d’emploi – Technicien en Impression & Person —  (Marrakech)\n💼 COMMERCIAL SPÉCIALISÉ EN PROSPECTION DE FREElANCES —  (Rabat)\n💼 Chauffeur Transport Personnel - Casablanca Permis —  (Casablanca)\n💼 Pre vendeur endeur détail à Safi —  (Safi)\n💼 Manutentionnaires à El Jadida —  (El Jadida)\n💼 Aide chauffeur à Casablanca permis C —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- اطار في البيئة و التنمية المستدامة (2026-12-06)\n- اطار في التقنين (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n📊 Total suivi : 2910 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 825,
+      "concours": 0,
+      "total": 2910
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1796566324565",
     "at": "2026-12-06T14:12:04.565Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 30,
       "concours": 0,
       "total": 1748
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794270811825",
-    "at": "2026-11-10T00:33:31.825Z",
-    "kind": "nouvelles-offres",
-    "title": "+24 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 24 nouveauté(s) (cloud)\n💼 Chargé(e) des Risques Sénior H/F — Université Internationale de Rabat (UIR) (Rabat) ⏰2026-12-13\n💼 Ingénieur d'études transport — Novec (Salé, Technopolis) ⏰2026-11-14\n💼 Professeurs d'Enseignement Supérieur Directeurs de Spécialité (PESD) H/F — Université Internationale de Rabat (UIR) (Rabat) ⏰2027-01-03\n💼 Brand Manager — Flormar (Casablanca) ⏰2027-01-09\n💼 Commercial terrain —  (Casablanca) ⏰2027-01-09\n💼 Devops Engineer (H/F) — Capgemini (Casablanca) ⏰2026-12-01\n💼 Chargé(e) de fabrication des jeux éducatifs — FMPS - Fondation Marocaine du Préscolaire (Rabat) ⏰2027-01-09\n💼 Téléconseiller(e) en immobilier (H/F) — ALH Holding (Casablanca) ⏰2027-01-09\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Formateur Germanophone (2026-11-10)\n- Gérant Station de Services (2026-11-10)\n- Chef de Projet Senior Innovation & Intelligence Artificielle (H/F) (2026-11-11)\n- Concours — Chargé(e) scolarité (2026-11-11)\n- Concours — maitre de conférence (2026-11-11)\n📊 Total suivi : 1718 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 24,
-      "concours": 4,
-      "total": 1718
     },
     "trigger": "cloud"
   }
