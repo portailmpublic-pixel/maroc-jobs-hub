@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-06T23:06:11.743Z",
+  "updatedAt": "2026-12-07T16:41:48.918Z",
   "phone": "212663369080",
-  "total": 2917,
+  "total": 2951,
   "alerts": [
+    {
+      "id": "n1796661708917",
+      "at": "2026-12-07T16:41:48.917Z",
+      "title": "+36 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 36 nouveauté(s) (cloud)\n💼 Solution Architect Senior — ALTEN Maroc (Rabat) ⏰2027-02-07\n💼 Embedded Software Engineer / Model based design Engineer — ALTEN Maroc (Rabat) ⏰2027-02-07\n💼 Solution Architect Senior — ALTEN Maroc (Rabat) ⏰2027-02-07\n💼 Key Account Manager — Flormar (Casablanca) ⏰2027-02-07\n💼 IT Talent Acquisition Specialist (F/H) —  (Casablanca) ⏰2027-02-07\n💼 Technicien IT (H/F) — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-17\n💼 Chargée de recouvrement — Ingelec (Casablanca) ⏰2027-02-07\n💼 Chargé(e) de Marketing Opérationnel B2B – Industrie & Énergie — Energy Transfo (Casablanca) ⏰2027-02-07\n⏰ Deadlines ≤ 3j :\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n- Magasinier-Cariste (2026-12-07)\n- Chargé de relation clientèle (2026-12-07)\n📊 Total suivi : 2951 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 36,
+        "concours": 0,
+        "total": 2951
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796598371742",
       "at": "2026-12-06T23:06:11.742Z",
@@ -348,18 +360,6 @@
         "new": 14,
         "concours": 4,
         "total": 2254
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795215504906",
-      "at": "2026-11-20T22:58:24.906Z",
-      "title": "+31 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 31 nouveauté(s) (cloud)\n💼 Ingénieur IAM / CIAM — Excel Management Conseil (Rabat) ⏰2027-01-20\n💼 Facilities Analyst — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Customer Experience Manager — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Human Resource Manager — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Ingénieur Marque Industrielle — Safran Nacelles (Casablanca) ⏰2027-01-20\n💼 Real Time Analyst — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Operations Team Leader — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Operations Quality Analyst — Telus Digital (Casablanca) ⏰2027-01-20\n⏰ Deadlines ≤ 3j :\n- Emirates Cabin Crew (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n📊 Total suivi : 2244 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 31,
-        "concours": 0,
-        "total": 2244
       },
       "kind": "nouvelles-offres"
     }
