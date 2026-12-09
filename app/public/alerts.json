@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-09T02:18:15.146Z",
+  "updatedAt": "2026-12-09T18:43:29.919Z",
   "phone": "212663369080",
-  "total": 3011,
+  "total": 3042,
   "alerts": [
+    {
+      "id": "n1796841809917",
+      "at": "2026-12-09T18:43:29.917Z",
+      "title": "+31 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 31 nouveauté(s) (cloud)\n💼 Agents Logistiques - Intérim — ENI GROUP (Bouznika) ⏰2027-02-09\n💼 Conseiller(ère) Client Bilingue FR / DUTCH - Jusqu'à 15000 Dhs — Marketing Call Center (Rabat) ⏰2027-02-09\n💼 Stagiaire RH — Smollan Morocco (Casablanca) ⏰2027-02-09\n💼 Chargé(e) RH & Administration- Intérim — ENI GROUP (Tanger) ⏰2027-02-09\n💼 Ingénieur Automobile — AFD.Tech (Rabat) ⏰2027-02-09\n💼 Techniciens help desk turcophones - sala al jadida (H/F) — Econocom Maroc (Sala Al Jadida) ⏰2027-02-09\n💼 Payroll Analyst — Telus Digital (Casablanca) ⏰2027-02-09\n💼 HR COORDINATOR - Casablanca — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-09\n⏰ Deadlines ≤ 3j :\n- Bilingual back office agents eng&fr - night shift (2026-12-09)\n- Téléprospection téléphonique en B to B avec expérience (2026-12-09)\n- Téléprospection téléphonique en B to B junior (2026-12-09)\n- Responsable prospection (2026-12-09)\n- Manager de rayon Traiteur (2026-12-10)\n📊 Total suivi : 3042 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 31,
+        "concours": 0,
+        "total": 3042
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796782695145",
       "at": "2026-12-09T02:18:15.145Z",
@@ -348,18 +360,6 @@
         "new": 27,
         "concours": 0,
         "total": 2303
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795352756094",
-      "at": "2026-11-22T13:05:56.094Z",
-      "title": "+12 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 12 nouveauté(s) (cloud)\n🏛️ Concours — Maître de conférences grade A - echelle 11 — Ecole Nationale d’Agriculture de Meknès (Meknès) ⏰2026-11-23\n🏛️ Concours — Technicien de 3ème grade - echelle 9 — Ecole Nationale Supérieure des Mines de Rabat (Rabat) ⏰2026-11-23\n🏛️ Concours — TELECONSEILLER — Atlas On Line /groupe RAM (Maroc) ⏰2026-11-23\n🏛️ Concours — Adjoint administratif 2ème grade — Archives du Maroc (Maroc) ⏰2026-11-23\n💼 Chauffeur Permis C Nador —  (Nador)\n💼 Aide livreur permis C à Meknès —  (Meknès)\n💼 Techniciens maintenance multitechnique – Marrakech —  (Marrakech)\n💼 Aide en pharmacie —  (Marrakech)\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Responsable service formation en Assurance (H/F) Tanger (2026-11-22)\n- Gestionnaire de paie et Administration du personnel (ADP) (2026-11-22)\n- chargé du contrôle des flux de trésorerie (2026-11-22)\n- Lead Technique Devops N3 (F/H) (2026-11-22)\n- Concours — متصرف من الدرجة الثالثة بكلية العلوم الإنسانية و الإجتماعية بالسمارة تخصص لغات أجنبية (2026-11-22)\n📊 Total suivi : 2276 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 12,
-        "concours": 4,
-        "total": 2276
       },
       "kind": "nouvelles-offres"
     }
