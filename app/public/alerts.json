@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-09T18:43:29.919Z",
+  "updatedAt": "2026-12-10T20:37:03.384Z",
   "phone": "212663369080",
-  "total": 3042,
+  "total": 3070,
   "alerts": [
+    {
+      "id": "n1796935023383",
+      "at": "2026-12-10T20:37:03.383Z",
+      "title": "+28 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 28 nouveauté(s) (cloud)\n💼 Chargé(e) de recrutement - casablanca —  (Casablanca)\n💼 OFFRE D'EMPLOI – POINTEUR (HOMME) —  (Dakhla)\n💼 Commerciaux Indépendants / Apporteurs d'Affaires —  (Tout le Maroc)\n💼 RESTAURANT RECRUTE PLUSIEURS POSTES – CASABLANCA —  (Marrakech)\n💼 Soudeur MIG / MAG// Oulad Azzouz-Nouaceur —  (Nouaceur)\n💼 Frigoriste - Casablanca —  (Casablanca)\n💼 C توظيف سائق مهني حاصل على رخصة السياقة —  (Casablanca)\n💼 Offres de stage / postes à temps plein —  (Agadir)\n⏰ Deadlines ≤ 3j :\n- Manager de rayon Traiteur (2026-12-10)\n- Charge Technique actifs (2026-12-10)\n- CHEF SAV PRODUITS BLANCS (2026-12-10)\n- CHEF DE PRODUITS BRUNS (2026-12-10)\n- طبيب من الدرجة الأولى - سُلمْ 11 (2026-12-10)\n📊 Total suivi : 3070 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 28,
+        "concours": 0,
+        "total": 3070
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796841809917",
       "at": "2026-12-09T18:43:29.917Z",
@@ -348,18 +360,6 @@
         "new": 47,
         "concours": 4,
         "total": 2346
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795385934701",
-      "at": "2026-11-22T22:18:54.701Z",
-      "title": "+27 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Responsable BAF - Clinique — AKDITAL (Al Hoceima) ⏰2027-01-22\n💼 Responsable Comptable Administratif Comptabilité —  (Casablanca)\n💼 Vendeuses expérimente à Aéroport SALE —  (Salé)\n💼 Technicien Informatique (IT) - CASABLANCA —  (Casablanca)\n💼 Analyste Financier Junior (H/F) —  (Casablanca)\n💼 Magasinier-Livreur et administratif —  (Casablanca)\n💼 Responsable administrative (f) a marrakech —  (Marrakech)\n💼 ASSISTANTE COMMERCIAL —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Responsable service formation en Assurance (H/F) Tanger (2026-11-22)\n- Gestionnaire de paie et Administration du personnel (ADP) (2026-11-22)\n- chargé du contrôle des flux de trésorerie (2026-11-22)\n- Lead Technique Devops N3 (F/H) (2026-11-22)\n- Concours — متصرف من الدرجة الثالثة بكلية العلوم الإنسانية و الإجتماعية بالسمارة تخصص لغات أجنبية (2026-11-22)\n📊 Total suivi : 2303 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 27,
-        "concours": 0,
-        "total": 2303
       },
       "kind": "nouvelles-offres"
     }
