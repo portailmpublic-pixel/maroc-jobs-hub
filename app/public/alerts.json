@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-10T20:37:03.384Z",
+  "updatedAt": "2026-12-11T21:44:45.777Z",
   "phone": "212663369080",
-  "total": 3070,
+  "total": 3111,
   "alerts": [
+    {
+      "id": "n1797025485776",
+      "at": "2026-12-11T21:44:45.776Z",
+      "title": "+42 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 42 nouveauté(s) (cloud)\n💼 Cadre Administratif – Suivi Opérationnel —  (Rabat) ⏰2027-02-11\n💼 Assistante Import (H/F) – Lissasfa, Casablanca — CRIT (Casablanca) ⏰2027-02-11\n💼 Commercial Export (H/F) – Casablanca — CRIT (Casablanca) ⏰2027-02-11\n💼 Téléconseiller(ère) Commercial(e) – Secteur Médical — Mira Clinic (Casablanca) ⏰2027-02-11\n💼 Gestionnaire ALM — CDG (Rabat) ⏰2027-02-11\n💼 Responsable Groupe d'Agence — Fondation Arrawaj (Kénitra) ⏰2027-02-11\n💼 Responsable Groupe d'Agence — Fondation Arrawaj (Tétouan) ⏰2027-02-11\n💼 Foundever recrute un Team Manager F/H pour un projet Pro B2B/B2C sur Casablanca — Foundever (ex Sitel Group) (Casablanca) ⏰2027-02-11\n⏰ Deadlines ≤ 3j :\n- Représentant commercial (2026-12-11)\n- Chargé(e) Paie et Administration du Personnel (2026-12-11)\n- Analyste infrastructure IT (2026-12-12)\n- Conseiller client (f/h) - technique -fès - français (2026-12-12)\n- Chargé(e) d’administration du personnel (RH) (2026-12-12)\n📊 Total suivi : 3111 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 42,
+        "concours": 0,
+        "total": 3111
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1796935023383",
       "at": "2026-12-10T20:37:03.383Z",
@@ -348,18 +360,6 @@
         "new": 28,
         "concours": 4,
         "total": 2368
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795448527336",
-      "at": "2026-11-23T15:42:07.336Z",
-      "title": "+47 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 47 nouveauté(s) (cloud)\n💼 Conseiller bilingue FR/ENG — Teleperformance - TP (Marrakech) ⏰2026-12-29\n💼 Chargé de Clientèle francophone pour un leader en Télécom — Teleperformance - TP (Marrakech) ⏰2026-12-29\n💼 Télévendeur - Marrakech — Teleperformance - TP (Marrakech) ⏰2027-01-03\n💼 Sous-Chef Junior — Jardin Majorelle (Marrakech) ⏰2027-01-23\n💼 Consultant Senior Boomi (Intégration & API Management) — DXC - CDG (Casablanca) ⏰2027-01-23\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-23\n💼 Responsable Systèmes d'Information — Domino HR Morocco (Agadir) ⏰2027-01-23\n💼 Responsable Groupe d'Agence — Fondation Arrawaj (Tétouan) ⏰2027-01-23\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Emirates Cabin Crew (2026-11-23)\n- Technicien Usinage Aéronautique (2026-11-23)\n- Ingénieur DevOps (F/H) (2026-11-23)\n- Personal Assistant (2026-11-23)\n- Concours — Maître de conférences grade A - echelle 11 (2026-11-23)\n📊 Total suivi : 2346 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 47,
-        "concours": 4,
-        "total": 2346
       },
       "kind": "nouvelles-offres"
     }
