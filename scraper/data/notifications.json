@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797107236348",
+    "at": "2026-12-12T20:27:16.348Z",
+    "kind": "nouvelles-offres",
+    "title": "+21 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 21 nouveauté(s) (cloud)\n💼 Commerciale en Télévente - Tourisme Médical - MIRA CLINIC — Mira Clinic (Casablanca) ⏰2027-02-12\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-02-12\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-02-12\n💼 Responsable Mersh Plan — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Acheteur Senior — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Chargé Trade Marketing — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Category Manager — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Stage Hôtesse d’Accueil - Clinique — AKDITAL (Casablanca) ⏰2027-02-12\n⏰ Deadlines ≤ 3j :\n- Analyste infrastructure IT (2026-12-12)\n- Conseiller client (f/h) - technique -fès - français (2026-12-12)\n- Chargé(e) d’administration du personnel (RH) (2026-12-12)\n- Conseiller client (f/h) - Assistance Technique Marché Canadien- Français / Anglais (2026-12-12)\n- Field Support Technician (2026-12-12)\n📊 Total suivi : 3132 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 21,
+      "concours": 0,
+      "total": 3132
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797025485776",
     "at": "2026-12-11T21:44:45.776Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 24,
       "concours": 4,
       "total": 1974
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794608670412",
-    "at": "2026-11-13T22:24:30.412Z",
-    "kind": "nouvelles-offres",
-    "title": "+21 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 21 nouveauté(s) (cloud)\n💼 Ingénieur Energie F/H — Safran Nacelles (Casablanca) ⏰2027-01-13\n💼 Chargé de Communication SAV, de l’Evénementiel, des Relations Publiques et du Sponsoring — Groupe Smeia (Casablanca) ⏰2027-01-13\n💼 CHARGE(E) COORDINATION LOGISTIQUE (SKHIRATE) — Groupe Label'Vie - Carrefour (Skhirat) ⏰2026-11-15\n💼 Comptable — GSM AL MAGHRIB (Casablanca) ⏰2027-01-13\n💼 Superviseur RH - Tanger — Groupe Label'Vie - Carrefour (Tanger) ⏰2027-01-13\n💼 Project Manager — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-01-13\n💼 Responsable prospection - Marrakech — Groupe Label'Vie - Carrefour (Marrakech) ⏰2027-01-13\n💼 Offre d’emploi – Technicien en Impression & Person —  (Marrakech)\n⏰ Deadlines ≤ 3j :\n- Concours — (Chef de pôle Pédagogique-Casablanca - Laâyoune - Rabat (RH 132/2026 (2026-11-13)\n- Concours — Technicien 3ème grade à l’EST LAAYOUNE spécialité Informatique (2026-11-13)\n- Concours — CADRE ENVIRONNEMENT (2026-11-13)\n- Concours — Administrateur Systèmes (2026-11-13)\n- Responsable prospection (2026-11-14)\n📊 Total suivi : 1954 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 21,
-      "concours": 0,
-      "total": 1954
     },
     "trigger": "cloud"
   }

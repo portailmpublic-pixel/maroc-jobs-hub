@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-11T21:44:45.777Z",
+  "updatedAt": "2026-12-12T20:27:16.349Z",
   "phone": "212663369080",
-  "total": 3111,
+  "total": 3132,
   "alerts": [
+    {
+      "id": "n1797107236348",
+      "at": "2026-12-12T20:27:16.348Z",
+      "title": "+21 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 21 nouveauté(s) (cloud)\n💼 Commerciale en Télévente - Tourisme Médical - MIRA CLINIC — Mira Clinic (Casablanca) ⏰2027-02-12\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-02-12\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-02-12\n💼 Responsable Mersh Plan — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Acheteur Senior — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Chargé Trade Marketing — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Category Manager — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Stage Hôtesse d’Accueil - Clinique — AKDITAL (Casablanca) ⏰2027-02-12\n⏰ Deadlines ≤ 3j :\n- Analyste infrastructure IT (2026-12-12)\n- Conseiller client (f/h) - technique -fès - français (2026-12-12)\n- Chargé(e) d’administration du personnel (RH) (2026-12-12)\n- Conseiller client (f/h) - Assistance Technique Marché Canadien- Français / Anglais (2026-12-12)\n- Field Support Technician (2026-12-12)\n📊 Total suivi : 3132 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 21,
+        "concours": 0,
+        "total": 3132
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797025485776",
       "at": "2026-12-11T21:44:45.776Z",
@@ -348,18 +360,6 @@
         "new": 40,
         "concours": 0,
         "total": 2408
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795489836737",
-      "at": "2026-11-24T03:10:36.737Z",
-      "title": "+28 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 28 nouveauté(s) (cloud)\n💼 Chargé de relation clientèle — CDG- Branche Epargne-Prévoyance (Rabat) ⏰2026-12-07\n💼 Gestionnaire Logistique — CDG- Branche Epargne-Prévoyance (Rabat) ⏰2026-12-07\n💼 Field Support Technician — Inyad (Casablanca) ⏰2026-12-12\n💼 Assistant Administratif et Financier — Inyad (Casablanca) ⏰2026-11-30\n💼 Coursier — Inyad (Casablanca) ⏰2026-12-08\n💼 Product Owner / Business Analyst — Inyad (Casablanca) ⏰2027-01-03\n💼 Commercial Terrain - Marrakech — Inyad (Marrakech) ⏰2026-12-22\n💼 Commercial Terrain - Tanger — Inyad (Tanger) ⏰2026-12-22\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Coordinateur(trice) Administratif & Financier (2026-11-24)\n- Ingénieur Électrique – Schématique & Appareillages (AUTOCAD) (2026-11-24)\n- Juriste H/F (2026-11-24)\n- Agent Commercial H/F (2026-11-24)\n- Ingénieur DevOps (F/H) (2026-11-24)\n📊 Total suivi : 2368 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 28,
-        "concours": 4,
-        "total": 2368
       },
       "kind": "nouvelles-offres"
     }
