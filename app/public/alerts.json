@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-12T20:27:16.349Z",
+  "updatedAt": "2026-12-13T19:44:39.993Z",
   "phone": "212663369080",
-  "total": 3132,
+  "total": 3140,
   "alerts": [
+    {
+      "id": "n1797191079991",
+      "at": "2026-12-13T19:44:39.991Z",
+      "title": "+8 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 8 nouveauté(s) (cloud)\n💼 Chauffeur permis C à Meknès —  (Meknès)\n💼 Pre vendeur détail à Casablanca —  (Casablanca)\n💼 Merchandiser GMS à Ouarzazate —  (Ouarzazate)\n💼 Stage – Technicien(ne) Helpdesk / Support IT (H/F) | Tanger — Akkodis Morocco (Tanger)\n💼 Stage – Stagiaire Ingénieur(e) (H/F) – ingénierie systèmes, génie mécanique, génie électronique ou ingénierie ferroviaire | Casablanca — Akkodis Morocco (Casablanca)\n💼 Stage PFE ou de Fin d'Année – Stagiaire en Génie Industriel, Mécanique, Électromécanique ou Électrique (H/F) – plus de 2 mois | Tit Mellil, Mediouna — DISTIFER (Mediouna)\n💼 Plongeur(se) (H/F) – restaurant, 3 200 DH, déclaration CNSS, intérim | Bouskoura — Beinterim (Bouskoura)\n💼 Téléconseiller(ère) commercial(e) expérimenté(e) en mutuelle santé (H/F) – centre d'appels, marché français, primes déplafonnées, 10 postes | Mohammedia — RH recrutement (Mohammedia)\n⏰ Deadlines ≤ 3j :\n- Conseiller en ressources humaines Rabat (2026-12-13)\n- Télévendeurs B2B en émission d'appels primes déplafonnées weekend fixe Casablanca (2026-12-13)\n- Chef de département organisation (2026-12-13)\n- Rabat – Télévendeur(se) énergie (2026-12-13)\n- Conseiller commercial en énergie – antichurn / rétention (2026-12-13)\n📊 Total suivi : 3140 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 8,
+        "concours": 0,
+        "total": 3140
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797107236348",
       "at": "2026-12-12T20:27:16.348Z",
@@ -348,18 +360,6 @@
         "new": 29,
         "concours": 4,
         "total": 2433
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795534437532",
-      "at": "2026-11-24T15:33:57.532Z",
-      "title": "+40 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 40 nouveauté(s) (cloud)\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Chargé des Applications Informatiques — Fonds Hassan 2 (Rabat) ⏰2027-01-16\n💼 Technicien(ne) d'études Barrage — Novec (Salé, Technopolis) ⏰2027-01-24\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Responsable des Ressources Humaines (RRH) — CRIT (Casablanca) ⏰2027-01-24\n💼 Pharmacien de Production — Sothema (Bouskoura) ⏰2027-01-24\n⏰ Deadlines ≤ 3j :\n- Coordinateur(trice) Administratif & Financier (2026-11-24)\n- Ingénieur Électrique – Schématique & Appareillages (AUTOCAD) (2026-11-24)\n- Juriste H/F (2026-11-24)\n- Agent Commercial H/F (2026-11-24)\n- Ingénieur DevOps (F/H) (2026-11-24)\n📊 Total suivi : 2408 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 40,
-        "concours": 0,
-        "total": 2408
       },
       "kind": "nouvelles-offres"
     }

@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797191079991",
+    "at": "2026-12-13T19:44:39.991Z",
+    "kind": "nouvelles-offres",
+    "title": "+8 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 8 nouveauté(s) (cloud)\n💼 Chauffeur permis C à Meknès —  (Meknès)\n💼 Pre vendeur détail à Casablanca —  (Casablanca)\n💼 Merchandiser GMS à Ouarzazate —  (Ouarzazate)\n💼 Stage – Technicien(ne) Helpdesk / Support IT (H/F) | Tanger — Akkodis Morocco (Tanger)\n💼 Stage – Stagiaire Ingénieur(e) (H/F) – ingénierie systèmes, génie mécanique, génie électronique ou ingénierie ferroviaire | Casablanca — Akkodis Morocco (Casablanca)\n💼 Stage PFE ou de Fin d'Année – Stagiaire en Génie Industriel, Mécanique, Électromécanique ou Électrique (H/F) – plus de 2 mois | Tit Mellil, Mediouna — DISTIFER (Mediouna)\n💼 Plongeur(se) (H/F) – restaurant, 3 200 DH, déclaration CNSS, intérim | Bouskoura — Beinterim (Bouskoura)\n💼 Téléconseiller(ère) commercial(e) expérimenté(e) en mutuelle santé (H/F) – centre d'appels, marché français, primes déplafonnées, 10 postes | Mohammedia — RH recrutement (Mohammedia)\n⏰ Deadlines ≤ 3j :\n- Conseiller en ressources humaines Rabat (2026-12-13)\n- Télévendeurs B2B en émission d'appels primes déplafonnées weekend fixe Casablanca (2026-12-13)\n- Chef de département organisation (2026-12-13)\n- Rabat – Télévendeur(se) énergie (2026-12-13)\n- Conseiller commercial en énergie – antichurn / rétention (2026-12-13)\n📊 Total suivi : 3140 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 8,
+      "concours": 0,
+      "total": 3140
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797107236348",
     "at": "2026-12-12T20:27:16.348Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 1190,
       "concours": 4,
       "total": 1976
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794657431846",
-    "at": "2026-11-14T11:57:11.846Z",
-    "kind": "nouvelles-offres",
-    "title": "+24 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 24 nouveauté(s) (cloud)\n🏛️ Concours — Responsables et Responsables séniors — Société Régionale Multiservices Béni Mellal - Khénifra SA (Béni Mellal) ⏰2026-11-15\n🏛️ Concours — maître de conférences à l'ENS — Université Mohammed V (Maroc) ⏰2026-11-15\n🏛️ Concours — Maitre de conférences au profit de l'Ecole Nationale des sciences appliquées Oujda. — Université Mohammed Premier - Oujda (Oujda) ⏰2026-11-15\n🏛️ Concours — Chef service Stratégie & Coopération — Société Rabat Région Emergence (Rabat) ⏰2026-11-15\n💼 Contrôleur Qualité F&B Rabat —  (Rabat)\n💼 TOPOGRAPHE A CASABLANCA —  (Casablanca)\n💼 Directeur d'Usine —  (Casablanca)\n💼 Agent de contrôle —  (Tanger)\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Responsable prospection (2026-11-14)\n- Ingénieur Commercial H/F (2026-11-14)\n- Chef de Produit / Product Manager (H/F) (2026-11-14)\n- Pilote convergence (H/F) (2026-11-14)\n- Ingénieur d'études transport (2026-11-14)\n📊 Total suivi : 1974 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 24,
-      "concours": 4,
-      "total": 1974
     },
     "trigger": "cloud"
   }
