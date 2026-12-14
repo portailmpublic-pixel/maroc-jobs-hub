@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-13T19:44:39.993Z",
+  "updatedAt": "2026-12-14T22:00:03.252Z",
   "phone": "212663369080",
-  "total": 3140,
+  "total": 3160,
   "alerts": [
+    {
+      "id": "n1797285603251",
+      "at": "2026-12-14T22:00:03.251Z",
+      "title": "+20 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 20 nouveauté(s) (cloud)\n💼 Intégrateur Storyline — ALTEN Maroc (Rabat) ⏰2027-02-14\n💼 Gestionnaire Polyvalente (Achats, Moyens Généraux & Trésorerie) – Intérim 6 mois (F/H) — Sofrecom Maroc (Rabat) ⏰2027-02-14\n💼 Demand Planner — Groupe Label'Vie - Carrefour (Skhirat) ⏰2027-02-14\n💼 Contrôleur de Gestion Junior — Manpower Agences (Industrie Agroalimentaire) ⏰2027-02-14\n💼 Stage PFE – Finance & Systèmes d'Information (H/F) — Bouygues Construction IT (Casablanca) ⏰2027-02-14\n💼 Acheteur (Salé Technopolis) — AXA Services Maroc (Rabat) ⏰2027-02-14\n💼 Chef de Mission-Expertise Comptable H/F - Casablanca — SFM (Casablanca) ⏰2027-02-14\n💼 Juriste d'affaires - H/F — SFM (Casablanca) ⏰2027-02-14\n⏰ Deadlines ≤ 3j :\n- Chef de projet (F/H) (2026-12-14)\n- Concepteur Développeur Python (F/H) (2026-12-14)\n- HR Business Partner (2026-12-15)\n- Conseiller(e) RH (2026-12-15)\n- Chargé(e) de recrutement (2026-12-15)\n📊 Total suivi : 3160 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 20,
+        "concours": 0,
+        "total": 3160
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797191079991",
       "at": "2026-12-13T19:44:39.991Z",
@@ -348,18 +360,6 @@
         "new": 44,
         "concours": 0,
         "total": 2477
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795569354991",
-      "at": "2026-11-25T01:15:54.991Z",
-      "title": "+29 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 29 nouveauté(s) (cloud)\n💼 Agent Tax — PwC (Casablanca) ⏰2027-01-24\n💼 Technicien de chantier - Tanger — Groupe Label'Vie - Carrefour (Tanger) ⏰2027-01-24\n💼 Responsable Brancardage (H/F) — Hôpital UIR - L'Hôpital Universitaire International de Rabat (Rabat) ⏰2027-01-24\n💼 Responsable Maintenance Industrielle - CDI — ENI GROUP (Aïn Harrouda) ⏰2027-01-24\n💼 Développeur / Ingénieur Software & IA — Orange Business (Casablanca) ⏰2027-01-24\n💼 Concepteur/Développeur Python Confirmé — Orange Business (Casablanca) ⏰2027-01-24\n💼 Ingénieur Support Technique Régional - CDD — Air France (Casablanca) ⏰2027-01-24\n💼 Développeur Python Sénior — Orange Business (Casablanca) ⏰2027-01-24\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Représentant commercial (2026-11-25)\n- Superviseur de Production / Shift Leader (2026-11-25)\n- Techniciens Supérieurs - Mécanique/Electricité/Electromécanique (2026-11-25)\n- Technicien de maintenance réseau informatique débutant (2026-11-25)\n- Stagiaire Technique BF/IT (2026-11-25)\n📊 Total suivi : 2433 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 29,
-        "concours": 4,
-        "total": 2433
       },
       "kind": "nouvelles-offres"
     }

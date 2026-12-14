@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797285603251",
+    "at": "2026-12-14T22:00:03.251Z",
+    "kind": "nouvelles-offres",
+    "title": "+20 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 20 nouveauté(s) (cloud)\n💼 Intégrateur Storyline — ALTEN Maroc (Rabat) ⏰2027-02-14\n💼 Gestionnaire Polyvalente (Achats, Moyens Généraux & Trésorerie) – Intérim 6 mois (F/H) — Sofrecom Maroc (Rabat) ⏰2027-02-14\n💼 Demand Planner — Groupe Label'Vie - Carrefour (Skhirat) ⏰2027-02-14\n💼 Contrôleur de Gestion Junior — Manpower Agences (Industrie Agroalimentaire) ⏰2027-02-14\n💼 Stage PFE – Finance & Systèmes d'Information (H/F) — Bouygues Construction IT (Casablanca) ⏰2027-02-14\n💼 Acheteur (Salé Technopolis) — AXA Services Maroc (Rabat) ⏰2027-02-14\n💼 Chef de Mission-Expertise Comptable H/F - Casablanca — SFM (Casablanca) ⏰2027-02-14\n💼 Juriste d'affaires - H/F — SFM (Casablanca) ⏰2027-02-14\n⏰ Deadlines ≤ 3j :\n- Chef de projet (F/H) (2026-12-14)\n- Concepteur Développeur Python (F/H) (2026-12-14)\n- HR Business Partner (2026-12-15)\n- Conseiller(e) RH (2026-12-15)\n- Chargé(e) de recrutement (2026-12-15)\n📊 Total suivi : 3160 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 20,
+      "concours": 0,
+      "total": 3160
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797191079991",
     "at": "2026-12-13T19:44:39.991Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 6,
       "concours": 4,
       "total": 1978
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794690471898",
-    "at": "2026-11-14T21:07:51.898Z",
-    "kind": "nouvelles-offres",
-    "title": "+1190 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 1190 nouveauté(s) (cloud)\n💼 Techniciens en froid et climatisation —  (Casablanca)\n💼 Chargé des achats locaux —  (Casablanca)\n💼 TECHNICO COMMERCIAL —  (Casablanca)\n💼 Comptable confirmée —  (Casablanca)\n💼 Acheteur Confirmé/Responsable Achats -Électricité —  (Casablanca)\n💼 CHEF PÂTISSIER H/F —  (Casablanca)\n💼 Commercial(e) – basé à berrechid —  (Berrechid)\n💼 Décoration / Architecture d’intérieur —  (Casablanca)\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Responsable prospection (2026-11-14)\n- Ingénieur Commercial H/F (2026-11-14)\n- Chef de Produit / Product Manager (H/F) (2026-11-14)\n- Pilote convergence (H/F) (2026-11-14)\n- Ingénieur d'études transport (2026-11-14)\n📊 Total suivi : 1976 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 1190,
-      "concours": 4,
-      "total": 1976
     },
     "trigger": "cloud"
   }
