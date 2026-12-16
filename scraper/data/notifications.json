@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797436200948",
+    "at": "2026-12-16T15:50:00.948Z",
+    "kind": "nouvelles-offres",
+    "title": "+44 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 44 nouveauté(s) (cloud)\n💼 chargé de clientèle — GSM AL MAGHRIB (Marrakech) ⏰2027-02-16\n💼 Directeur Conseilleur Franchise — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-16\n💼 Jeunes diplômés : Programme Manager de rayon - Tout le Maroc — Groupe Label'Vie - Carrefour (Tout le Maroc) ⏰2027-02-16\n💼 Assistant(e) régional(e) — Fondation Arrawaj (Maroc) ⏰2027-02-16\n💼 Superviseur Polyvalent — OCS Group (Marrakech) ⏰2027-02-16\n💼 Superviseur Polyvalent — OCS Group (Tanger) ⏰2027-02-16\n💼 Responsable Administratif et Financier Sénior —  (Meknès) ⏰2027-02-16\n💼 Technicien(ne) qualité FAI — Akkodis Maroc (Tanger) ⏰2027-02-16\n⏰ Deadlines ≤ 3j :\n- Chargé(e) de recrutement (Franco-anglophone) (2026-12-16)\n- Responsable UAP (2026-12-16)\n- Directeur d’activité – Assurances auto, moto & habitation. (2026-12-16)\n- متصرف من الدرجة الثانية - سُلمْ 11 (2026-12-16)\n- صيدلي من الدرجة الأولى - سُلمْ 11 (2026-12-16)\n📊 Total suivi : 3249 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 44,
+      "concours": 0,
+      "total": 3249
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797382604617",
     "at": "2026-12-16T00:56:44.617Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 31,
       "concours": 4,
       "total": 2019
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794778182613",
-    "at": "2026-11-15T21:29:42.613Z",
-    "kind": "nouvelles-offres",
-    "title": "+1194 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 1194 nouveauté(s) (cloud)\n💼 Techniciens en froid et climatisation —  (Casablanca)\n💼 Chargé des achats locaux —  (Casablanca)\n💼 TECHNICO COMMERCIAL —  (Casablanca)\n💼 Comptable confirmée —  (Casablanca)\n💼 Acheteur Confirmé/Responsable Achats -Électricité —  (Casablanca)\n💼 CHEF PÂTISSIER H/F —  (Casablanca)\n💼 Commercial(e) – basé à berrechid —  (Berrechid)\n💼 Décoration / Architecture d’intérieur —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Administrateur des Ventes (H/F) (2026-11-15)\n- Responsable de la Vie Étudiante (H/F) H/F (2026-11-15)\n- CHARGE(E) COORDINATION LOGISTIQUE (SKHIRATE) (2026-11-15)\n- Concours — Responsables et Responsables séniors (2026-11-15)\n- Concours — maître de conférences à l'ENS (2026-11-15)\n📊 Total suivi : 1992 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 1194,
-      "concours": 0,
-      "total": 1992
     },
     "trigger": "cloud"
   }
