@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797382604617",
+    "at": "2026-12-16T00:56:44.617Z",
+    "kind": "nouvelles-offres",
+    "title": "+46 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 46 nouveauté(s) (cloud)\n💼 Chargé IT — Compagnie Générale des Parkings (Rabat) ⏰2027-02-15\n💼 Chargé(e) Moyens Généraux — TMSA (Tétouan) ⏰2027-02-15\n💼 HR Coordinator —  (Casablanca) ⏰2027-02-15\n💼 Technicien de laboratoire liants hydraulique — Domino HR Morocco (Casablanca) ⏰2027-02-15\n💼 Directeur Business Unit Industrielle(H/F) — XCDM Maroc (Casablanca) ⏰2027-02-15\n💼 Directeur Business Unit Industrielle(H/F) — XCDM Maroc (Casablanca) ⏰2027-03-15\n💼 Technicien de Maintenance et Réseau Informatique — GSM AL MAGHRIB (Casablanca) ⏰2027-02-15\n💼 Chargée de clientèle Fès — GSM AL MAGHRIB (Fès) ⏰2027-02-15\n⏰ Deadlines ≤ 3j :\n- Chargé(e) de recrutement (Franco-anglophone) (2026-12-16)\n- Responsable UAP (2026-12-16)\n- Directeur d’activité – Assurances auto, moto & habitation. (2026-12-16)\n- متصرف من الدرجة الثانية - سُلمْ 11 (2026-12-16)\n- صيدلي من الدرجة الأولى - سُلمْ 11 (2026-12-16)\n📊 Total suivi : 3205 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 46,
+      "concours": 0,
+      "total": 3205
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797285603251",
     "at": "2026-12-14T22:00:03.251Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 1194,
       "concours": 0,
       "total": 1992
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794745891143",
-    "at": "2026-11-15T12:31:31.143Z",
-    "kind": "nouvelles-offres",
-    "title": "+6 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 6 nouveauté(s) (cloud)\n🏛️ Concours — Maitre de conférence à la ESEF Agadir spécialité Instrumentation et traitement de l'information — Université Ibn Zohr - Agadir (Agadir) ⏰2026-11-16\n🏛️ Concours — Maitre de conférence à l’ENCG Dakhla spécialité Droit privé — Université Ibn Zohr - Agadir (Dakhla) ⏰2026-11-16\n🏛️ Concours — Maitre de conférence à l’ENCG Dakhla spécialité Entrepreneuriat — Université Ibn Zohr - Agadir (Dakhla) ⏰2026-11-16\n🏛️ Concours — Maitre de conférence à l’ENCG Dakhla spécialité Gestion — Université Ibn Zohr - Agadir (Dakhla) ⏰2026-11-16\n💼 COMMERCIAL SPÉCIALISÉ EN PROSPECTION DE FREElANCES —  (Rabat)\n💼 Chauffeur Transport Personnel - Casablanca Permis —  (Casablanca)\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Administrateur des Ventes (H/F) (2026-11-15)\n- Responsable de la Vie Étudiante (H/F) H/F (2026-11-15)\n- CHARGE(E) COORDINATION LOGISTIQUE (SKHIRATE) (2026-11-15)\n- Concours — Responsables et Responsables séniors (2026-11-15)\n- Concours — maître de conférences à l'ENS (2026-11-15)\n📊 Total suivi : 1978 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 6,
-      "concours": 4,
-      "total": 1978
     },
     "trigger": "cloud"
   }

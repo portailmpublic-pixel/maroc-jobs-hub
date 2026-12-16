@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:00:03.464Z",
+  "updatedAt": "2026-12-16T00:56:44.935Z",
   "years": [
     2022,
     2023,
@@ -7,7 +7,7 @@
     2025,
     2026
   ],
-  "total": 19,
+  "total": 18,
   "offers": [
     {
       "id": "emploi-public-aaa4f0f2-70eb-4542-bbaa-2e7bd61b3358",
@@ -1202,98 +1202,6 @@
           "detail": "Corrigé détaillé + méthode",
           "file": "exams/emploi-public-9d21f49c-97f2-47af-83e0-33d28ee13922-2026-corrige-v7.pdf",
           "size": 6518
-        }
-      ]
-    },
-    {
-      "id": "emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d",
-      "title": "متصرف من الدرجة الثانية - سُلمْ 11",
-      "company": "وزارة الفلاحة والصيد البحري والسيادة الغذائية - قطاع الفلاحة",
-      "specialty": "- - التدبير الإداري والمالي / التدبير المالي والمحاسباتي / المالية / المحاسبة؛، - - الموارد البشرية، - - التسويق الاستراتيجي، - - التواصل، - - القانون الدولي /العلاقات الدولية، - - هندسة البيانات / البيانات الضخمة / علوم",
-      "fonction": "متصرف من الدرجة الثانية - سُلمْ 11",
-      "city": "المغرب",
-      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/a1c6e668-6fb2-470a-818c-6d6b8d5f574d",
-      "familyLabel": "Culture générale + logique",
-      "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2022-sujet-v7.pdf",
-          "size": 9458
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2022-corrige-v7.pdf",
-          "size": 6820
-        },
-        {
-          "year": 2023,
-          "kind": "sujet",
-          "title": "Sujet 2023",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2023-sujet-v7.pdf",
-          "size": 9468
-        },
-        {
-          "year": 2023,
-          "kind": "corrige",
-          "title": "Corrigé 2023",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2023-corrige-v7.pdf",
-          "size": 6826
-        },
-        {
-          "year": 2024,
-          "kind": "sujet",
-          "title": "Sujet 2024",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2024-sujet-v7.pdf",
-          "size": 9512
-        },
-        {
-          "year": 2024,
-          "kind": "corrige",
-          "title": "Corrigé 2024",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2024-corrige-v7.pdf",
-          "size": 6858
-        },
-        {
-          "year": 2025,
-          "kind": "sujet",
-          "title": "Sujet 2025",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2025-sujet-v7.pdf",
-          "size": 9484
-        },
-        {
-          "year": 2025,
-          "kind": "corrige",
-          "title": "Corrigé 2025",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2025-corrige-v7.pdf",
-          "size": 6866
-        },
-        {
-          "year": 2026,
-          "kind": "sujet",
-          "title": "Sujet 2026",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2026-sujet-v7.pdf",
-          "size": 9476
-        },
-        {
-          "year": 2026,
-          "kind": "corrige",
-          "title": "Corrigé 2026",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-a1c6e668-6fb2-470a-818c-6d6b8d5f574d-2026-corrige-v7.pdf",
-          "size": 6867
         }
       ]
     },
