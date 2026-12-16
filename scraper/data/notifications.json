@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797463268069",
+    "at": "2026-12-16T23:21:08.069Z",
+    "kind": "nouvelles-offres",
+    "title": "+29 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 29 nouveauté(s) (cloud)\n💼 Rabat -Gestionnaire en Assurances Auto & MRH — ADM Value (Rabat) ⏰2027-02-07\n💼 Rabat - télévendeurs en assurance santé – cdi & week-end off — ADM Value (Rabat) ⏰2027-01-09\n💼 Rabat - conseiller client – vente mutuelle santé & prévoyance — ADM Value (Rabat) ⏰2027-02-07\n💼 Rabat - conseiller client – service client assurance complémentaire santé — ADM Value (Rabat) ⏰2027-02-07\n💼 Rabat – Gestionnaire Assurance Emprunteur — ADM Value (Contrôle conformité – CDI) ⏰2027-02-08\n💼 Rabat – commerciaux en assurance santé — ADM Value (CDI – nouveau projet) ⏰2027-01-27\n💼 Test & Validation system engineer — ALTEN Maroc (Rabat) ⏰2027-02-16\n💼 Responsable recrutement & acquisition des talents — ADM Value (Rabat) ⏰2027-02-16\n⏰ Deadlines ≤ 3j :\n- Chargé(e) de recrutement (Franco-anglophone) (2026-12-16)\n- Responsable UAP (2026-12-16)\n- Directeur d’activité – Assurances auto, moto & habitation. (2026-12-16)\n- متصرف من الدرجة الثانية - سُلمْ 11 (2026-12-16)\n- صيدلي من الدرجة الأولى - سُلمْ 11 (2026-12-16)\n📊 Total suivi : 3278 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 29,
+      "concours": 0,
+      "total": 3278
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797436200948",
     "at": "2026-12-16T15:50:00.948Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 18,
       "concours": 4,
       "total": 2032
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794835378740",
-    "at": "2026-11-16T13:22:58.740Z",
-    "kind": "nouvelles-offres",
-    "title": "+31 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 31 nouveauté(s) (cloud)\n💼 Chargé(e) d’Accueil – Opportunité à NADOR — Saham Bank (Nador et région) ⏰2027-01-16\n💼 Chargé(e) d’Accueil – Opportunité à Kasba Tadla, Fkih Ben Salah & Beni mellal — Saham Bank (Kasba Tadla, Fkih Ben Salah & Beni mellal et région) ⏰2027-01-16\n💼 Chargé(e) d’Accueil – Opportunité à El Jadida et région — Saham Bank (El Jadida et région) ⏰2027-01-16\n💼 Manager Assurances (H/F) — CRIT (Casablanca) ⏰2027-01-16\n💼 HR Intern (PFE Internship) — AXA GBS Morocco (Rabat) ⏰2027-01-16\n💼 Stagiaire PFE -Manager de rayon- — Groupe Label'Vie - Carrefour (Tout le Maroc) ⏰2027-01-16\n💼 Agent Pompiste — Distrans Express Maroc (Casablanca) ⏰2027-01-05\n💼 Chargé(e) Des Ressources Humaines (RH) — Distrans Express Maroc (Casablanca) ⏰2027-01-03\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Approvisionneur - Contrat Projet (2026-11-16)\n- Chargé de marketing digital H/F (2026-11-16)\n- Data Scientist / Ingénieur IA confirmé (2026-11-16)\n- Team Manager Bilingue Franco-Anglophone (2026-11-16)\n- Concours — Maitre de conférence à la ESEF Agadir spécialité Instrumentation et traitement de l'information (2026-11-16)\n📊 Total suivi : 2019 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 31,
-      "concours": 4,
-      "total": 2019
     },
     "trigger": "cloud"
   }
