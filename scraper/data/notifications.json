@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797541148124",
+    "at": "2026-12-17T20:59:08.124Z",
+    "kind": "nouvelles-offres",
+    "title": "+12 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 12 nouveauté(s) (cloud)\n💼 Gestionnaire de paie française — Manpower Agences (Casablanca) ⏰2027-01-03\n💼 Talent Acquisition & Staffing — Manpower Agences (Casablanca) ⏰2027-02-11\n💼 Demand Planner — ALTEN Maroc (Rabat) ⏰2027-02-17\n💼 PMO Assistant — ALTEN Maroc (Rabat) ⏰2027-02-17\n💼 Responsable Logistique Aval — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-02-17\n💼 Chargé de recrutement H/F — CRIT (Kénitra) ⏰2027-02-17\n💼 Project Area Manager — Export Logistics — Boumadine Project — Aya Gold & Silver (Tinejdad) ⏰2027-02-17\n💼 Téléprospection téléphonique en B to B avec expérience — WHITI Services (Sidi Maarouf Casablanca) ⏰2027-02-17\n⏰ Deadlines ≤ 3j :\n- Ingénieur informatique - Technico-Commercial (2026-12-17)\n- Conseiller Commercial - Matériel et Solutions Informatiques (2026-12-17)\n- Chargé(e) de la Logistique (2026-12-17)\n- Ingénieur Réseaux et Sécurité (H/F) (2026-12-17)\n- Ingénieur Avant Vente - Systèmes et Réseaux (2026-12-17)\n📊 Total suivi : 3321 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 12,
+      "concours": 0,
+      "total": 3321
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797506896811",
     "at": "2026-12-17T11:28:16.811Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 25,
       "concours": 0,
       "total": 2085
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794924506254",
-    "at": "2026-11-17T14:08:26.254Z",
-    "kind": "nouvelles-offres",
-    "title": "+28 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 28 nouveauté(s) (cloud)\n💼 Animateur(trice) social(e) — Aya Gold & Silver (Taliouine) ⏰2027-01-17\n💼 Responsable de Campement / Secteur d’Habitation — Aya Gold & Silver (Taliouine / Askaoune) ⏰2027-01-17\n💼 Chef d’Equipe Logistique — Bricoma (Bouskoura) ⏰2027-01-10\n💼 Secrétaire Médicale — Hôpital UIR - L'Hôpital Universitaire International de Rabat (Rabat) ⏰2027-01-17\n💼 Aides-Soignants (H/F) — Hôpital UIR - L'Hôpital Universitaire International de Rabat (Rabat) ⏰2027-01-17\n💼 Infirmiers Polyvalents Spécialisés (H/F) — Hôpital UIR - L'Hôpital Universitaire International de Rabat (Rabat) ⏰2027-01-17\n💼 Déposez votre Candidature Spontanée — HEOMI (Casablanca) ⏰2027-01-17\n💼 Cadre de Santé Médecine Nucléaire (H/F) — Hôpital UIR - L'Hôpital Universitaire International de Rabat (Rabat) ⏰2027-01-17\n⏰ Deadlines ≤ 3j :\n- Chargé d'Appui Commercial (H/F) (2026-11-17)\n- Gestionnaire Clientèle (H/F) - Tanger (2026-11-17)\n- Concours — Architecte Solutions Sécurité (2026-11-17)\n- Concours — Ingénieur Support et Exploitation IT (2026-11-17)\n- Concours — Administrateur 2ème grade - echelle 11 (2026-11-17)\n📊 Total suivi : 2060 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 28,
-      "concours": 0,
-      "total": 2060
     },
     "trigger": "cloud"
   }
