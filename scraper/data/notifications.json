@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797506896811",
+    "at": "2026-12-17T11:28:16.811Z",
+    "kind": "nouvelles-offres",
+    "title": "+34 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 34 nouveauté(s) (cloud)\n💼 Caissier – Tanger — CRIT (Tanger) ⏰2027-02-17\n💼 Superviseur franco anglophone — Concentrix (Meknès) ⏰2027-02-17\n💼 Commercial B2B Terrain – Produits de la Mer Surgelés (H/F) — BLANMAR (Casablanca Rabat) ⏰2027-02-17\n💼 Finance Business Partner — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-01-09\n💼 Assistant(E) De Gestion (H/F) — Vital Fer (Casablanca) ⏰2027-02-17\n💼 Ingénieur Support de Production WebMethods (H/F) — CGI Technologies et Solutions Maroc (Casablanca) ⏰2027-02-17\n💼 Automotive System Requirement Designer — ALTEN Maroc (Rabat) ⏰2027-02-17\n💼 Coordinateur VIP anglophone H/F — CRIT (Rabat) ⏰2027-02-17\n⏰ Deadlines ≤ 3j :\n- Ingénieur informatique - Technico-Commercial (2026-12-17)\n- Conseiller Commercial - Matériel et Solutions Informatiques (2026-12-17)\n- Chargé(e) de la Logistique (2026-12-17)\n- Ingénieur Réseaux et Sécurité (H/F) (2026-12-17)\n- Ingénieur Avant Vente - Systèmes et Réseaux (2026-12-17)\n📊 Total suivi : 3309 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 34,
+      "concours": 0,
+      "total": 3309
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797463268069",
     "at": "2026-12-16T23:21:08.069Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 28,
       "concours": 0,
       "total": 2060
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794876034672",
-    "at": "2026-11-17T00:40:34.672Z",
-    "kind": "nouvelles-offres",
-    "title": "+18 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 18 nouveauté(s) (cloud)\n💼 Responsable Comptabilité Groupe (H/F) —  (Casablanca) ⏰2027-01-16\n💼 Directeur Administratif et Financier Groupe (H/F) —  (Casablanca) ⏰2027-01-16\n💼 Technico commercial pièces de rechange et accessoiresH/F — Blue Box (Casablanca) ⏰2027-01-16\n💼 Commercial(e) Assurance Emprunteur (H/F) — CRIT (Casablanca) ⏰2027-01-16\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-16\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-16\n💼 Responsable Groupe d'Agence (H/F) — Fondation Arrawaj (Agadir) ⏰2027-01-16\n💼 COMMERCIAL(E) TERRAIN — Flormar (Casablanca) ⏰2027-01-16\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chargé d'Appui Commercial (H/F) (2026-11-17)\n- Gestionnaire Clientèle (H/F) - Tanger (2026-11-17)\n- Concours — Architecte Solutions Sécurité (2026-11-17)\n- Concours — Ingénieur Support et Exploitation IT (2026-11-17)\n- Concours — Administrateur 2ème grade - echelle 11 (2026-11-17)\n📊 Total suivi : 2032 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 18,
-      "concours": 4,
-      "total": 2032
     },
     "trigger": "cloud"
   }

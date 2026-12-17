@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-16T23:21:08.071Z",
+  "updatedAt": "2026-12-17T11:28:16.812Z",
   "phone": "212663369080",
-  "total": 3278,
+  "total": 3309,
   "alerts": [
+    {
+      "id": "n1797506896811",
+      "at": "2026-12-17T11:28:16.811Z",
+      "title": "+34 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 34 nouveauté(s) (cloud)\n💼 Caissier – Tanger — CRIT (Tanger) ⏰2027-02-17\n💼 Superviseur franco anglophone — Concentrix (Meknès) ⏰2027-02-17\n💼 Commercial B2B Terrain – Produits de la Mer Surgelés (H/F) — BLANMAR (Casablanca Rabat) ⏰2027-02-17\n💼 Finance Business Partner — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-01-09\n💼 Assistant(E) De Gestion (H/F) — Vital Fer (Casablanca) ⏰2027-02-17\n💼 Ingénieur Support de Production WebMethods (H/F) — CGI Technologies et Solutions Maroc (Casablanca) ⏰2027-02-17\n💼 Automotive System Requirement Designer — ALTEN Maroc (Rabat) ⏰2027-02-17\n💼 Coordinateur VIP anglophone H/F — CRIT (Rabat) ⏰2027-02-17\n⏰ Deadlines ≤ 3j :\n- Ingénieur informatique - Technico-Commercial (2026-12-17)\n- Conseiller Commercial - Matériel et Solutions Informatiques (2026-12-17)\n- Chargé(e) de la Logistique (2026-12-17)\n- Ingénieur Réseaux et Sécurité (H/F) (2026-12-17)\n- Ingénieur Avant Vente - Systèmes et Réseaux (2026-12-17)\n📊 Total suivi : 3309 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 34,
+        "concours": 0,
+        "total": 3309
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797463268069",
       "at": "2026-12-16T23:21:08.069Z",
@@ -348,18 +360,6 @@
         "new": 25,
         "concours": 0,
         "total": 2590
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795741037185",
-      "at": "2026-11-27T00:57:17.185Z",
-      "title": "+38 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 38 nouveauté(s) (cloud)\n💼 Commercial B2B – Produits Premium & Gastronomie (H/F) — KM15 (Marrakech, Casablanca) ⏰2027-01-26\n💼 Spécialiste Sûreté, Sécurité physique et Gestion des urgences (H/F) – Rabat — Cnexia (Rabat) ⏰2027-01-26\n💼 Responsable Accueil & Réception (H/F) (Front Office, Service VIP & Patients internationaux) — Hôpital UIR - L'Hôpital Universitaire International de Rabat (Rabat) ⏰2027-01-26\n💼 Agent(e) de Contact Professionnels de Santé — Manpower Agences (Casablanca) ⏰2027-01-26\n💼 Agent commercial — Locamed (Fès) ⏰2027-01-26\n💼 Consultant Organisation / AMOA Senior – Banque (H/F) — Systema (Casablanca) ⏰2027-01-26\n💼 Consultant Junior Organisation & Transformation Bancaire (H/F) — Systema (Casablanca) ⏰2027-01-26\n💼 Architecte — Sofrecom Maroc (Technopolis) ⏰2027-01-26\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-27)\n- Concours — Technicien de 3ème grade - echelle 9 (2026-11-27)\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n📊 Total suivi : 2565 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 38,
-        "concours": 4,
-        "total": 2565
       },
       "kind": "nouvelles-offres"
     }
