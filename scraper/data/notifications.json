@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797591459306",
+    "at": "2026-12-18T10:57:39.306Z",
+    "kind": "nouvelles-offres",
+    "title": "+40 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 40 nouveauté(s) (cloud)\n💼 Directeur des Opérations —  (Meknès) ⏰2027-01-25\n💼 Directeur Commercial – Secteur Automobile —  (Meknès) ⏰2027-01-25\n💼 Nous recrutons des conseillers clients en réception d'appel sur notre site à Yaacoub El Mansour. — Foundever (ex Sitel Group) (Casablanca) ⏰2027-02-18\n💼 Assistant(e) Technique — ALH Holding (Casablanca) ⏰2027-02-18\n💼 Chargé de Trésorerie H/F — Auto Hall (Casablanca) ⏰2027-02-18\n💼 Laveur & Convoyeur Automobile - Ain Sebaa —  (Casablanca)\n💼 Laveur / Préparateur/ Chauffeur– SHOWROOM AUTOMOB —  (Casablanca)\n💼 Manager H/F Bouznika —  (Bouznika)\n⏰ Deadlines ≤ 3j :\n- RESPONSABLE TRAFFIC FIDÉLITE (2026-12-18)\n- تقني من الدرجة الثالثة - سُلمْ 9 (2026-12-18)\n- متصرف من الدرجة الثانية - سُلمْ 11 (2026-12-18)\n- مهندس دولة من الدرجة الأولى - سُلمْ 11 (2026-12-18)\n- مساعد تقني من الدرجة الثانية (2026-12-18)\n📊 Total suivi : 3361 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 40,
+      "concours": 0,
+      "total": 3361
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797541148124",
     "at": "2026-12-17T20:59:08.124Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 31,
       "concours": 4,
       "total": 2113
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1794959113002",
-    "at": "2026-11-17T23:45:13.002Z",
-    "kind": "nouvelles-offres",
-    "title": "+25 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 25 nouveauté(s) (cloud)\n💼 Key Account Manager — Smollan Morocco (Casablanca) ⏰2027-01-17\n💼 Responsable Commercial Après-Vente — ORH Assessment (Meknès) ⏰2027-01-17\n💼 Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais — Concentrix (Agadir) ⏰2026-12-07\n💼 Conseiller client (f/h) - Assistance Technique Marché Canadien- Français / Anglais — Concentrix (Agadir) ⏰2026-12-12\n💼 Agent Contrôle Qualité et Conformité Fournisseur (Pharma) — Capgemini Engineering (Casablanca) ⏰2027-01-17\n💼 Responsable d'agence — Fondation Arrawaj (Rejoignez un réseau en pleine croissance Maroc)) ⏰2027-01-17\n💼 SPA Manager — XCDM Maroc (Marrakech) ⏰2027-01-17\n💼 Conseillers Clientèle Francophones (H/F) – Temps Partiel - Agadir _ — Concentrix (Agadir) ⏰2027-01-17\n⏰ Deadlines ≤ 3j :\n- Chargé d'Appui Commercial (H/F) (2026-11-17)\n- Gestionnaire Clientèle (H/F) - Tanger (2026-11-17)\n- Concours — Architecte Solutions Sécurité (2026-11-17)\n- Concours — Ingénieur Support et Exploitation IT (2026-11-17)\n- Concours — Administrateur 2ème grade - echelle 11 (2026-11-17)\n📊 Total suivi : 2085 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 25,
-      "concours": 0,
-      "total": 2085
     },
     "trigger": "cloud"
   }

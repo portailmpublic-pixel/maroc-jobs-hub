@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-17T20:59:08.125Z",
+  "updatedAt": "2026-12-18T10:57:39.308Z",
   "phone": "212663369080",
-  "total": 3321,
+  "total": 3361,
   "alerts": [
+    {
+      "id": "n1797591459306",
+      "at": "2026-12-18T10:57:39.306Z",
+      "title": "+40 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 40 nouveauté(s) (cloud)\n💼 Directeur des Opérations —  (Meknès) ⏰2027-01-25\n💼 Directeur Commercial – Secteur Automobile —  (Meknès) ⏰2027-01-25\n💼 Nous recrutons des conseillers clients en réception d'appel sur notre site à Yaacoub El Mansour. — Foundever (ex Sitel Group) (Casablanca) ⏰2027-02-18\n💼 Assistant(e) Technique — ALH Holding (Casablanca) ⏰2027-02-18\n💼 Chargé de Trésorerie H/F — Auto Hall (Casablanca) ⏰2027-02-18\n💼 Laveur & Convoyeur Automobile - Ain Sebaa —  (Casablanca)\n💼 Laveur / Préparateur/ Chauffeur– SHOWROOM AUTOMOB —  (Casablanca)\n💼 Manager H/F Bouznika —  (Bouznika)\n⏰ Deadlines ≤ 3j :\n- RESPONSABLE TRAFFIC FIDÉLITE (2026-12-18)\n- تقني من الدرجة الثالثة - سُلمْ 9 (2026-12-18)\n- متصرف من الدرجة الثانية - سُلمْ 11 (2026-12-18)\n- مهندس دولة من الدرجة الأولى - سُلمْ 11 (2026-12-18)\n- مساعد تقني من الدرجة الثانية (2026-12-18)\n📊 Total suivi : 3361 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 40,
+        "concours": 0,
+        "total": 3361
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797541148124",
       "at": "2026-12-17T20:59:08.124Z",
@@ -348,18 +360,6 @@
         "new": 23,
         "concours": 0,
         "total": 2634
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795825350139",
-      "at": "2026-11-28T00:22:30.139Z",
-      "title": "+23 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 23 nouveauté(s) (cloud)\n💼 Auditeur Interne — Confidentiel (Berges du Lac (Tunisie)) ⏰2027-01-27\n💼 Pharmacien(ne) responsable — AKDITAL (Al Hoceima) ⏰2027-01-27\n💼 Contrôleur Permanent De Niveau 2 Risque Opérationnel - Junior — Société Générale GSC (Casablanca) ⏰2026-12-26\n💼 Consultant(e) SOX spécialisé(e) sur l'environnement SAP ECC — DXC - CDG (Casablanca) ⏰2027-01-27\n💼 Foundever Fès recrute des chargés de clientèles bilingues Anglais/Français — Foundever (ex Sitel Group) (Fès) ⏰2027-01-27\n💼 Software Engineer – Automotive Telematics & Test Automation — ALTEN Maroc (Fès) ⏰2027-01-27\n💼 Pilote PEPP / Secteur Automobile — ALTEN Maroc (Tétouan) ⏰2027-01-27\n💼 Agentic AI - Forward Deployed Engineer — ALTEN Maroc (Fès) ⏰2027-01-27\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Employee Relations Manager Multilingual Africa Cluster (2026-11-28)\n📊 Total suivi : 2611 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 23,
-        "concours": 4,
-        "total": 2611
       },
       "kind": "nouvelles-offres"
     }
