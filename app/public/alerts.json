@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-19T10:29:11.631Z",
+  "updatedAt": "2026-12-19T20:02:58.669Z",
   "phone": "212663369080",
-  "total": 3385,
+  "total": 3415,
   "alerts": [
+    {
+      "id": "n1797710578668",
+      "at": "2026-12-19T20:02:58.668Z",
+      "title": "+30 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 30 nouveauté(s) (cloud)\n💼 Superviseur Paie 1 — Groupe Label'Vie - Carrefour (Skhirat) ⏰2027-02-19\n💼 Développeur Full Stack - H/F — AZURA GROUP (Inchaden) ⏰2027-02-19\n💼 Opérateur de Chargement —  (El Jadida / Jorf Lasfar) ⏰2027-02-19\n💼 Gérant Station de Services —  (Ksar El-Kébir) ⏰2027-02-19\n💼 Contrôleur de Gestion (H/F) —  (Casablanca) ⏰2027-02-19\n💼 Directeur Financier (H/F) —  (Casablanca) ⏰2027-02-19\n💼 Responsable d’Exploitation —  (Jorf Lasfar) ⏰2027-02-19\n💼 Responsable des Ressources Humaines (H/F) —  (Casablanca) ⏰2027-02-19\n⏰ Deadlines ≤ 3j :\n- Directeur Technique (2026-12-19)\n- Stagiaire en classement et archivage (F/H) (2026-12-19)\n- HR Generalist (2026-12-19)\n- Conseiller Relation Client (H/F) - Contrat Intérim (2026-12-19)\n- Data Engineer Confirmé (2026-12-19)\n📊 Total suivi : 3415 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 30,
+        "concours": 0,
+        "total": 3415
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797676151630",
       "at": "2026-12-19T10:29:11.630Z",
@@ -348,18 +360,6 @@
         "new": 14,
         "concours": 0,
         "total": 2653
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795960701338",
-      "at": "2026-11-29T13:58:21.338Z",
-      "title": "+4 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 4 nouveauté(s) (cloud)\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Architecte — Agence urbaine d'Oued Eddahab Aouserd (Maroc) ⏰2026-11-30\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Caissier - Toyota (2026-11-29)\n📊 Total suivi : 2639 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 4,
-        "concours": 4,
-        "total": 2639
       },
       "kind": "nouvelles-offres"
     }
