@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-20T10:37:01.493Z",
+  "updatedAt": "2026-12-20T20:29:25.462Z",
   "phone": "212663369080",
-  "total": 3425,
+  "total": 3432,
   "alerts": [
+    {
+      "id": "n1797798565461",
+      "at": "2026-12-20T20:29:25.461Z",
+      "title": "+7 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 7 nouveauté(s) (cloud)\n💼 Comptable de Trésorerie (H/F) – prévisions et flux financiers, CDI, Bac+3/5, 4 ans d'expérience | Marrakech — Best Profil Academy (Marrakech)\n💼 Agent(e)s de Recouvrement Terrain et Sédentaire (H/F) – relances et négociation, Bac+2 | Tanger — Best Profil Academy (Tanger)\n💼 Community Manager / Assistant(e) Marketing Digital Junior (H/F) – sanitaire et carrelage, CDD, Bac+3 | Casablanca — Ceratube (Casablanca)\n💼 Chargé(e) d'Admission (H/F) – université, coordination des inscriptions, Bac+5 | Marrakech — Université Mohammed VI des Sciences et de la Santé (UM6SS) (Marrakech)\n💼 Assistant(e) de Direction (H/F) – banque, Bac+3/4, 3 à 5 ans d'expérience | Casablanca — Bank Al Yousr (Casablanca)\n💼 Chargé(e) RH (H/F) – formation et développement RH, Bac+3 à Bac+5 | Casablanca — EM ÉNERGIE (Casablanca)\n💼 Stage – Stagiaire Ressources Humaines (H/F) – recrutement et administration RH, 3 à 6 mois | Oasis, Casablanca — Moore Casablanca (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Directeur(trice) des Ressources Humaines (2026-12-20)\n- Analyste risque crédit (2026-12-20)\n- Préparateur Physique (2026-12-20)\n- AUDITEUR INTERNE (2026-12-20)\n- Chargé (e) des Appels d'offres (2026-12-20)\n📊 Total suivi : 3432 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 7,
+        "concours": 0,
+        "total": 3432
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797763021492",
       "at": "2026-12-20T10:37:01.492Z",
@@ -348,18 +360,6 @@
         "new": 24,
         "concours": 0,
         "total": 2720
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796056611102",
-      "at": "2026-11-30T16:36:51.102Z",
-      "title": "+51 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 51 nouveauté(s) (cloud)\n💼 Network & Operations Specialist — Hyundai (Global Engines) (Casablanca) ⏰2027-01-30\n💼 Conseiller Commercial (H/F) — Manpower Agences (Secteur immobilier) ⏰2027-01-27\n💼 It Security Specialist — Hyundai (Global Engines) (Casablanca) ⏰2027-01-30\n💼 Responsable Animation Réseau- CAC Finances (H/F) — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-30\n💼 Expert Économiste du Développement (H/F) — Haut Commissariat au Plan (HCP) (Rabat) ⏰2026-12-01\n💼 Expert – Économiste du Travail et de l'Emploi — Haut Commissariat au Plan (HCP) (Rabat) ⏰2026-12-01\n💼 Responsable Magasin — Groupe Label'Vie - Carrefour (Tout le Maroc) ⏰2027-01-30\n💼 QA Automation Back-End — Karate DSL — ALTEN Maroc (Rabat) ⏰2027-01-30\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Contrôleur(se) de gestion (F/H) (2026-11-30)\n- Key Account Manager (2026-11-30)\n- Assistant Administratif et Financier (2026-11-30)\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-30)\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-30)\n📊 Total suivi : 2700 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 51,
-        "concours": 4,
-        "total": 2700
       },
       "kind": "nouvelles-offres"
     }

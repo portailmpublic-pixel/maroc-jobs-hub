@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797798565461",
+    "at": "2026-12-20T20:29:25.461Z",
+    "kind": "nouvelles-offres",
+    "title": "+7 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 7 nouveauté(s) (cloud)\n💼 Comptable de Trésorerie (H/F) – prévisions et flux financiers, CDI, Bac+3/5, 4 ans d'expérience | Marrakech — Best Profil Academy (Marrakech)\n💼 Agent(e)s de Recouvrement Terrain et Sédentaire (H/F) – relances et négociation, Bac+2 | Tanger — Best Profil Academy (Tanger)\n💼 Community Manager / Assistant(e) Marketing Digital Junior (H/F) – sanitaire et carrelage, CDD, Bac+3 | Casablanca — Ceratube (Casablanca)\n💼 Chargé(e) d'Admission (H/F) – université, coordination des inscriptions, Bac+5 | Marrakech — Université Mohammed VI des Sciences et de la Santé (UM6SS) (Marrakech)\n💼 Assistant(e) de Direction (H/F) – banque, Bac+3/4, 3 à 5 ans d'expérience | Casablanca — Bank Al Yousr (Casablanca)\n💼 Chargé(e) RH (H/F) – formation et développement RH, Bac+3 à Bac+5 | Casablanca — EM ÉNERGIE (Casablanca)\n💼 Stage – Stagiaire Ressources Humaines (H/F) – recrutement et administration RH, 3 à 6 mois | Oasis, Casablanca — Moore Casablanca (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Directeur(trice) des Ressources Humaines (2026-12-20)\n- Analyste risque crédit (2026-12-20)\n- Préparateur Physique (2026-12-20)\n- AUDITEUR INTERNE (2026-12-20)\n- Chargé (e) des Appels d'offres (2026-12-20)\n📊 Total suivi : 3432 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 7,
+      "concours": 0,
+      "total": 3432
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797763021492",
     "at": "2026-12-20T10:37:01.492Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 31,
       "concours": 0,
       "total": 2244
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795182669160",
-    "at": "2026-11-20T13:51:09.160Z",
-    "kind": "nouvelles-offres",
-    "title": "+27 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Magasinier-Cariste — Pratt & Whitney (Nouaceur) ⏰2026-12-07\n💼 Coordinateur(trice) Juridique (H/F) — McDonald's Maroc (Casablanca) ⏰2027-01-20\n💼 Juriste Senior – Immobilier & Développement (H/F) — McDonald's Maroc (Casablanca) ⏰2027-01-20\n💼 Ingénieur Hydraulicien expérimenté — Société de Développement des Services Publics de distribution (Béni Mellal) ⏰2027-01-20\n💼 Directeur Commercial —  (Casablanca) ⏰2027-02-20\n💼 Chef de Produit —  (Casablanca) ⏰2027-01-20\n💼 Chef Comptable —  (Casablanca) ⏰2027-01-20\n💼 Réceptionniste Projet immobilier —  (Casablanca) ⏰2027-01-20\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Emirates Cabin Crew (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n📊 Total suivi : 2213 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 27,
-      "concours": 4,
-      "total": 2213
     },
     "trigger": "cloud"
   }
