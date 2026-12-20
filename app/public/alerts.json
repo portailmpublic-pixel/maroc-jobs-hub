@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-19T20:02:58.669Z",
+  "updatedAt": "2026-12-20T10:37:01.493Z",
   "phone": "212663369080",
-  "total": 3415,
+  "total": 3425,
   "alerts": [
+    {
+      "id": "n1797763021492",
+      "at": "2026-12-20T10:37:01.492Z",
+      "title": "+10 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 10 nouveauté(s) (cloud)\n💼 COMMERCIAL —  (Casablanca)\n💼 COMPTABLE CONFIRMÉ(E) —  (Mohammedia)\n💼 VENDEUR TERRAIN – AU DÉTAIL PRODUITS D’EMBALLAGE —  (Casablanca)\n💼 Ingénieur(e) Génie des Procédés – Junior (H/F) —  (Kénitra)\n💼 Assistant comptable (H/F) - Cabinet comptable —  (Marrakech)\n💼 Assistance stocks/ acheteur —  (Témara)\n💼 Chauffeur de direction à Rabat | سائق خاص بالإدارة —  (Rabat)\n💼 Magasinier Zenata —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Directeur(trice) des Ressources Humaines (2026-12-20)\n- Analyste risque crédit (2026-12-20)\n- Préparateur Physique (2026-12-20)\n- AUDITEUR INTERNE (2026-12-20)\n- Chargé (e) des Appels d'offres (2026-12-20)\n📊 Total suivi : 3425 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 10,
+        "concours": 0,
+        "total": 3425
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797710578668",
       "at": "2026-12-19T20:02:58.668Z",
@@ -348,18 +360,6 @@
         "new": 51,
         "concours": 4,
         "total": 2700
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1795993192179",
-      "at": "2026-11-29T22:59:52.179Z",
-      "title": "+14 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 14 nouveauté(s) (cloud)\n💼 Acheteur(se) —  (Casablanca) ⏰2027-01-29\n💼 Merchandiser GMS à Ouarzazate —  (Ouarzazate)\n💼 Aide chauffeur permis C à Sale —  (Salé)\n💼 Aide livreur permis C à Casablanca —  (Casablanca)\n💼 Aide chauffeur permis C à Agadir —  (Agadir)\n💼 Merchandiser GMS à Marrakech —  (Marrakech)\n💼 Aide livreur permis C à Meknès —  (Meknès)\n💼 Pré vendeur détail à Casablanca —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Caissier - Toyota (2026-11-29)\n📊 Total suivi : 2653 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 14,
-        "concours": 0,
-        "total": 2653
       },
       "kind": "nouvelles-offres"
     }

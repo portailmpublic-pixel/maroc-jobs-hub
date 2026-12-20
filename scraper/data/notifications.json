@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797763021492",
+    "at": "2026-12-20T10:37:01.492Z",
+    "kind": "nouvelles-offres",
+    "title": "+10 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 10 nouveauté(s) (cloud)\n💼 COMMERCIAL —  (Casablanca)\n💼 COMPTABLE CONFIRMÉ(E) —  (Mohammedia)\n💼 VENDEUR TERRAIN – AU DÉTAIL PRODUITS D’EMBALLAGE —  (Casablanca)\n💼 Ingénieur(e) Génie des Procédés – Junior (H/F) —  (Kénitra)\n💼 Assistant comptable (H/F) - Cabinet comptable —  (Marrakech)\n💼 Assistance stocks/ acheteur —  (Témara)\n💼 Chauffeur de direction à Rabat | سائق خاص بالإدارة —  (Rabat)\n💼 Magasinier Zenata —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Directeur(trice) des Ressources Humaines (2026-12-20)\n- Analyste risque crédit (2026-12-20)\n- Préparateur Physique (2026-12-20)\n- AUDITEUR INTERNE (2026-12-20)\n- Chargé (e) des Appels d'offres (2026-12-20)\n📊 Total suivi : 3425 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 10,
+      "concours": 0,
+      "total": 3425
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797710578668",
     "at": "2026-12-19T20:02:58.668Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 27,
       "concours": 4,
       "total": 2213
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795130692805",
-    "at": "2026-11-19T23:24:52.805Z",
-    "kind": "nouvelles-offres",
-    "title": "+27 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Délégué(e) Commercial(e) – Dispositifs Médicaux — Longevitek (Casablanca) ⏰2027-01-19\n💼 Délégué(e) Commercial(e) – Dispositifs Médicaux — Longevitek (Rabat) ⏰2027-01-19\n💼 Responsable Planification et Pilotage — Excel Management Conseil (Salé) ⏰2027-01-19\n💼 Responsable Comptabilité Bancaire — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-19\n💼 Logistic Support - Contrat Projet — Manpower Agences (Casablanca) ⏰2027-01-19\n💼 Assistante Comptable — Foods and Goods (Bouskoura) ⏰2027-01-19\n💼 Brand Manager (H/F) - Sales & Marketing — Foods and Goods (Bouskoura) ⏰2027-01-19\n💼 Chargé (e) de l'administration RH et paie H/F — Université Internationale de Rabat (UIR) (Rabat) ⏰2027-01-19\n⏰ Deadlines ≤ 3j :\n- Concours — (Conseiller en Orientation - Errachidia (RH 140/2026 (2026-11-19)\n- Concours — (Responsable de la ferme pédagogique - Guelmim (RH 141/2026 (2026-11-19)\n- Concours — (Formateur en Management hôtelier - Errachidia (RH 142/2026 (2026-11-19)\n- Emirates Cabin Crew (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n📊 Total suivi : 2189 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 27,
-      "concours": 0,
-      "total": 2189
     },
     "trigger": "cloud"
   }
