@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-21T12:38:21.385Z",
+  "updatedAt": "2026-12-21T23:28:41.233Z",
   "phone": "212663369080",
-  "total": 3474,
+  "total": 3508,
   "alerts": [
+    {
+      "id": "n1797895721232",
+      "at": "2026-12-21T23:28:41.232Z",
+      "title": "+34 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 34 nouveauté(s) (cloud)\n💼 Développeur Senior .NET — Excel Management Conseil (Rabat) ⏰2027-02-21\n💼 Responsable d'activités Franco-anglophone — Concentrix (Marrakech) ⏰2027-02-21\n💼 Recruiting Specialist (M/W) - Deutsch - Französisch - Erfahren — Concentrix (Marrakech) ⏰2027-02-21\n💼 Manager de site ( Facility Management ) Rabat — AXA Services Maroc (Rabat) ⏰2027-02-21\n💼 conseiller clientèle bilingue — Cnexia (Fès) ⏰2027-02-21\n💼 Gestionnaire Clientèle (H/F) - Taounate — Attijariwafa bank (Taounate) ⏰2027-02-02\n💼 Technico-Commercial(e) Industriel(le) – Secteur Automobile - CDI — ENI GROUP (Tanger) ⏰2027-02-09\n💼 Key Account Manager - Engineering / Project Channel — TP-Link Morocco (Casablanca) ⏰2027-02-21\n⏰ Deadlines ≤ 3j :\n- standardiste à ain sebaa (2026-12-21)\n- Chargé(e) des approvisionnements et des opérations d’importation (2026-12-21)\n- Agent Support N1 (2026-12-21)\n- Vidéo Content Creator Role (2026-12-21)\n- Technicien VU (H/F) (2026-12-21)\n📊 Total suivi : 3508 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 34,
+        "concours": 0,
+        "total": 3508
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797856701384",
       "at": "2026-12-21T12:38:21.384Z",
@@ -348,18 +360,6 @@
         "new": 41,
         "concours": 0,
         "total": 2798
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796221181007",
-      "at": "2026-12-02T14:19:41.007Z",
-      "title": "+41 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 41 nouveauté(s) (cloud)\n💼 Graphic Designer — Flormar (Casablanca) ⏰2027-02-02\n💼 Chargé(e) de Trade Marketing (H/F) — Sorec (Rabat) ⏰2027-02-02\n💼 Rabat – vendeur(se) assurance auto & habitation — ADM Value (Cdi + Primes Déplafonnées) ⏰2027-02-02\n💼 Rabat – devenez héros du quotidien : rejoignez nos téléconseillers humanitaires ! — ADM Value (Rabat) ⏰2027-02-02\n💼 vous avez de l'expérience en assurance foundever recrute site casanearshore — Foundever (ex Sitel Group) (Casablanca) ⏰2027-02-02\n💼 Senior Function Safety Designer — ALTEN Maroc (Rabat) ⏰2027-02-02\n💼 Stages PFE (Rabat/Casablanca) — Orange Business (Rabat) ⏰2027-02-02\n💼 Acheteuse confirmée - CDI — ENI GROUP (Casablanca) ⏰2027-02-02\n⏰ Deadlines ≤ 3j :\n- Vehicle functional manager (2026-12-02)\n- PROFILS LOGISTIQUES H/F (2026-12-02)\n- Software Engineer.NET – Cloud & Microservices (2026-12-02)\n- Software Engineer.NET – Cloud & Microservices (2026-12-02)\n- Assistante Commerciale Administrative (2026-12-02)\n📊 Total suivi : 2757 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 41,
-        "concours": 0,
-        "total": 2757
       },
       "kind": "nouvelles-offres"
     }

@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797895721232",
+    "at": "2026-12-21T23:28:41.232Z",
+    "kind": "nouvelles-offres",
+    "title": "+34 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 34 nouveauté(s) (cloud)\n💼 Développeur Senior .NET — Excel Management Conseil (Rabat) ⏰2027-02-21\n💼 Responsable d'activités Franco-anglophone — Concentrix (Marrakech) ⏰2027-02-21\n💼 Recruiting Specialist (M/W) - Deutsch - Französisch - Erfahren — Concentrix (Marrakech) ⏰2027-02-21\n💼 Manager de site ( Facility Management ) Rabat — AXA Services Maroc (Rabat) ⏰2027-02-21\n💼 conseiller clientèle bilingue — Cnexia (Fès) ⏰2027-02-21\n💼 Gestionnaire Clientèle (H/F) - Taounate — Attijariwafa bank (Taounate) ⏰2027-02-02\n💼 Technico-Commercial(e) Industriel(le) – Secteur Automobile - CDI — ENI GROUP (Tanger) ⏰2027-02-09\n💼 Key Account Manager - Engineering / Project Channel — TP-Link Morocco (Casablanca) ⏰2027-02-21\n⏰ Deadlines ≤ 3j :\n- standardiste à ain sebaa (2026-12-21)\n- Chargé(e) des approvisionnements et des opérations d’importation (2026-12-21)\n- Agent Support N1 (2026-12-21)\n- Vidéo Content Creator Role (2026-12-21)\n- Technicien VU (H/F) (2026-12-21)\n📊 Total suivi : 3508 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 34,
+      "concours": 0,
+      "total": 3508
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797856701384",
     "at": "2026-12-21T12:38:21.384Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 14,
       "concours": 0,
       "total": 2268
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795266918439",
-    "at": "2026-11-21T13:15:18.439Z",
-    "kind": "nouvelles-offres",
-    "title": "+14 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 14 nouveauté(s) (cloud)\n💼 Agent Réseau 24/7 (F/H) — CGI Technologies et Solutions Maroc (Fès) ⏰2027-01-21\n💼 Consultant Senior Devops — CGI Technologies et Solutions Maroc (Casablanca) ⏰2027-01-21\n🏛️ Concours — متصرف من الدرجة الثالثة بكلية العلوم الإنسانية و الإجتماعية بالسمارة تخصص لغات أجنبية — Université Ibn Zohr - Agadir (Agadir) ⏰2026-11-22\n🏛️ Concours — Administrateur 3ème grade à la FS Agadir spécialité Physique — Université Ibn Zohr - Agadir (Agadir) ⏰2026-11-22\n🏛️ Concours — Technicien 3ème grade à la Faculté Chariâa d’Agadir spécialité Informatique — Université Ibn Zohr - Agadir (Agadir) ⏰2026-11-22\n🏛️ Concours — تقني من الدرجة الثالثة بكلية الآداب و العلوم الإنسانية بأكادير تخصص Informatique — Université Ibn Zohr - Agadir (Agadir) ⏰2026-11-22\n💼 RESPONSABLE DE DÉVELOPPEMENT – QAI —  (Casablanca)\n💼 RECRUTEMENT – CHEF DE PARTIE —  (Marrakech)\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chargé(e) de recrutement IT (2026-11-21)\n- Concours — (Chef de pôle des Opérations - Errachidia (RH 153/2026 (2026-11-21)\n- Concours — (Chef de pôle gestion et commerce - Errachidia (RH 154/2026 (2026-11-21)\n- Concours — (Chef de pôle Tourisme et Hôtellerie -Errachidia (RH 155/2026 (2026-11-21)\n- Concours — (Conseiller(ère) Carrière- Errachidia (RH 156/2026 (2026-11-21)\n📊 Total suivi : 2254 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 14,
-      "concours": 4,
-      "total": 2254
     },
     "trigger": "cloud"
   }
