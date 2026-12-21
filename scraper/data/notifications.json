@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797856701384",
+    "at": "2026-12-21T12:38:21.384Z",
+    "kind": "nouvelles-offres",
+    "title": "+42 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 42 nouveauté(s) (cloud)\n💼 Chargé d'Octroi des Licences (H/F) — Sorec (Rabat) ⏰2027-02-21\n💼 Faculty Support Assistant — Al Akhawayn University (Ifrane) ⏰2027-02-21\n💼 Automotive System Requirement Designer - Functional Safety Designer — ALTEN Maroc (Rabat) ⏰2027-02-21\n💼 Chargé(e) d’administration du personnel (RH) — Groupe VILAVI (Tanger) ⏰2027-02-14\n💼 Responsable service formation en Assurance (H/F) Tanger — Groupe VILAVI (Tanger) ⏰2027-01-23\n💼 Ingénieur DevOps AWS / Kubernetes (H/F) — Raedy (Paris (France)) ⏰2027-02-21\n💼 Technicien laboratoire (H/F) — Sorec (Rabat) ⏰2027-02-21\n💼 Serveur/se —  (Marrakech)\n⏰ Deadlines ≤ 3j :\n- standardiste à ain sebaa (2026-12-21)\n- Chargé(e) des approvisionnements et des opérations d’importation (2026-12-21)\n- Agent Support N1 (2026-12-21)\n- Vidéo Content Creator Role (2026-12-21)\n- Technicien VU (H/F) (2026-12-21)\n📊 Total suivi : 3474 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 42,
+      "concours": 0,
+      "total": 3474
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797798565461",
     "at": "2026-12-20T20:29:25.461Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 14,
       "concours": 4,
       "total": 2254
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795215504906",
-    "at": "2026-11-20T22:58:24.906Z",
-    "kind": "nouvelles-offres",
-    "title": "+31 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 31 nouveauté(s) (cloud)\n💼 Ingénieur IAM / CIAM — Excel Management Conseil (Rabat) ⏰2027-01-20\n💼 Facilities Analyst — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Customer Experience Manager — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Human Resource Manager — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Ingénieur Marque Industrielle — Safran Nacelles (Casablanca) ⏰2027-01-20\n💼 Real Time Analyst — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Operations Team Leader — Telus Digital (Casablanca) ⏰2027-01-20\n💼 Operations Quality Analyst — Telus Digital (Casablanca) ⏰2027-01-20\n⏰ Deadlines ≤ 3j :\n- Emirates Cabin Crew (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n- Concours — maitre de conférence (2026-11-20)\n📊 Total suivi : 2244 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 31,
-      "concours": 0,
-      "total": 2244
     },
     "trigger": "cloud"
   }

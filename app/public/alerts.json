@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-20T20:29:25.462Z",
+  "updatedAt": "2026-12-21T12:38:21.385Z",
   "phone": "212663369080",
-  "total": 3432,
+  "total": 3474,
   "alerts": [
+    {
+      "id": "n1797856701384",
+      "at": "2026-12-21T12:38:21.384Z",
+      "title": "+42 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 42 nouveauté(s) (cloud)\n💼 Chargé d'Octroi des Licences (H/F) — Sorec (Rabat) ⏰2027-02-21\n💼 Faculty Support Assistant — Al Akhawayn University (Ifrane) ⏰2027-02-21\n💼 Automotive System Requirement Designer - Functional Safety Designer — ALTEN Maroc (Rabat) ⏰2027-02-21\n💼 Chargé(e) d’administration du personnel (RH) — Groupe VILAVI (Tanger) ⏰2027-02-14\n💼 Responsable service formation en Assurance (H/F) Tanger — Groupe VILAVI (Tanger) ⏰2027-01-23\n💼 Ingénieur DevOps AWS / Kubernetes (H/F) — Raedy (Paris (France)) ⏰2027-02-21\n💼 Technicien laboratoire (H/F) — Sorec (Rabat) ⏰2027-02-21\n💼 Serveur/se —  (Marrakech)\n⏰ Deadlines ≤ 3j :\n- standardiste à ain sebaa (2026-12-21)\n- Chargé(e) des approvisionnements et des opérations d’importation (2026-12-21)\n- Agent Support N1 (2026-12-21)\n- Vidéo Content Creator Role (2026-12-21)\n- Technicien VU (H/F) (2026-12-21)\n📊 Total suivi : 3474 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 42,
+        "concours": 0,
+        "total": 3474
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797798565461",
       "at": "2026-12-20T20:29:25.461Z",
@@ -348,18 +360,6 @@
         "new": 41,
         "concours": 0,
         "total": 2757
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796110301794",
-      "at": "2026-12-01T07:31:41.794Z",
-      "title": "+24 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 24 nouveauté(s) (cloud)\n💼 Chargé(e) Administratif(ve) RH - Talent & Development Delivery — PwC (Casablanca) ⏰2027-01-30\n💼 Commercial — OCS Group (Casablanca) ⏰2027-01-30\n💼 Conseiller(ère) Commercial(e) en PRDV — Marketing Call Center (Rabat) ⏰2027-01-30\n💼 Agent Pharmacie — AKDITAL (Salé) ⏰2027-01-30\n💼 Key Account Manager — Inyad (Casablanca) ⏰2027-01-30\n💼 Dévelppeur/Intégrateur Dynatrace — DXC - CDG (Rabat) ⏰2027-01-30\n💼 Conseiller clientèle (H/F) - Tanger — Attijariwafa bank (Tanger) ⏰2027-01-30\n💼 Conseiller clientèle (H/F) - Tétouan / Oued Laou — Attijariwafa bank (Tétouan) ⏰2027-01-30\n⏰ Deadlines ≤ 3j :\n- Acheteur IT Senior (2026-12-01)\n- Gérant Magasin -CARREFOUR EXPRESS (2026-12-01)\n- Developpeur Java fullstack (2026-12-01)\n- Devops Engineer (H/F) (2026-12-01)\n- Responsable Import (2026-12-01)\n📊 Total suivi : 2720 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 24,
-        "concours": 0,
-        "total": 2720
       },
       "kind": "nouvelles-offres"
     }
