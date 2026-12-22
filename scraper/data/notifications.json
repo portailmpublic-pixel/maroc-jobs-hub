@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797976210991",
+    "at": "2026-12-22T21:50:10.991Z",
+    "kind": "nouvelles-offres",
+    "title": "+28 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 28 nouveauté(s) (cloud)\n💼 Comptable Senior — OCS Group (Casablanca) ⏰2027-02-22\n💼 Responsable Comptable Groupe — OCS Group (Casablanca) ⏰2027-02-22\n💼 General Manager Travel Agency GCC Market — Hayyak Tourism (Casablanca) ⏰2027-02-22\n💼 Chargé de Trade Marketing & Merchandising Terrain (H/F) — CRIT (Casablanca) ⏰2027-02-22\n💼 Driver — Hayyak Tourism (Casablanca) ⏰2027-02-22\n💼 Responsable Parc Auto Poids Lourds — Distrans Express Maroc (Casablanca) ⏰2027-02-22\n💼 Gestionnaire administration des ventes (0-1 an d'experience) — PwC (Casablanca) ⏰2027-02-18\n💼 Développeur Java / Angular (H/F) — Raedy (Paris (France)) ⏰2027-02-22\n⏰ Deadlines ≤ 3j :\n- Coordinateur des Opérations Import (2026-12-22)\n- Chargé de portefeuille (H/F) (2026-12-22)\n- Responsable RSE (2026-12-22)\n- Conseiller de service (2026-12-22)\n- Recrutement à Casablanca Vous avez de lexpérience en assurance Rejoignez Foundever (2026-12-22)\n📊 Total suivi : 3573 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 28,
+      "concours": 0,
+      "total": 3573
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797942411564",
     "at": "2026-12-22T12:26:51.564Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 27,
       "concours": 0,
       "total": 2303
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795352756094",
-    "at": "2026-11-22T13:05:56.094Z",
-    "kind": "nouvelles-offres",
-    "title": "+12 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 12 nouveauté(s) (cloud)\n🏛️ Concours — Maître de conférences grade A - echelle 11 — Ecole Nationale d’Agriculture de Meknès (Meknès) ⏰2026-11-23\n🏛️ Concours — Technicien de 3ème grade - echelle 9 — Ecole Nationale Supérieure des Mines de Rabat (Rabat) ⏰2026-11-23\n🏛️ Concours — TELECONSEILLER — Atlas On Line /groupe RAM (Maroc) ⏰2026-11-23\n🏛️ Concours — Adjoint administratif 2ème grade — Archives du Maroc (Maroc) ⏰2026-11-23\n💼 Chauffeur Permis C Nador —  (Nador)\n💼 Aide livreur permis C à Meknès —  (Meknès)\n💼 Techniciens maintenance multitechnique – Marrakech —  (Marrakech)\n💼 Aide en pharmacie —  (Marrakech)\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Responsable service formation en Assurance (H/F) Tanger (2026-11-22)\n- Gestionnaire de paie et Administration du personnel (ADP) (2026-11-22)\n- chargé du contrôle des flux de trésorerie (2026-11-22)\n- Lead Technique Devops N3 (F/H) (2026-11-22)\n- Concours — متصرف من الدرجة الثالثة بكلية العلوم الإنسانية و الإجتماعية بالسمارة تخصص لغات أجنبية (2026-11-22)\n📊 Total suivi : 2276 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 12,
-      "concours": 4,
-      "total": 2276
     },
     "trigger": "cloud"
   }

@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-22T12:26:51.565Z",
+  "updatedAt": "2026-12-22T21:50:10.992Z",
   "phone": "212663369080",
-  "total": 3545,
+  "total": 3573,
   "alerts": [
+    {
+      "id": "n1797976210991",
+      "at": "2026-12-22T21:50:10.991Z",
+      "title": "+28 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 28 nouveauté(s) (cloud)\n💼 Comptable Senior — OCS Group (Casablanca) ⏰2027-02-22\n💼 Responsable Comptable Groupe — OCS Group (Casablanca) ⏰2027-02-22\n💼 General Manager Travel Agency GCC Market — Hayyak Tourism (Casablanca) ⏰2027-02-22\n💼 Chargé de Trade Marketing & Merchandising Terrain (H/F) — CRIT (Casablanca) ⏰2027-02-22\n💼 Driver — Hayyak Tourism (Casablanca) ⏰2027-02-22\n💼 Responsable Parc Auto Poids Lourds — Distrans Express Maroc (Casablanca) ⏰2027-02-22\n💼 Gestionnaire administration des ventes (0-1 an d'experience) — PwC (Casablanca) ⏰2027-02-18\n💼 Développeur Java / Angular (H/F) — Raedy (Paris (France)) ⏰2027-02-22\n⏰ Deadlines ≤ 3j :\n- Coordinateur des Opérations Import (2026-12-22)\n- Chargé de portefeuille (H/F) (2026-12-22)\n- Responsable RSE (2026-12-22)\n- Conseiller de service (2026-12-22)\n- Recrutement à Casablanca Vous avez de lexpérience en assurance Rejoignez Foundever (2026-12-22)\n📊 Total suivi : 3573 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 28,
+        "concours": 0,
+        "total": 3573
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797942411564",
       "at": "2026-12-22T12:26:51.564Z",
@@ -348,18 +360,6 @@
         "new": 27,
         "concours": 0,
         "total": 2851
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796392765027",
-      "at": "2026-12-04T13:59:25.027Z",
-      "title": "+26 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 26 nouveauté(s) (cloud)\n💼 Concepteur Développeur Python (F/H) —  (Rabat) ⏰2027-02-04\n💼 Ingénieur Télécommunications (F/H) —  (Rabat) ⏰2027-02-04\n💼 Ingénieur Télécommunications (F/H) — Sofrecom Maroc (Rabat) ⏰2027-02-04\n💼 Techniciens Laboratoire (Analyses médicales) — AKDITAL (Al Hoceima) ⏰2027-02-04\n💼 Assistante Recouvrement / Saisie Comptable — Foods and Goods (Bouskoura) ⏰2027-02-04\n💼 contrôleur de gestion junior — Manpower Agences (Casablanca) ⏰2027-02-04\n💼 Electricien - H/F — AZURA GROUP (Inchaden) ⏰2027-02-04\n💼 Développeur Full-Stack PHP / Laravel / Vue.js (H/F) — HEOMI (Casablanca) ⏰2027-02-04\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2824 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 26,
-        "concours": 0,
-        "total": 2824
       },
       "kind": "nouvelles-offres"
     }
