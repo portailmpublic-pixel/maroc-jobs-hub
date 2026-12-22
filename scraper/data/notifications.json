@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1797942411564",
+    "at": "2026-12-22T12:26:51.564Z",
+    "kind": "nouvelles-offres",
+    "title": "+37 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 37 nouveauté(s) (cloud)\n💼 Mira Clinic recrute 20 Téléconseillersères Commerciauxales en Télévente — Mira Clinic (Casablanca) ⏰2027-02-22\n💼 Rejoignez nos équipes sinistres à casablanca ! — Concentrix (Casablanca) ⏰2027-02-22\n💼 Conseillers clients en assurance avec ou sans expérience-casablanca — Concentrix (Casablanca) ⏰2027-02-22\n💼 Contrôleur de Gestion ( H/F) —  (Casablanca) ⏰2027-02-22\n💼 Chargé de marketing digital / Traffic Manager (Expérience en gestion de campagnes Ads) — HEOMI (Casablanca) ⏰2027-02-22\n💼 Comptable — Distrans Express Maroc (Casablanca) ⏰2027-02-22\n💼 Stagiaire Marketing — Groupe Label'Vie - Carrefour (Skhirat) ⏰2027-02-16\n💼 Chef De Projet Process — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-22\n⏰ Deadlines ≤ 3j :\n- Coordinateur des Opérations Import (2026-12-22)\n- Chargé de portefeuille (H/F) (2026-12-22)\n- Responsable RSE (2026-12-22)\n- Conseiller de service (2026-12-22)\n- Recrutement à Casablanca Vous avez de lexpérience en assurance Rejoignez Foundever (2026-12-22)\n📊 Total suivi : 3545 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 37,
+      "concours": 0,
+      "total": 3545
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797895721232",
     "at": "2026-12-21T23:28:41.232Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 12,
       "concours": 4,
       "total": 2276
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795298578897",
-    "at": "2026-11-21T22:02:58.897Z",
-    "kind": "nouvelles-offres",
-    "title": "+14 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 14 nouveauté(s) (cloud)\n💼 Secrétaire Médicale — AKDITAL (Tanger) ⏰2027-01-21\n💼 Infographiste Packaging - LISSASFA —  (Casablanca)\n💼 Chauffeur Permis C Safi —  (Safi)\n💼 Manutentionnaire à Marrakech- Harbil —  (Marrakech)\n💼 Magasinier Pièces de Rechange / Acheteur —  (Casablanca)\n💼 Préparateur de commandes à Tit Mellil - Mediouna —  (Mediouna)\n💼 Chauffeur Permis C Nador —  (Nador)\n💼 Aide livreur permis C à Meknès —  (Meknès)\n⏰ Deadlines ≤ 3j :\n- Chargé(e) de recrutement IT (2026-11-21)\n- Concours — (Chef de pôle des Opérations - Errachidia (RH 153/2026 (2026-11-21)\n- Concours — (Chef de pôle gestion et commerce - Errachidia (RH 154/2026 (2026-11-21)\n- Concours — (Chef de pôle Tourisme et Hôtellerie -Errachidia (RH 155/2026 (2026-11-21)\n- Concours — (Conseiller(ère) Carrière- Errachidia (RH 156/2026 (2026-11-21)\n📊 Total suivi : 2268 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 14,
-      "concours": 0,
-      "total": 2268
     },
     "trigger": "cloud"
   }

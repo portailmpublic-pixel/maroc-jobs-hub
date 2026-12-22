@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-21T23:28:41.233Z",
+  "updatedAt": "2026-12-22T12:26:51.565Z",
   "phone": "212663369080",
-  "total": 3508,
+  "total": 3545,
   "alerts": [
+    {
+      "id": "n1797942411564",
+      "at": "2026-12-22T12:26:51.564Z",
+      "title": "+37 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 37 nouveauté(s) (cloud)\n💼 Mira Clinic recrute 20 Téléconseillersères Commerciauxales en Télévente — Mira Clinic (Casablanca) ⏰2027-02-22\n💼 Rejoignez nos équipes sinistres à casablanca ! — Concentrix (Casablanca) ⏰2027-02-22\n💼 Conseillers clients en assurance avec ou sans expérience-casablanca — Concentrix (Casablanca) ⏰2027-02-22\n💼 Contrôleur de Gestion ( H/F) —  (Casablanca) ⏰2027-02-22\n💼 Chargé de marketing digital / Traffic Manager (Expérience en gestion de campagnes Ads) — HEOMI (Casablanca) ⏰2027-02-22\n💼 Comptable — Distrans Express Maroc (Casablanca) ⏰2027-02-22\n💼 Stagiaire Marketing — Groupe Label'Vie - Carrefour (Skhirat) ⏰2027-02-16\n💼 Chef De Projet Process — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-22\n⏰ Deadlines ≤ 3j :\n- Coordinateur des Opérations Import (2026-12-22)\n- Chargé de portefeuille (H/F) (2026-12-22)\n- Responsable RSE (2026-12-22)\n- Conseiller de service (2026-12-22)\n- Recrutement à Casablanca Vous avez de lexpérience en assurance Rejoignez Foundever (2026-12-22)\n📊 Total suivi : 3545 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 37,
+        "concours": 0,
+        "total": 3545
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797895721232",
       "at": "2026-12-21T23:28:41.232Z",
@@ -348,18 +360,6 @@
         "new": 26,
         "concours": 0,
         "total": 2824
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796323124421",
-      "at": "2026-12-03T18:38:44.421Z",
-      "title": "+41 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 41 nouveauté(s) (cloud)\n💼 Tech CIAM/SSO/FED (H/F) — AFD.Tech (Rabat) ⏰2027-02-03\n💼 Responsable Paie & Gestionnaire de Paie Senior (H/F) – Casablanca — Moore Casablanca (Casablanca) ⏰2027-02-03\n💼 Tech Lead Forgerock (H/F) — AFD.Tech (Rabat) ⏰2027-02-03\n💼 Release Manager Copado — Capgemini (Casablanca) ⏰2026-12-20\n💼 Chargé d’assistance — AXA Services Maroc (Rabat) ⏰2027-02-03\n💼 Consultant Manager SAP FI/CO S/4HANA Public Cloud — BearingPoint (Casablanca) ⏰2027-02-03\n💼 Développeur ServiceNow certifié CSA — Capgemini (Casablanca) ⏰2027-02-03\n💼 Sales Manager en équipements échographie — Locamed (Rabat) ⏰2027-02-03\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n📊 Total suivi : 2798 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 41,
-        "concours": 0,
-        "total": 2798
       },
       "kind": "nouvelles-offres"
     }
