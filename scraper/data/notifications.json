@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798062662163",
+    "at": "2026-12-23T21:51:02.163Z",
+    "kind": "nouvelles-offres",
+    "title": "+27 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Développeur Senior Adobe Campaign — Capgemini (Casablanca) ⏰2027-02-23\n💼 Chef de chantier – Menuiserie Bois — Carl Rogers Consulting (Casablanca) ⏰2027-02-23\n💼 Magasinier – Menuiserie Bois (H/F) — Carl Rogers Consulting (Casablanca) ⏰2027-02-23\n💼 Testeur Informatique Anglophone (H/F) — AXA Services Maroc (Salé Technopolis) ⏰2027-02-23\n💼 Conseillers Commerciaux en Assurance – leads qualifiés – primes déplafonnées - Transport assuré — HEOMI (Casablanca) ⏰2027-02-23\n💼 Chargé(e) des Achats et de la Facturation — Super Auto Group (Rabat) ⏰2027-02-23\n💼 Responsable contrôle interne – H/F —  (Meknès) ⏰2027-01-02\n💼 Chef de projet Senior - MDD — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-23\n⏰ Deadlines ≤ 3j :\n- Archiviste Stagiaire (2026-12-23)\n- Comptable Junior (2026-12-23)\n- We're hiring! Foundever-Nespresso part time customer support specialist night shift (2026-12-23)\n- Technico-Commercial B2B (H/F) (2026-12-23)\n- Infographiste (2026-12-23)\n📊 Total suivi : 3642 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 27,
+      "concours": 0,
+      "total": 3642
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798027257700",
     "at": "2026-12-23T12:00:57.700Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 28,
       "concours": 4,
       "total": 2368
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795448527336",
-    "at": "2026-11-23T15:42:07.336Z",
-    "kind": "nouvelles-offres",
-    "title": "+47 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 47 nouveauté(s) (cloud)\n💼 Conseiller bilingue FR/ENG — Teleperformance - TP (Marrakech) ⏰2026-12-29\n💼 Chargé de Clientèle francophone pour un leader en Télécom — Teleperformance - TP (Marrakech) ⏰2026-12-29\n💼 Télévendeur - Marrakech — Teleperformance - TP (Marrakech) ⏰2027-01-03\n💼 Sous-Chef Junior — Jardin Majorelle (Marrakech) ⏰2027-01-23\n💼 Consultant Senior Boomi (Intégration & API Management) — DXC - CDG (Casablanca) ⏰2027-01-23\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-23\n💼 Responsable Systèmes d'Information — Domino HR Morocco (Agadir) ⏰2027-01-23\n💼 Responsable Groupe d'Agence — Fondation Arrawaj (Tétouan) ⏰2027-01-23\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Emirates Cabin Crew (2026-11-23)\n- Technicien Usinage Aéronautique (2026-11-23)\n- Ingénieur DevOps (F/H) (2026-11-23)\n- Personal Assistant (2026-11-23)\n- Concours — Maître de conférences grade A - echelle 11 (2026-11-23)\n📊 Total suivi : 2346 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 47,
-      "concours": 4,
-      "total": 2346
     },
     "trigger": "cloud"
   }
