@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-22T21:50:10.992Z",
+  "updatedAt": "2026-12-23T12:00:57.701Z",
   "phone": "212663369080",
-  "total": 3573,
+  "total": 3615,
   "alerts": [
+    {
+      "id": "n1798027257700",
+      "at": "2026-12-23T12:00:57.700Z",
+      "title": "+42 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 42 nouveauté(s) (cloud)\n💼 Juriste senior — Sothema (Bouskoura) ⏰2027-02-23\n💼 Agent de sécurité de Nuit —  (Casablanca) ⏰2027-02-23\n💼 Agent de sécurité —  (Casablanca) ⏰2027-02-23\n💼 Coursier Administratif —  (Casablanca) ⏰2027-02-23\n💼 Cloud et Devops Engineer (H/F) — Capgemini (Casablanca) ⏰2027-02-23\n💼 Software Support - Customer Advocate (N1, évolution N2) — ALTEN Maroc (Rabat) ⏰2027-02-23\n💼 Bilingual Residential Customer Service Agent (English & French) — Cnexia (Canadian Telecom Operator) ⏰2027-02-23\n💼 Opportunité à Fès — Cnexia (Conseillers Clientèle Echat Fr) ⏰2027-02-23\n⏰ Deadlines ≤ 3j :\n- Archiviste Stagiaire (2026-12-23)\n- Comptable Junior (2026-12-23)\n- We're hiring! Foundever-Nespresso part time customer support specialist night shift (2026-12-23)\n- Technico-Commercial B2B (H/F) (2026-12-23)\n- Infographiste (2026-12-23)\n📊 Total suivi : 3615 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 42,
+        "concours": 0,
+        "total": 3615
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1797976210991",
       "at": "2026-12-22T21:50:10.991Z",
@@ -348,18 +360,6 @@
         "new": 6,
         "concours": 0,
         "total": 2857
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796427584454",
-      "at": "2026-12-04T23:39:44.454Z",
-      "title": "+27 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Chargé(e) de Trésorerie — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-02-04\n💼 Ingénieur Qualité Pharma — Capgemini Engineering (Casablanca) ⏰2027-02-04\n💼 vendeur — Ms Smart Electro (Casablanca) ⏰2027-02-04\n💼 vendeur — Ms Smart Electro (Rabat) ⏰2027-02-04\n💼 Conseiller Commercial DENZA — Auto Nejma Maroc S.A. (Rabat) ⏰2027-02-04\n💼 Administrateur Systèmes et Réseaux (H/F) —  (Mohammédia) ⏰2027-02-04\n💼 Responsable Planification & Ordonnancement — ENI GROUP (Aïn Harrouda) ⏰2027-02-04\n💼 Chef d'équipe d'injection Plastique — ENI GROUP (Aïn Harrouda) ⏰2027-02-04\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2851 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 27,
-        "concours": 0,
-        "total": 2851
       },
       "kind": "nouvelles-offres"
     }

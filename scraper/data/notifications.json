@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798027257700",
+    "at": "2026-12-23T12:00:57.700Z",
+    "kind": "nouvelles-offres",
+    "title": "+42 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 42 nouveauté(s) (cloud)\n💼 Juriste senior — Sothema (Bouskoura) ⏰2027-02-23\n💼 Agent de sécurité de Nuit —  (Casablanca) ⏰2027-02-23\n💼 Agent de sécurité —  (Casablanca) ⏰2027-02-23\n💼 Coursier Administratif —  (Casablanca) ⏰2027-02-23\n💼 Cloud et Devops Engineer (H/F) — Capgemini (Casablanca) ⏰2027-02-23\n💼 Software Support - Customer Advocate (N1, évolution N2) — ALTEN Maroc (Rabat) ⏰2027-02-23\n💼 Bilingual Residential Customer Service Agent (English & French) — Cnexia (Canadian Telecom Operator) ⏰2027-02-23\n💼 Opportunité à Fès — Cnexia (Conseillers Clientèle Echat Fr) ⏰2027-02-23\n⏰ Deadlines ≤ 3j :\n- Archiviste Stagiaire (2026-12-23)\n- Comptable Junior (2026-12-23)\n- We're hiring! Foundever-Nespresso part time customer support specialist night shift (2026-12-23)\n- Technico-Commercial B2B (H/F) (2026-12-23)\n- Infographiste (2026-12-23)\n📊 Total suivi : 3615 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 42,
+      "concours": 0,
+      "total": 3615
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1797976210991",
     "at": "2026-12-22T21:50:10.991Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 47,
       "concours": 4,
       "total": 2346
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795385934701",
-    "at": "2026-11-22T22:18:54.701Z",
-    "kind": "nouvelles-offres",
-    "title": "+27 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 27 nouveauté(s) (cloud)\n💼 Responsable BAF - Clinique — AKDITAL (Al Hoceima) ⏰2027-01-22\n💼 Responsable Comptable Administratif Comptabilité —  (Casablanca)\n💼 Vendeuses expérimente à Aéroport SALE —  (Salé)\n💼 Technicien Informatique (IT) - CASABLANCA —  (Casablanca)\n💼 Analyste Financier Junior (H/F) —  (Casablanca)\n💼 Magasinier-Livreur et administratif —  (Casablanca)\n💼 Responsable administrative (f) a marrakech —  (Marrakech)\n💼 ASSISTANTE COMMERCIAL —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Responsable service formation en Assurance (H/F) Tanger (2026-11-22)\n- Gestionnaire de paie et Administration du personnel (ADP) (2026-11-22)\n- chargé du contrôle des flux de trésorerie (2026-11-22)\n- Lead Technique Devops N3 (F/H) (2026-11-22)\n- Concours — متصرف من الدرجة الثالثة بكلية العلوم الإنسانية و الإجتماعية بالسمارة تخصص لغات أجنبية (2026-11-22)\n📊 Total suivi : 2303 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 27,
-      "concours": 0,
-      "total": 2303
     },
     "trigger": "cloud"
   }
