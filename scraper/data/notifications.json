@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798114164011",
+    "at": "2026-12-24T12:09:24.011Z",
+    "kind": "nouvelles-offres",
+    "title": "+37 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 37 nouveauté(s) (cloud)\n💼 Contrôleur de gestion corporate Hospitality - H/F — ALH Holding (Casablanca) ⏰2027-02-24\n💼 Délégué Régional (H/F) —  (Casablanca) ⏰2027-02-24\n💼 Tax compliance Associate - (M/F) — ATOZMA Services (Casablanca) ⏰2027-02-24\n💼 Technicien maintenance — APEE - Association pour la Promotion de l’Enseignement d’Excellence (Benguerir) ⏰2027-02-24\n💼 Expert OpenShift (H/F) — Raedy (Paris (France)) ⏰2027-02-24\n💼 Hôte(sse) d’accueil en intérim – DRISS SLAOUI INTÉRIM — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-02-24\n💼 Responsable Communication Interne & RSE — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-02-24\n💼 Gestionnaire Clientèle - Réseau Mediouna / Nouaceur / Bouskoura — Attijariwafa bank (Casablanca) ⏰2027-02-24\n⏰ Deadlines ≤ 3j :\n- Contrôleurs de Qualité - Intérim (2026-12-24)\n- Buyer Matières Stratégiques - H/F (2026-12-24)\n- Réceptionniste de Nuit - Clinique Bouskoura (2026-12-24)\n- Animateur HSE (2026-12-24)\n- Responsable HSE (2026-12-24)\n📊 Total suivi : 3679 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 37,
+      "concours": 0,
+      "total": 3679
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798062662163",
     "at": "2026-12-23T21:51:02.163Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 40,
       "concours": 0,
       "total": 2408
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795489836737",
-    "at": "2026-11-24T03:10:36.737Z",
-    "kind": "nouvelles-offres",
-    "title": "+28 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 28 nouveauté(s) (cloud)\n💼 Chargé de relation clientèle — CDG- Branche Epargne-Prévoyance (Rabat) ⏰2026-12-07\n💼 Gestionnaire Logistique — CDG- Branche Epargne-Prévoyance (Rabat) ⏰2026-12-07\n💼 Field Support Technician — Inyad (Casablanca) ⏰2026-12-12\n💼 Assistant Administratif et Financier — Inyad (Casablanca) ⏰2026-11-30\n💼 Coursier — Inyad (Casablanca) ⏰2026-12-08\n💼 Product Owner / Business Analyst — Inyad (Casablanca) ⏰2027-01-03\n💼 Commercial Terrain - Marrakech — Inyad (Marrakech) ⏰2026-12-22\n💼 Commercial Terrain - Tanger — Inyad (Tanger) ⏰2026-12-22\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Coordinateur(trice) Administratif & Financier (2026-11-24)\n- Ingénieur Électrique – Schématique & Appareillages (AUTOCAD) (2026-11-24)\n- Juriste H/F (2026-11-24)\n- Agent Commercial H/F (2026-11-24)\n- Ingénieur DevOps (F/H) (2026-11-24)\n📊 Total suivi : 2368 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 28,
-      "concours": 4,
-      "total": 2368
     },
     "trigger": "cloud"
   }

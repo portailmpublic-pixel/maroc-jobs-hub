@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-23T21:51:02.164Z",
+  "updatedAt": "2026-12-24T12:09:24.012Z",
   "phone": "212663369080",
-  "total": 3642,
+  "total": 3679,
   "alerts": [
+    {
+      "id": "n1798114164011",
+      "at": "2026-12-24T12:09:24.011Z",
+      "title": "+37 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 37 nouveauté(s) (cloud)\n💼 Contrôleur de gestion corporate Hospitality - H/F — ALH Holding (Casablanca) ⏰2027-02-24\n💼 Délégué Régional (H/F) —  (Casablanca) ⏰2027-02-24\n💼 Tax compliance Associate - (M/F) — ATOZMA Services (Casablanca) ⏰2027-02-24\n💼 Technicien maintenance — APEE - Association pour la Promotion de l’Enseignement d’Excellence (Benguerir) ⏰2027-02-24\n💼 Expert OpenShift (H/F) — Raedy (Paris (France)) ⏰2027-02-24\n💼 Hôte(sse) d’accueil en intérim – DRISS SLAOUI INTÉRIM — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-02-24\n💼 Responsable Communication Interne & RSE — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-02-24\n💼 Gestionnaire Clientèle - Réseau Mediouna / Nouaceur / Bouskoura — Attijariwafa bank (Casablanca) ⏰2027-02-24\n⏰ Deadlines ≤ 3j :\n- Contrôleurs de Qualité - Intérim (2026-12-24)\n- Buyer Matières Stratégiques - H/F (2026-12-24)\n- Réceptionniste de Nuit - Clinique Bouskoura (2026-12-24)\n- Animateur HSE (2026-12-24)\n- Responsable HSE (2026-12-24)\n📊 Total suivi : 3679 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 37,
+        "concours": 0,
+        "total": 3679
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798062662163",
       "at": "2026-12-23T21:51:02.163Z",
@@ -348,18 +360,6 @@
         "new": 19,
         "concours": 0,
         "total": 2888
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796511358375",
-      "at": "2026-12-05T22:55:58.375Z",
-      "title": "+12 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 12 nouveauté(s) (cloud)\n💼 شركة هيول المغرب تعلن عن توظيف 40 عاملة إنتاج —  (Casablanca)\n💼 Préparateur de commandes à Tit Mellil - Mediouna —  (Casablanca)\n💼 Cariste à pince avec permis caces à tit mellil —  (Casablanca)\n💼 Chef d'atelier mécanique à Tanger —  (Tanger)\n💼 Commercial(e) Terrain Dispositifs Médicaux (H/F) – cliniques et revendeurs | Rabat, Nord et Oriental — Health Company (Rabat)\n💼 Key Account Manager (H/F) – spécialiste NGS et génomique, PhD en biologie, sciences de la vie | Rabat — Health Company (Rabat)\n💼 Professeur(e) de SVT (H/F) – soutien scolaire, 1re et 2e année du Bac | Yacoub El Mansour, Rabat — Centre polyvalence (Rabat)\n💼 Community Manager (H/F) – publicité et marketing digital | Aïn Sebaâ, Casablanca — HR Skills Maroc (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2869 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 12,
-        "concours": 0,
-        "total": 2869
       },
       "kind": "nouvelles-offres"
     }
