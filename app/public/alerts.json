@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-24T12:09:24.012Z",
+  "updatedAt": "2026-12-24T21:51:38.680Z",
   "phone": "212663369080",
-  "total": 3679,
+  "total": 3710,
   "alerts": [
+    {
+      "id": "n1798149098678",
+      "at": "2026-12-24T21:51:38.678Z",
+      "title": "+31 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 31 nouveauté(s) (cloud)\n💼 Design Release Engineer — ALTEN Maroc (Rabat) ⏰2027-02-24\n💼 Chef d'Agence — Fondation Arrawaj (Tiflet) ⏰2027-02-24\n💼 Contrôleur(se) de gestion ((F/H)) — Sofrecom Maroc (Rabat) ⏰2027-02-24\n💼 Adjoint(e) du Responsable RH - Exxelia Maroc — Domino HR Morocco (Mohammedia) ⏰2027-02-24\n💼 Tangiers Plant Director — Groupe Bel (Tangiers) ⏰2027-03-24\n💼 Téléopérateur H/F — Manpower Agences (Casablanca) ⏰2027-01-25\n💼 Responsable planification & pilotage — AXA Services Maroc (Rabat) ⏰2027-02-24\n💼 Technicien Hygiéniste_ RABAT — Domino HR Morocco (Rabat) ⏰2027-02-24\n⏰ Deadlines ≤ 3j :\n- Contrôleurs de Qualité - Intérim (2026-12-24)\n- Buyer Matières Stratégiques - H/F (2026-12-24)\n- Réceptionniste de Nuit - Clinique Bouskoura (2026-12-24)\n- Animateur HSE (2026-12-24)\n- Responsable HSE (2026-12-24)\n📊 Total suivi : 3710 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 31,
+        "concours": 0,
+        "total": 3710
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798114164011",
       "at": "2026-12-24T12:09:24.011Z",
@@ -348,18 +360,6 @@
         "new": 825,
         "concours": 0,
         "total": 2910
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796566324565",
-      "at": "2026-12-06T14:12:04.565Z",
-      "title": "+19 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 19 nouveauté(s) (cloud)\n💼 Électricité et maintenance audiovisuelle – 3 poste —  (Casablanca)\n💼 Boulangerie ( Assila; Eljadida; Larache) —  (Tout le Maroc)\n💼 Technicienne Spécialisée en Génie Civil – Recherch —  (Agadir)\n💼 AGENT DE RETOUR —  (Marrakech)\n💼 AGENT DE RETOUR (H) —  (Casablanca)\n💼 Agent de recouvrement, Commercial & Marketing et S —  (Casablanca)\n💼 Vendeur conventionnel et livreur —  (Marrakech)\n💼 Manager Polyvalent(e) (H/F) – Café & Restaurant | Aïn Sebaâ, Casablanca — Dream avenue (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n- Magasinier-Cariste (2026-12-07)\n📊 Total suivi : 2888 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 19,
-        "concours": 0,
-        "total": 2888
       },
       "kind": "nouvelles-offres"
     }

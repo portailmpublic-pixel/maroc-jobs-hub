@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798149098678",
+    "at": "2026-12-24T21:51:38.678Z",
+    "kind": "nouvelles-offres",
+    "title": "+31 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 31 nouveauté(s) (cloud)\n💼 Design Release Engineer — ALTEN Maroc (Rabat) ⏰2027-02-24\n💼 Chef d'Agence — Fondation Arrawaj (Tiflet) ⏰2027-02-24\n💼 Contrôleur(se) de gestion ((F/H)) — Sofrecom Maroc (Rabat) ⏰2027-02-24\n💼 Adjoint(e) du Responsable RH - Exxelia Maroc — Domino HR Morocco (Mohammedia) ⏰2027-02-24\n💼 Tangiers Plant Director — Groupe Bel (Tangiers) ⏰2027-03-24\n💼 Téléopérateur H/F — Manpower Agences (Casablanca) ⏰2027-01-25\n💼 Responsable planification & pilotage — AXA Services Maroc (Rabat) ⏰2027-02-24\n💼 Technicien Hygiéniste_ RABAT — Domino HR Morocco (Rabat) ⏰2027-02-24\n⏰ Deadlines ≤ 3j :\n- Contrôleurs de Qualité - Intérim (2026-12-24)\n- Buyer Matières Stratégiques - H/F (2026-12-24)\n- Réceptionniste de Nuit - Clinique Bouskoura (2026-12-24)\n- Animateur HSE (2026-12-24)\n- Responsable HSE (2026-12-24)\n📊 Total suivi : 3710 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 31,
+      "concours": 0,
+      "total": 3710
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798114164011",
     "at": "2026-12-24T12:09:24.011Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 29,
       "concours": 4,
       "total": 2433
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795534437532",
-    "at": "2026-11-24T15:33:57.532Z",
-    "kind": "nouvelles-offres",
-    "title": "+40 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 40 nouveauté(s) (cloud)\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Chargé des Applications Informatiques — Fonds Hassan 2 (Rabat) ⏰2027-01-16\n💼 Technicien(ne) d'études Barrage — Novec (Salé, Technopolis) ⏰2027-01-24\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-24\n💼 Responsable des Ressources Humaines (RRH) — CRIT (Casablanca) ⏰2027-01-24\n💼 Pharmacien de Production — Sothema (Bouskoura) ⏰2027-01-24\n⏰ Deadlines ≤ 3j :\n- Coordinateur(trice) Administratif & Financier (2026-11-24)\n- Ingénieur Électrique – Schématique & Appareillages (AUTOCAD) (2026-11-24)\n- Juriste H/F (2026-11-24)\n- Agent Commercial H/F (2026-11-24)\n- Ingénieur DevOps (F/H) (2026-11-24)\n📊 Total suivi : 2408 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 40,
-      "concours": 0,
-      "total": 2408
     },
     "trigger": "cloud"
   }
