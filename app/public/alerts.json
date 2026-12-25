@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-25T11:58:03.820Z",
+  "updatedAt": "2026-12-25T21:51:08.582Z",
   "phone": "212663369080",
-  "total": 3738,
+  "total": 3750,
   "alerts": [
+    {
+      "id": "n1798235468581",
+      "at": "2026-12-25T21:51:08.581Z",
+      "title": "+12 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 12 nouveauté(s) (cloud)\n💼 Chargée d’Administration du Personnel (H/F) —  (Casablanca) ⏰2027-02-25\n💼 Gestionnaire de paie - H/F — AZURA GROUP (Inchaden) ⏰2027-02-25\n💼 Chef(fe) de produit Solution Soprano (F/H) — Sofrecom Maroc (Rabat) ⏰2027-02-25\n💼 Concepteur 3D – Agencement Commercial — Bricoma (Casablanca) ⏰2027-02-25\n💼 Expert fonctionnel transverse (F/H) — Sofrecom Maroc (Casablanca) ⏰2027-01-27\n💼 Product Owner (F/H) — Sofrecom Maroc (Rabat) ⏰2027-02-14\n💼 Electromécanicien - H/F — AZURA GROUP (Inchaden) ⏰2027-02-25\n💼 Scrum master (F/H) — Sofrecom Maroc (Rabat) ⏰2027-02-14\n⏰ Deadlines ≤ 3j :\n- Ingénieur Marché Valorisation (2026-12-26)\n- FIC Derivatives Structurer (H/F) (2026-12-26)\n- Electricien - Intérim (2026-12-26)\n- Mécanicien - Intérim (2026-12-26)\n- Gérant Magasin -CARREFOUR EXPRESS (2026-12-26)\n📊 Total suivi : 3750 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 12,
+        "concours": 0,
+        "total": 3750
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798199883818",
       "at": "2026-12-25T11:58:03.818Z",
@@ -348,18 +360,6 @@
         "new": 36,
         "concours": 0,
         "total": 2951
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796598371742",
-      "at": "2026-12-06T23:06:11.742Z",
-      "title": "+7 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 7 nouveauté(s) (cloud)\n💼 Superviseur Réseau - Salé — Groupe Label'Vie - Carrefour (Salé) ⏰2027-02-06\n💼 Formateur senior secteur industriel —  (Casablanca)\n💼 Pré vendeur détail à Laayoune —  (Laayoune)\n💼 Livreur détail à Laayoune —  (Laayoune)\n💼 Merchandiser circuit traditionnel à Casablanca —  (Casablanca)\n💼 Cyber Operations Practice Leader (H/F) – audit offensif et PASSI | Rabat — S & SkillZ (Rabat)\n💼 Chargé(e) d’assistance et de coordination technique (H/F) – réseaux fibre optique FTTH, formation rémunérée, débutant(e) accepté(e) | Oujda — Kyntus Morocco (Oujda)\n⏰ Deadlines ≤ 3j :\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- اطار في البيئة و التنمية المستدامة (2026-12-06)\n- اطار في التقنين (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n📊 Total suivi : 2917 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 7,
-        "concours": 0,
-        "total": 2917
       },
       "kind": "nouvelles-offres"
     }
