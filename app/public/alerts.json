@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-26T11:28:33.852Z",
+  "updatedAt": "2026-12-26T20:39:57.379Z",
   "phone": "212663369080",
-  "total": 3794,
+  "total": 3810,
   "alerts": [
+    {
+      "id": "n1798317597377",
+      "at": "2026-12-26T20:39:57.377Z",
+      "title": "+16 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 16 nouveauté(s) (cloud)\n💼 Chargés de sourcing en recrutement (H/F) — HP SEARCH (Casablanca) ⏰2027-02-26\n💼 Responsable prospection - Rabat — Groupe Label'Vie - Carrefour (Rabat) ⏰2027-02-26\n💼 COMPTABLE CONFIRME(E) —  (Rabat)\n💼 ASSISTANT/VENTES/ACCUEIL —  (Agadir)\n💼 Echnicien Hardware & Nouvelles Technologies (Bac+2 —  (Casablanca)\n💼 Préparateur de commandes à Tit Mellil - Mediouna —  (Casablanca)\n💼 Commercial —  (Marrakech)\n💼 Mécanicien à Tanger —  (Tanger)\n⏰ Deadlines ≤ 3j :\n- Ingénieur Marché Valorisation (2026-12-26)\n- FIC Derivatives Structurer (H/F) (2026-12-26)\n- Electricien - Intérim (2026-12-26)\n- Mécanicien - Intérim (2026-12-26)\n- Gérant Magasin -CARREFOUR EXPRESS (2026-12-26)\n📊 Total suivi : 3810 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 16,
+        "concours": 0,
+        "total": 3810
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798284513851",
       "at": "2026-12-26T11:28:33.851Z",
@@ -348,18 +360,6 @@
         "new": 38,
         "concours": 0,
         "total": 3011
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796708021239",
-      "at": "2026-12-08T05:33:41.239Z",
-      "title": "+24 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 24 nouveauté(s) (cloud)\n💼 Automotive Safety Software Testing Senior — ALTEN Maroc (Rabat) ⏰2027-02-07\n💼 Conseiller clientèle bilingue (Francais/Anglais) — Atlas Online (Casablanca) ⏰2027-02-07\n💼 Commercial Terrain (H/F) — Imaraq Trading (Casablanca) ⏰2027-02-07\n💼 Technicien de maintenance automobile — Auto Hall (Casablanca) ⏰2027-02-07\n💼 Chef d'équipe atelier — Auto Hall (Casablanca) ⏰2027-02-07\n💼 Responsable Pièces de Rechange (H/F) — Auto Hall (Casablanca) ⏰2027-02-07\n💼 Directeur Adjoint D'hypermarché (H/F) — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-01-26\n💼 فتاة ذات خبرة في تحضير الحلويات والمملحات —  (Tanger)\n⏰ Deadlines ≤ 3j :\n- Directeur Commercial (H/F) (2026-12-08)\n- Conseiller Commercial (2026-12-08)\n- DBA Oracle avec Goldengate (2026-12-08)\n- Reporting Programmer (Clinical Data) (2026-12-08)\n- Access Management (Clinical Data) (2026-12-08)\n📊 Total suivi : 2973 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 24,
-        "concours": 0,
-        "total": 2973
       },
       "kind": "nouvelles-offres"
     }

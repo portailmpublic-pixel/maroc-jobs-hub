@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798317597377",
+    "at": "2026-12-26T20:39:57.377Z",
+    "kind": "nouvelles-offres",
+    "title": "+16 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 16 nouveauté(s) (cloud)\n💼 Chargés de sourcing en recrutement (H/F) — HP SEARCH (Casablanca) ⏰2027-02-26\n💼 Responsable prospection - Rabat — Groupe Label'Vie - Carrefour (Rabat) ⏰2027-02-26\n💼 COMPTABLE CONFIRME(E) —  (Rabat)\n💼 ASSISTANT/VENTES/ACCUEIL —  (Agadir)\n💼 Echnicien Hardware & Nouvelles Technologies (Bac+2 —  (Casablanca)\n💼 Préparateur de commandes à Tit Mellil - Mediouna —  (Casablanca)\n💼 Commercial —  (Marrakech)\n💼 Mécanicien à Tanger —  (Tanger)\n⏰ Deadlines ≤ 3j :\n- Ingénieur Marché Valorisation (2026-12-26)\n- FIC Derivatives Structurer (H/F) (2026-12-26)\n- Electricien - Intérim (2026-12-26)\n- Mécanicien - Intérim (2026-12-26)\n- Gérant Magasin -CARREFOUR EXPRESS (2026-12-26)\n📊 Total suivi : 3810 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 16,
+      "concours": 0,
+      "total": 3810
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798284513851",
     "at": "2026-12-26T11:28:33.851Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 38,
       "concours": 4,
       "total": 2565
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795704276354",
-    "at": "2026-11-26T14:44:36.354Z",
-    "kind": "nouvelles-offres",
-    "title": "+30 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 30 nouveauté(s) (cloud)\n💼 Assistant(e) Commercial(e)en Réception d'Appels — Maroc Climate and Security (MCS) - Carrier (Casablanca) ⏰2027-01-20\n💼 Responsable contrôle interne — Groupe Label'Vie - Carrefour (Casablanca) ⏰2026-11-28\n💼 Chef de projet SAP Sénior — DXC - CDG (Rabat) ⏰2027-01-26\n💼 Superviseur restauration — AKDITAL (Al Hoceima) ⏰2027-01-26\n💼 Conseillers clientèle bilingues FR/EN – Banque canadienne — Foundever (ex Sitel Group) (Rabat) ⏰2027-01-26\n💼 Responsable Maintenance (H/F) —  (Casablanca) ⏰2027-01-26\n💼 Gestionnaire de Stock National — Lesieur Cristal (Casablanca) ⏰2027-01-26\n💼 Comptable — Universet (Casablanca - Bouskoura) ⏰2027-01-26\n⏰ Deadlines ≤ 3j :\n- Chef Departement Regional H/F (2026-11-26)\n- Directeur Regional H/F (2026-11-26)\n- Télé COMMERCIAL (H/F) (2026-11-26)\n- Concours — administrateur 2eme grade (2026-11-26)\n- Concours — Technicien de 3ème grade (2026-11-26)\n📊 Total suivi : 2535 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 30,
-      "concours": 0,
-      "total": 2535
     },
     "trigger": "cloud"
   }
