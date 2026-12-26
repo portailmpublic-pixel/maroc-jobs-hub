@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-25T21:51:08.582Z",
+  "updatedAt": "2026-12-26T11:28:33.852Z",
   "phone": "212663369080",
-  "total": 3750,
+  "total": 3794,
   "alerts": [
+    {
+      "id": "n1798284513851",
+      "at": "2026-12-26T11:28:33.851Z",
+      "title": "+44 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 44 nouveauté(s) (cloud)\n💼 Medi1 Radio embauche 2 journalistes sportifs francophones pour renforcer son desk à Tanger —  (Tanger)\n💼 L’Université Euromed de Fès (UEMF) recrute 33 profils académiques et administratifs —  (Fès)\n💼 Attijariwafa bank embauche 10 cadres en risques, conformité, audit et cybersécurité à Casablanca —  (Casablanca)\n💼 Cash Plus recrute des chargés de clientèle dans 18 villes et des téléconseillers à Casablanca —  (Casablanca)\n💼 Le Laboratoire Pharmaceutique Iberma recrute: 8 postes, de la production aux affaires réglementaires —  (Rabat)\n💼 Vente, maintenance et gestion des stocks: Aiguebelle recrute 5 profils à Casablanca —  (Casablanca)\n💼 Bamotors Maroc recrute 3 profils en CDI dans l’automobile à Casablanca, Rabat et Marrakech —  (Casablanca)\n💼 3 postes en logistique, comptabilité et recouvrement à pourvoir chez FTA à Tanger —  (Tanger)\n⏰ Deadlines ≤ 3j :\n- Ingénieur Marché Valorisation (2026-12-26)\n- FIC Derivatives Structurer (H/F) (2026-12-26)\n- Electricien - Intérim (2026-12-26)\n- Mécanicien - Intérim (2026-12-26)\n- Gérant Magasin -CARREFOUR EXPRESS (2026-12-26)\n📊 Total suivi : 3794 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 44,
+        "concours": 0,
+        "total": 3794
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798235468581",
       "at": "2026-12-25T21:51:08.581Z",
@@ -348,18 +360,6 @@
         "new": 24,
         "concours": 0,
         "total": 2973
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796661708917",
-      "at": "2026-12-07T16:41:48.917Z",
-      "title": "+36 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 36 nouveauté(s) (cloud)\n💼 Solution Architect Senior — ALTEN Maroc (Rabat) ⏰2027-02-07\n💼 Embedded Software Engineer / Model based design Engineer — ALTEN Maroc (Rabat) ⏰2027-02-07\n💼 Solution Architect Senior — ALTEN Maroc (Rabat) ⏰2027-02-07\n💼 Key Account Manager — Flormar (Casablanca) ⏰2027-02-07\n💼 IT Talent Acquisition Specialist (F/H) —  (Casablanca) ⏰2027-02-07\n💼 Technicien IT (H/F) — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-17\n💼 Chargée de recouvrement — Ingelec (Casablanca) ⏰2027-02-07\n💼 Chargé(e) de Marketing Opérationnel B2B – Industrie & Énergie — Energy Transfo (Casablanca) ⏰2027-02-07\n⏰ Deadlines ≤ 3j :\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n- Magasinier-Cariste (2026-12-07)\n- Chargé de relation clientèle (2026-12-07)\n📊 Total suivi : 2951 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 36,
-        "concours": 0,
-        "total": 2951
       },
       "kind": "nouvelles-offres"
     }
