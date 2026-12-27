@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-27T11:37:31.858Z",
+  "updatedAt": "2026-12-27T21:16:20.312Z",
   "phone": "212663369080",
-  "total": 3840,
+  "total": 3850,
   "alerts": [
+    {
+      "id": "n1798406180311",
+      "at": "2026-12-27T21:16:20.311Z",
+      "title": "+10 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 10 nouveauté(s) (cloud)\n💼 Assistante Medicale Rh — Groupe Label'Vie - Carrefour (Fès) ⏰2027-02-27\n💼 Orange Maroc embauche 7 profils en télécoms, gestion de projet et juridique à Casablanca —  (Casablanca)\n💼 Yazaki recrute 6 profils en maintenance et ressources humaines à Meknès, Kénitra et Tanger —  (Meknès)\n💼 Auto Nejma recrute 9 profils en CDI à Casablanca, Rabat, Tanger et Bouskoura —  (Casablanca)\n💼 Deltalink recrute des consultants en gouvernance de données à Casablanca et Rabat —  (Casablanca)\n💼 Banque, informatique et finance: Crédit du Maroc recrute 31 profils en CDI dans 12 villes —  (Casablanca)\n💼 Signalisation ferroviaire et industrie: Alstom recrute 15 profils à Fès, Rabat et Casablanca —  (Fès)\n💼 ChapsVision lance une campagne de recrutement de 7 profils IT et finance à Casablanca —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Responsable Groupe d'Agence (H/F) (2026-12-27)\n- Junior Topline Buyer (H/F) (2026-12-27)\n- Directeur Administratif et Financier Groupe (DAF) (2026-12-27)\n- RESPONSABLE CONTROLE GPS & CARBURANT (2026-12-27)\n- Stagiaire Comptabilité H/F (2026-12-27)\n📊 Total suivi : 3850 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 10,
+        "concours": 0,
+        "total": 3850
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798371451857",
       "at": "2026-12-27T11:37:31.857Z",
@@ -348,18 +360,6 @@
         "new": 28,
         "concours": 0,
         "total": 3070
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796841809917",
-      "at": "2026-12-09T18:43:29.917Z",
-      "title": "+31 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 31 nouveauté(s) (cloud)\n💼 Agents Logistiques - Intérim — ENI GROUP (Bouznika) ⏰2027-02-09\n💼 Conseiller(ère) Client Bilingue FR / DUTCH - Jusqu'à 15000 Dhs — Marketing Call Center (Rabat) ⏰2027-02-09\n💼 Stagiaire RH — Smollan Morocco (Casablanca) ⏰2027-02-09\n💼 Chargé(e) RH & Administration- Intérim — ENI GROUP (Tanger) ⏰2027-02-09\n💼 Ingénieur Automobile — AFD.Tech (Rabat) ⏰2027-02-09\n💼 Techniciens help desk turcophones - sala al jadida (H/F) — Econocom Maroc (Sala Al Jadida) ⏰2027-02-09\n💼 Payroll Analyst — Telus Digital (Casablanca) ⏰2027-02-09\n💼 HR COORDINATOR - Casablanca — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-09\n⏰ Deadlines ≤ 3j :\n- Bilingual back office agents eng&fr - night shift (2026-12-09)\n- Téléprospection téléphonique en B to B avec expérience (2026-12-09)\n- Téléprospection téléphonique en B to B junior (2026-12-09)\n- Responsable prospection (2026-12-09)\n- Manager de rayon Traiteur (2026-12-10)\n📊 Total suivi : 3042 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 31,
-        "concours": 0,
-        "total": 3042
       },
       "kind": "nouvelles-offres"
     }

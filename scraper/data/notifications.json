@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798406180311",
+    "at": "2026-12-27T21:16:20.311Z",
+    "kind": "nouvelles-offres",
+    "title": "+10 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 10 nouveauté(s) (cloud)\n💼 Assistante Medicale Rh — Groupe Label'Vie - Carrefour (Fès) ⏰2027-02-27\n💼 Orange Maroc embauche 7 profils en télécoms, gestion de projet et juridique à Casablanca —  (Casablanca)\n💼 Yazaki recrute 6 profils en maintenance et ressources humaines à Meknès, Kénitra et Tanger —  (Meknès)\n💼 Auto Nejma recrute 9 profils en CDI à Casablanca, Rabat, Tanger et Bouskoura —  (Casablanca)\n💼 Deltalink recrute des consultants en gouvernance de données à Casablanca et Rabat —  (Casablanca)\n💼 Banque, informatique et finance: Crédit du Maroc recrute 31 profils en CDI dans 12 villes —  (Casablanca)\n💼 Signalisation ferroviaire et industrie: Alstom recrute 15 profils à Fès, Rabat et Casablanca —  (Fès)\n💼 ChapsVision lance une campagne de recrutement de 7 profils IT et finance à Casablanca —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Responsable Groupe d'Agence (H/F) (2026-12-27)\n- Junior Topline Buyer (H/F) (2026-12-27)\n- Directeur Administratif et Financier Groupe (DAF) (2026-12-27)\n- RESPONSABLE CONTROLE GPS & CARBURANT (2026-12-27)\n- Stagiaire Comptabilité H/F (2026-12-27)\n📊 Total suivi : 3850 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 10,
+      "concours": 0,
+      "total": 3850
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798371451857",
     "at": "2026-12-27T11:37:31.857Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 23,
       "concours": 4,
       "total": 2611
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795790653045",
-    "at": "2026-11-27T14:44:13.045Z",
-    "kind": "nouvelles-offres",
-    "title": "+25 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 25 nouveauté(s) (cloud)\n💼 Business Analyst Senior — Consult IT (Aix En Provence) ⏰2027-01-27\n💼 CRM Manager —  (Casablanca) ⏰2027-01-27\n💼 Responsable Technique (H/F) — Centrale Danone (Meknès) ⏰2027-01-27\n💼 Agent Administratif Khemissat —  (Khémisset) ⏰2027-01-27\n💼 Responsable Technique Et Production —  (Casablanca) ⏰2027-01-27\n💼 Conseillers Commerciaux en Assurance (H/F) — HEOMI (Casablanca) ⏰2027-01-05\n💼 Commercial (H/F) — Devink (Casablanca) ⏰2027-01-27\n💼 Stagiaire PFE : Finance / Contrôle de gestion (H/F) — CGI Technologies et Solutions Maroc (Casablanca) ⏰2027-01-27\n⏰ Deadlines ≤ 3j :\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-27)\n- Concours — Technicien de 3ème grade - echelle 9 (2026-11-27)\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n📊 Total suivi : 2590 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 25,
-      "concours": 0,
-      "total": 2590
     },
     "trigger": "cloud"
   }
