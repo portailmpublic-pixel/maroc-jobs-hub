@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-26T20:39:57.379Z",
+  "updatedAt": "2026-12-27T11:37:31.858Z",
   "phone": "212663369080",
-  "total": 3810,
+  "total": 3840,
   "alerts": [
+    {
+      "id": "n1798371451857",
+      "at": "2026-12-27T11:37:31.857Z",
+      "title": "+30 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 30 nouveauté(s) (cloud)\n💼 Assistant(e) Administrative — Manpower Agences (Casablanca) ⏰2027-02-26\n💼 Cherche comptable —  (Casablanca)\n💼 TECHNICIEN EN AUTOMOBILE —  (Casablanca)\n💼 Opérateur injection / Extrusion —  (Casablanca)\n💼 Plusieurs postes À pourvoir dans une societe —  (Rabat)\n💼 Stage pré-embauche en comptabilité – Casablanca —  (Casablanca)\n💼 Femme pour courses (tssakhira) —  (Casablanca)\n💼 Commercial VENTE DES PNEUS —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Responsable Groupe d'Agence (H/F) (2026-12-27)\n- Junior Topline Buyer (H/F) (2026-12-27)\n- Directeur Administratif et Financier Groupe (DAF) (2026-12-27)\n- RESPONSABLE CONTROLE GPS & CARBURANT (2026-12-27)\n- Stagiaire Comptabilité H/F (2026-12-27)\n📊 Total suivi : 3840 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 30,
+        "concours": 0,
+        "total": 3840
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798317597377",
       "at": "2026-12-26T20:39:57.377Z",
@@ -348,18 +360,6 @@
         "new": 31,
         "concours": 0,
         "total": 3042
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796782695145",
-      "at": "2026-12-09T02:18:15.145Z",
-      "title": "+38 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 38 nouveauté(s) (cloud)\n💼 Chef de Projet Senior Railway — ALTEN Maroc (Rabat) ⏰2027-02-09\n💼 Comptable junior (0-1an experience) — PwC (Casablanca) ⏰2027-02-08\n💼 Responsable Marketing et Communication — Bouderka (Marrakech) ⏰2027-02-08\n💼 Gestionnaire administration des ventes (0-1 an d'experience) — PwC (Casablanca) ⏰2027-02-08\n💼 Technicien(ne) Structure — Novec (Salé (Technopolis)) ⏰2027-02-08\n💼 Chef d'Atelier Mecanique — Bouderka (Marrakech) ⏰2027-02-08\n💼 Stagiaire Communication- Stage pré embauche rémunéré — Cnexia (Rabat) ⏰2027-02-08\n💼 Chargée des participations —  (Tanger) ⏰2027-02-08\n⏰ Deadlines ≤ 3j :\n- Bilingual back office agents eng&fr - night shift (2026-12-09)\n- Téléprospection téléphonique en B to B avec expérience (2026-12-09)\n- Téléprospection téléphonique en B to B junior (2026-12-09)\n- Responsable prospection (2026-12-09)\n- Manager de rayon Traiteur (2026-12-10)\n📊 Total suivi : 3011 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 38,
-        "concours": 0,
-        "total": 3011
       },
       "kind": "nouvelles-offres"
     }
