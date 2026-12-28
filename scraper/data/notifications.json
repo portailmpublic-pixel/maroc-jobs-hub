@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798466205375",
+    "at": "2026-12-28T13:56:45.375Z",
+    "kind": "nouvelles-offres",
+    "title": "+29 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 29 nouveauté(s) (cloud)\n💼 Assistante Administrative de Direction — Es Saadi Marrakech Resort (Marrakech) ⏰2027-02-28\n💼 Gouvernante Générale Palace & Villas — Es Saadi Marrakech Resort (Marrakech) ⏰2027-03-28\n💼 Contrôleur de Gestion — Groupe Smeia (Casablanca) ⏰2027-02-28\n💼 Directeur Administratif et Financier Resort — Es Saadi Marrakech Resort (Marrakech) ⏰2027-03-28\n💼 Directeur des Systèmes d'Information Resort — Es Saadi Marrakech Resort (Marrakech) ⏰2027-03-28\n💼 Responsable Paie et Administration du Personnel — Es Saadi Marrakech Resort (Marrakech) ⏰2027-02-28\n💼 Directeur Technique Resort — Es Saadi Marrakech Resort (Marrakech) ⏰2027-03-28\n💼 Responsable audit et conformité — Es Saadi Marrakech Resort (Marrakech) ⏰2027-01-20\n⏰ Deadlines ≤ 3j :\n- Consultant Technique Senior ServiceNow (2026-12-28)\n- Développeur fullstack .NET/REACT Senior (2026-12-28)\n- Chargé de portefeuille (H/F) (2026-12-28)\n- HR Generalist (2026-12-28)\n- Responsable prospection (2026-12-28)\n📊 Total suivi : 3879 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 29,
+      "concours": 0,
+      "total": 3879
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798406180311",
     "at": "2026-12-27T21:16:20.311Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 23,
       "concours": 0,
       "total": 2634
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795825350139",
-    "at": "2026-11-28T00:22:30.139Z",
-    "kind": "nouvelles-offres",
-    "title": "+23 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 23 nouveauté(s) (cloud)\n💼 Auditeur Interne — Confidentiel (Berges du Lac (Tunisie)) ⏰2027-01-27\n💼 Pharmacien(ne) responsable — AKDITAL (Al Hoceima) ⏰2027-01-27\n💼 Contrôleur Permanent De Niveau 2 Risque Opérationnel - Junior — Société Générale GSC (Casablanca) ⏰2026-12-26\n💼 Consultant(e) SOX spécialisé(e) sur l'environnement SAP ECC — DXC - CDG (Casablanca) ⏰2027-01-27\n💼 Foundever Fès recrute des chargés de clientèles bilingues Anglais/Français — Foundever (ex Sitel Group) (Fès) ⏰2027-01-27\n💼 Software Engineer – Automotive Telematics & Test Automation — ALTEN Maroc (Fès) ⏰2027-01-27\n💼 Pilote PEPP / Secteur Automobile — ALTEN Maroc (Tétouan) ⏰2027-01-27\n💼 Agentic AI - Forward Deployed Engineer — ALTEN Maroc (Fès) ⏰2027-01-27\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Employee Relations Manager Multilingual Africa Cluster (2026-11-28)\n📊 Total suivi : 2611 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 23,
-      "concours": 4,
-      "total": 2611
     },
     "trigger": "cloud"
   }

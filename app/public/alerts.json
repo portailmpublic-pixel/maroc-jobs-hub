@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-27T21:16:20.312Z",
+  "updatedAt": "2026-12-28T13:56:45.376Z",
   "phone": "212663369080",
-  "total": 3850,
+  "total": 3879,
   "alerts": [
+    {
+      "id": "n1798466205375",
+      "at": "2026-12-28T13:56:45.375Z",
+      "title": "+29 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 29 nouveauté(s) (cloud)\n💼 Assistante Administrative de Direction — Es Saadi Marrakech Resort (Marrakech) ⏰2027-02-28\n💼 Gouvernante Générale Palace & Villas — Es Saadi Marrakech Resort (Marrakech) ⏰2027-03-28\n💼 Contrôleur de Gestion — Groupe Smeia (Casablanca) ⏰2027-02-28\n💼 Directeur Administratif et Financier Resort — Es Saadi Marrakech Resort (Marrakech) ⏰2027-03-28\n💼 Directeur des Systèmes d'Information Resort — Es Saadi Marrakech Resort (Marrakech) ⏰2027-03-28\n💼 Responsable Paie et Administration du Personnel — Es Saadi Marrakech Resort (Marrakech) ⏰2027-02-28\n💼 Directeur Technique Resort — Es Saadi Marrakech Resort (Marrakech) ⏰2027-03-28\n💼 Responsable audit et conformité — Es Saadi Marrakech Resort (Marrakech) ⏰2027-01-20\n⏰ Deadlines ≤ 3j :\n- Consultant Technique Senior ServiceNow (2026-12-28)\n- Développeur fullstack .NET/REACT Senior (2026-12-28)\n- Chargé de portefeuille (H/F) (2026-12-28)\n- HR Generalist (2026-12-28)\n- Responsable prospection (2026-12-28)\n📊 Total suivi : 3879 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 29,
+        "concours": 0,
+        "total": 3879
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798406180311",
       "at": "2026-12-27T21:16:20.311Z",
@@ -348,18 +360,6 @@
         "new": 42,
         "concours": 0,
         "total": 3111
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1796935023383",
-      "at": "2026-12-10T20:37:03.383Z",
-      "title": "+28 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 28 nouveauté(s) (cloud)\n💼 Chargé(e) de recrutement - casablanca —  (Casablanca)\n💼 OFFRE D'EMPLOI – POINTEUR (HOMME) —  (Dakhla)\n💼 Commerciaux Indépendants / Apporteurs d'Affaires —  (Tout le Maroc)\n💼 RESTAURANT RECRUTE PLUSIEURS POSTES – CASABLANCA —  (Marrakech)\n💼 Soudeur MIG / MAG// Oulad Azzouz-Nouaceur —  (Nouaceur)\n💼 Frigoriste - Casablanca —  (Casablanca)\n💼 C توظيف سائق مهني حاصل على رخصة السياقة —  (Casablanca)\n💼 Offres de stage / postes à temps plein —  (Agadir)\n⏰ Deadlines ≤ 3j :\n- Manager de rayon Traiteur (2026-12-10)\n- Charge Technique actifs (2026-12-10)\n- CHEF SAV PRODUITS BLANCS (2026-12-10)\n- CHEF DE PRODUITS BRUNS (2026-12-10)\n- طبيب من الدرجة الأولى - سُلمْ 11 (2026-12-10)\n📊 Total suivi : 3070 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 28,
-        "concours": 0,
-        "total": 3070
       },
       "kind": "nouvelles-offres"
     }
