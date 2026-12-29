@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798505549454",
+    "at": "2026-12-29T00:52:29.454Z",
+    "kind": "nouvelles-offres",
+    "title": "+33 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 33 nouveauté(s) (cloud)\n💼 Nomenclaturiste VHST - Secteur ferroviaire — Akkodis Maroc (Casablanca) ⏰2027-02-28\n💼 Acheteur — Aya Gold & Silver (Casablanca) ⏰2027-02-28\n💼 Comptable Clients — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-30\n💼 Responsable Ressources Humaines (H/F) —  (Casa) ⏰2027-02-28\n💼 Superviseur Réseau — Groupe Label'Vie - Carrefour (El Jadida) ⏰2027-02-28\n💼 Entraîneur assistant de natation — APEE - Association pour la Promotion de l’Enseignement d’Excellence (Rabat) ⏰2027-02-28\n💼 Superviseur Réseau — Groupe Label'Vie - Carrefour (Kénitra) ⏰2027-02-28\n💼 Technicien Helpdesk IT Multilingue – Allemand, Italien ou Espagnol (H/F) — Aishore (Casablanca) ⏰2027-02-28\n⏰ Deadlines ≤ 3j :\n- Contrôleur de gestion (2026-12-29)\n- Conseillers clientèle francophones - service client Sidi Maarouf (2026-12-29)\n- Superviseur Réseau (2026-12-29)\n- Responsable Paie et Administration (2026-12-29)\n- HR & Safety Manager (H/F) (2026-12-29)\n📊 Total suivi : 3911 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 33,
+      "concours": 0,
+      "total": 3911
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798466205375",
     "at": "2026-12-28T13:56:45.375Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 3,
       "concours": 0,
       "total": 2637
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795874132874",
-    "at": "2026-11-28T13:55:32.874Z",
-    "kind": "nouvelles-offres",
-    "title": "+23 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 23 nouveauté(s) (cloud)\n💼 Responsable Marketing et Communication —  (Casablanca) ⏰2027-01-28\n💼 Ouvrier à Lissasfa, Errahma, Sidi Maârouf —  (Casablanca)\n💼 Vendeur conventionnel à Casablanca —  (Casablanca)\n💼 ASSISTANTE COMMERCIALE CONFIRMÉE (H/F) —  (Rabat)\n💼 ASSISTANTE ADMINISTRATIVE - MAITRISE DE L'ESPAGNOL —  (Casablanca)\n💼 Chargé(e) de Relation Client (H/F) – Fès —  (Fès)\n💼 Opérateurs - CASABLANCA —  (Casablanca)\n💼 Cuisinier / Cuisinier Polyvalent —  (Tanger)\n⏰ Deadlines ≤ 3j :\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Employee Relations Manager Multilingual Africa Cluster (2026-11-28)\n📊 Total suivi : 2634 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 23,
-      "concours": 0,
-      "total": 2634
     },
     "trigger": "cloud"
   }

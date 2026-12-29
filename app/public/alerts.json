@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-28T13:56:45.376Z",
+  "updatedAt": "2026-12-29T00:52:29.456Z",
   "phone": "212663369080",
-  "total": 3879,
+  "total": 3911,
   "alerts": [
+    {
+      "id": "n1798505549454",
+      "at": "2026-12-29T00:52:29.454Z",
+      "title": "+33 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 33 nouveauté(s) (cloud)\n💼 Nomenclaturiste VHST - Secteur ferroviaire — Akkodis Maroc (Casablanca) ⏰2027-02-28\n💼 Acheteur — Aya Gold & Silver (Casablanca) ⏰2027-02-28\n💼 Comptable Clients — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-30\n💼 Responsable Ressources Humaines (H/F) —  (Casa) ⏰2027-02-28\n💼 Superviseur Réseau — Groupe Label'Vie - Carrefour (El Jadida) ⏰2027-02-28\n💼 Entraîneur assistant de natation — APEE - Association pour la Promotion de l’Enseignement d’Excellence (Rabat) ⏰2027-02-28\n💼 Superviseur Réseau — Groupe Label'Vie - Carrefour (Kénitra) ⏰2027-02-28\n💼 Technicien Helpdesk IT Multilingue – Allemand, Italien ou Espagnol (H/F) — Aishore (Casablanca) ⏰2027-02-28\n⏰ Deadlines ≤ 3j :\n- Contrôleur de gestion (2026-12-29)\n- Conseillers clientèle francophones - service client Sidi Maarouf (2026-12-29)\n- Superviseur Réseau (2026-12-29)\n- Responsable Paie et Administration (2026-12-29)\n- HR & Safety Manager (H/F) (2026-12-29)\n📊 Total suivi : 3911 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 33,
+        "concours": 0,
+        "total": 3911
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798466205375",
       "at": "2026-12-28T13:56:45.375Z",
@@ -348,18 +360,6 @@
         "new": 21,
         "concours": 0,
         "total": 3132
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1797025485776",
-      "at": "2026-12-11T21:44:45.776Z",
-      "title": "+42 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 42 nouveauté(s) (cloud)\n💼 Cadre Administratif – Suivi Opérationnel —  (Rabat) ⏰2027-02-11\n💼 Assistante Import (H/F) – Lissasfa, Casablanca — CRIT (Casablanca) ⏰2027-02-11\n💼 Commercial Export (H/F) – Casablanca — CRIT (Casablanca) ⏰2027-02-11\n💼 Téléconseiller(ère) Commercial(e) – Secteur Médical — Mira Clinic (Casablanca) ⏰2027-02-11\n💼 Gestionnaire ALM — CDG (Rabat) ⏰2027-02-11\n💼 Responsable Groupe d'Agence — Fondation Arrawaj (Kénitra) ⏰2027-02-11\n💼 Responsable Groupe d'Agence — Fondation Arrawaj (Tétouan) ⏰2027-02-11\n💼 Foundever recrute un Team Manager F/H pour un projet Pro B2B/B2C sur Casablanca — Foundever (ex Sitel Group) (Casablanca) ⏰2027-02-11\n⏰ Deadlines ≤ 3j :\n- Représentant commercial (2026-12-11)\n- Chargé(e) Paie et Administration du Personnel (2026-12-11)\n- Analyste infrastructure IT (2026-12-12)\n- Conseiller client (f/h) - technique -fès - français (2026-12-12)\n- Chargé(e) d’administration du personnel (RH) (2026-12-12)\n📊 Total suivi : 3111 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 42,
-        "concours": 0,
-        "total": 3111
       },
       "kind": "nouvelles-offres"
     }
