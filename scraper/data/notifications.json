@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798583757260",
+    "at": "2026-12-29T22:35:57.260Z",
+    "kind": "nouvelles-offres",
+    "title": "+31 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 31 nouveauté(s) (cloud)\n💼 Agents de facturation — AKDITAL (Rabat) ⏰2027-03-01\n💼 Responsable Affaires Multitechnique — OCS Group (Casablanca) ⏰2027-03-01\n💼 Assistante de direction ( Route Zaer) — CID (Rabat) ⏰2027-03-01\n💼 Concepteur Développeur .Net — Sofrecom Maroc (Casablanca) ⏰2027-03-01\n💼 Comptable Junior (H/F) - casablanca — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-03-01\n💼 Charge De Devis — Bouderka (Marrakech) ⏰2027-03-01\n💼 Auditeur Interne (H/F) — Sorec (Rabat) ⏰2027-03-01\n💼 Technicien Elevage équin (H/F) — Sorec (El Jadida) ⏰2027-03-01\n⏰ Deadlines ≤ 3j :\n- Contrôleur de gestion (2026-12-29)\n- Conseillers clientèle francophones - service client Sidi Maarouf (2026-12-29)\n- Superviseur Réseau (2026-12-29)\n- Responsable Paie et Administration (2026-12-29)\n- HR & Safety Manager (H/F) (2026-12-29)\n📊 Total suivi : 3971 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 31,
+      "concours": 0,
+      "total": 3971
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798550393406",
     "at": "2026-12-29T13:19:53.406Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 14,
       "concours": 0,
       "total": 2653
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795960701338",
-    "at": "2026-11-29T13:58:21.338Z",
-    "kind": "nouvelles-offres",
-    "title": "+4 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 4 nouveauté(s) (cloud)\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Technicien de 4ème grade - echelle 8 — Province de Boulemane (Maroc) ⏰2026-11-30\n🏛️ Concours — Architecte — Agence urbaine d'Oued Eddahab Aouserd (Maroc) ⏰2026-11-30\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Chargé de portefeuille (H/F) (2026-11-29)\n- Caissier - Toyota (2026-11-29)\n📊 Total suivi : 2639 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 4,
-      "concours": 4,
-      "total": 2639
     },
     "trigger": "cloud"
   }
