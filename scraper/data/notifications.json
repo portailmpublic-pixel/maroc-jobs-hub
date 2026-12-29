@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798550393406",
+    "at": "2026-12-29T13:19:53.406Z",
+    "kind": "nouvelles-offres",
+    "title": "+29 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 29 nouveauté(s) (cloud)\n💼 Hr Business Partner Junior (Hrbp) — Maroc Climate and Security (MCS) - Carrier (Casablanca) ⏰2027-02-15\n💼 Ingénieur DevSecOps — Aba Technology (Casablanca) ⏰2027-03-01\n💼 Ingénieurs études et développement informatique (H/F) — Attawfiq Micro-Finance (Casablanca) ⏰2027-03-01\n💼 Auditeur — Attawfiq Micro-Finance (Casablanca) ⏰2027-03-01\n💼 Technicien Alarme et Vidéosurveillance — GSM AL MAGHRIB (Casablanca) ⏰2027-03-01\n💼 Technicien Helpdesk — Manpower Agences (Casablanca) ⏰2027-03-01\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-26\n💼 Chargé d’affaires en génie électrique (H/F) — Icomel (Casablanca) ⏰2027-03-01\n⏰ Deadlines ≤ 3j :\n- Contrôleur de gestion (2026-12-29)\n- Conseillers clientèle francophones - service client Sidi Maarouf (2026-12-29)\n- Superviseur Réseau (2026-12-29)\n- Responsable Paie et Administration (2026-12-29)\n- HR & Safety Manager (H/F) (2026-12-29)\n📊 Total suivi : 3940 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 29,
+      "concours": 0,
+      "total": 3940
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798505549454",
     "at": "2026-12-29T00:52:29.454Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 4,
       "concours": 4,
       "total": 2639
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1795905666784",
-    "at": "2026-11-28T22:41:06.784Z",
-    "kind": "nouvelles-offres",
-    "title": "+3 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 3 nouveauté(s) (cloud)\n💼 Téléconseiller(ère) (H/F) – français B2 minimum, prise de poste immédiate, plusieurs postes | Fès — Bencenter Services (Fès)\n💼 Assistant(e) RH (H/F) – secteur textile, Bac+2, débutant accepté | Tanger — Joharitex (Tanger)\n💼 Téléconseiller(ère) (H/F) – CDI, débutants acceptés, français B1 | Fès — Bencenter Services (Fès)\n⏰ Deadlines ≤ 3j :\n- Chargé de Clientèle (H/F) (2026-11-28)\n- Software Engineer Senior .NET – Cloud & Microservices (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Conseiller commercial (2026-11-28)\n- Employee Relations Manager Multilingual Africa Cluster (2026-11-28)\n📊 Total suivi : 2637 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 3,
-      "concours": 0,
-      "total": 2637
     },
     "trigger": "cloud"
   }

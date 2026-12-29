@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-29T00:52:29.456Z",
+  "updatedAt": "2026-12-29T13:19:53.408Z",
   "phone": "212663369080",
-  "total": 3911,
+  "total": 3940,
   "alerts": [
+    {
+      "id": "n1798550393406",
+      "at": "2026-12-29T13:19:53.406Z",
+      "title": "+29 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 29 nouveauté(s) (cloud)\n💼 Hr Business Partner Junior (Hrbp) — Maroc Climate and Security (MCS) - Carrier (Casablanca) ⏰2027-02-15\n💼 Ingénieur DevSecOps — Aba Technology (Casablanca) ⏰2027-03-01\n💼 Ingénieurs études et développement informatique (H/F) — Attawfiq Micro-Finance (Casablanca) ⏰2027-03-01\n💼 Auditeur — Attawfiq Micro-Finance (Casablanca) ⏰2027-03-01\n💼 Technicien Alarme et Vidéosurveillance — GSM AL MAGHRIB (Casablanca) ⏰2027-03-01\n💼 Technicien Helpdesk — Manpower Agences (Casablanca) ⏰2027-03-01\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-01-26\n💼 Chargé d’affaires en génie électrique (H/F) — Icomel (Casablanca) ⏰2027-03-01\n⏰ Deadlines ≤ 3j :\n- Contrôleur de gestion (2026-12-29)\n- Conseillers clientèle francophones - service client Sidi Maarouf (2026-12-29)\n- Superviseur Réseau (2026-12-29)\n- Responsable Paie et Administration (2026-12-29)\n- HR & Safety Manager (H/F) (2026-12-29)\n📊 Total suivi : 3940 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 29,
+        "concours": 0,
+        "total": 3940
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798505549454",
       "at": "2026-12-29T00:52:29.454Z",
@@ -348,18 +360,6 @@
         "new": 8,
         "concours": 0,
         "total": 3140
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1797107236348",
-      "at": "2026-12-12T20:27:16.348Z",
-      "title": "+21 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 21 nouveauté(s) (cloud)\n💼 Commerciale en Télévente - Tourisme Médical - MIRA CLINIC — Mira Clinic (Casablanca) ⏰2027-02-12\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-02-12\n💼 Chef d'Agence (H/F) — Fondation Arrawaj (Rejoignez un réseau en pleine croissance) ⏰2027-02-12\n💼 Responsable Mersh Plan — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Acheteur Senior — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Chargé Trade Marketing — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Category Manager — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-12\n💼 Stage Hôtesse d’Accueil - Clinique — AKDITAL (Casablanca) ⏰2027-02-12\n⏰ Deadlines ≤ 3j :\n- Analyste infrastructure IT (2026-12-12)\n- Conseiller client (f/h) - technique -fès - français (2026-12-12)\n- Chargé(e) d’administration du personnel (RH) (2026-12-12)\n- Conseiller client (f/h) - Assistance Technique Marché Canadien- Français / Anglais (2026-12-12)\n- Field Support Technician (2026-12-12)\n📊 Total suivi : 3132 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 21,
-        "concours": 0,
-        "total": 3132
       },
       "kind": "nouvelles-offres"
     }
