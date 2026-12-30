@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798674354643",
+    "at": "2026-12-30T23:45:54.643Z",
+    "kind": "nouvelles-offres",
+    "title": "+20 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 20 nouveauté(s) (cloud)\n💼 Chargé(e) de recrutement (Franco-anglophone) — Marketing Call Center (Rabat) ⏰2027-03-02\n💼 Acheteuse —  (Meknès) ⏰2027-03-02\n💼 Testeuse / Testeur — Orange Business (Casablanca) ⏰2027-03-02\n💼 Conseiller Technique de Vente en climatisation bilingue(H/F) — Maroc Climate and Security (MCS) - Carrier (Casablanca) ⏰2027-03-02\n💼 Chargé(e) de Réception d'Appels Francophone — Maroc Climate and Security (MCS) - Carrier (Casablanca) ⏰2027-02-09\n💼 Administrateur Reseaux Senior — Groupe Label'Vie - Carrefour (Skhirat) ⏰2027-03-02\n💼 Agent Helpdesk — Groupe Label'Vie - Carrefour (Skhirate) ⏰2027-03-02\n💼 Conseiller en ressources humaines Rabat — AXA Services Maroc (Rabat) ⏰2027-03-02\n⏰ Deadlines ≤ 3j :\n- Contrôleur de Gestion Sénior(H/F) (2026-12-30)\n- chargés de clientèle bilingues FR/ à Temara (2026-12-30)\n- Technicien en Réparation Electronique - Intérim (2026-12-30)\n- Chargé(e) RH & Paie expérimenté(e) - Intérim (2026-12-30)\n- Vétérinaire/Chargé Reproduction et Santé équine (H/F) (2026-12-30)\n📊 Total suivi : 4018 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 20,
+      "concours": 0,
+      "total": 4018
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798634096184",
     "at": "2026-12-30T12:34:56.184Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 24,
       "concours": 0,
       "total": 2720
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1796056611102",
-    "at": "2026-11-30T16:36:51.102Z",
-    "kind": "nouvelles-offres",
-    "title": "+51 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 51 nouveauté(s) (cloud)\n💼 Network & Operations Specialist — Hyundai (Global Engines) (Casablanca) ⏰2027-01-30\n💼 Conseiller Commercial (H/F) — Manpower Agences (Secteur immobilier) ⏰2027-01-27\n💼 It Security Specialist — Hyundai (Global Engines) (Casablanca) ⏰2027-01-30\n💼 Responsable Animation Réseau- CAC Finances (H/F) — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-01-30\n💼 Expert Économiste du Développement (H/F) — Haut Commissariat au Plan (HCP) (Rabat) ⏰2026-12-01\n💼 Expert – Économiste du Travail et de l'Emploi — Haut Commissariat au Plan (HCP) (Rabat) ⏰2026-12-01\n💼 Responsable Magasin — Groupe Label'Vie - Carrefour (Tout le Maroc) ⏰2027-01-30\n💼 QA Automation Back-End — Karate DSL — ALTEN Maroc (Rabat) ⏰2027-01-30\n🏛️ dont 4 concours État (dossiers d'entraînement dispo dans l'onglet Exams)\n⏰ Deadlines ≤ 3j :\n- Contrôleur(se) de gestion (F/H) (2026-11-30)\n- Key Account Manager (2026-11-30)\n- Assistant Administratif et Financier (2026-11-30)\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-30)\n- Concours — Technicien de 4ème grade - echelle 8 (2026-11-30)\n📊 Total suivi : 2700 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 51,
-      "concours": 4,
-      "total": 2700
     },
     "trigger": "cloud"
   }

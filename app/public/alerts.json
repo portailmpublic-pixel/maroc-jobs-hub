@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-30T12:34:56.185Z",
+  "updatedAt": "2026-12-30T23:45:54.644Z",
   "phone": "212663369080",
-  "total": 3998,
+  "total": 4018,
   "alerts": [
+    {
+      "id": "n1798674354643",
+      "at": "2026-12-30T23:45:54.643Z",
+      "title": "+20 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 20 nouveauté(s) (cloud)\n💼 Chargé(e) de recrutement (Franco-anglophone) — Marketing Call Center (Rabat) ⏰2027-03-02\n💼 Acheteuse —  (Meknès) ⏰2027-03-02\n💼 Testeuse / Testeur — Orange Business (Casablanca) ⏰2027-03-02\n💼 Conseiller Technique de Vente en climatisation bilingue(H/F) — Maroc Climate and Security (MCS) - Carrier (Casablanca) ⏰2027-03-02\n💼 Chargé(e) de Réception d'Appels Francophone — Maroc Climate and Security (MCS) - Carrier (Casablanca) ⏰2027-02-09\n💼 Administrateur Reseaux Senior — Groupe Label'Vie - Carrefour (Skhirat) ⏰2027-03-02\n💼 Agent Helpdesk — Groupe Label'Vie - Carrefour (Skhirate) ⏰2027-03-02\n💼 Conseiller en ressources humaines Rabat — AXA Services Maroc (Rabat) ⏰2027-03-02\n⏰ Deadlines ≤ 3j :\n- Contrôleur de Gestion Sénior(H/F) (2026-12-30)\n- chargés de clientèle bilingues FR/ à Temara (2026-12-30)\n- Technicien en Réparation Electronique - Intérim (2026-12-30)\n- Chargé(e) RH & Paie expérimenté(e) - Intérim (2026-12-30)\n- Vétérinaire/Chargé Reproduction et Santé équine (H/F) (2026-12-30)\n📊 Total suivi : 4018 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 20,
+        "concours": 0,
+        "total": 4018
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798634096184",
       "at": "2026-12-30T12:34:56.184Z",
@@ -348,18 +360,6 @@
         "new": 44,
         "concours": 0,
         "total": 3249
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1797382604617",
-      "at": "2026-12-16T00:56:44.617Z",
-      "title": "+46 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 46 nouveauté(s) (cloud)\n💼 Chargé IT — Compagnie Générale des Parkings (Rabat) ⏰2027-02-15\n💼 Chargé(e) Moyens Généraux — TMSA (Tétouan) ⏰2027-02-15\n💼 HR Coordinator —  (Casablanca) ⏰2027-02-15\n💼 Technicien de laboratoire liants hydraulique — Domino HR Morocco (Casablanca) ⏰2027-02-15\n💼 Directeur Business Unit Industrielle(H/F) — XCDM Maroc (Casablanca) ⏰2027-02-15\n💼 Directeur Business Unit Industrielle(H/F) — XCDM Maroc (Casablanca) ⏰2027-03-15\n💼 Technicien de Maintenance et Réseau Informatique — GSM AL MAGHRIB (Casablanca) ⏰2027-02-15\n💼 Chargée de clientèle Fès — GSM AL MAGHRIB (Fès) ⏰2027-02-15\n⏰ Deadlines ≤ 3j :\n- Chargé(e) de recrutement (Franco-anglophone) (2026-12-16)\n- Responsable UAP (2026-12-16)\n- Directeur d’activité – Assurances auto, moto & habitation. (2026-12-16)\n- متصرف من الدرجة الثانية - سُلمْ 11 (2026-12-16)\n- صيدلي من الدرجة الأولى - سُلمْ 11 (2026-12-16)\n📊 Total suivi : 3205 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 46,
-        "concours": 0,
-        "total": 3205
       },
       "kind": "nouvelles-offres"
     }
