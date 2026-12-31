@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798756187099",
+    "at": "2026-12-31T22:29:47.099Z",
+    "kind": "nouvelles-offres",
+    "title": "+35 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 35 nouveauté(s) (cloud)\n💼 Ingénieur Conception & Intégration Mécanique (H/F) — ALTEN Maroc (Rabat) ⏰2027-03-03\n💼 Conseiller clientèle bilingue — Cnexia (Casablanca) ⏰2027-03-03\n💼 System Engineer (Railway Engineer) — ALTEN Maroc (Rabat) ⏰2027-03-03\n💼 Conseillers de Vente e-chat Bilingue (FR/EN) — Cnexia (Casablanca) ⏰2027-03-03\n💼 Control Command Engineer FERROVIAIRE — ALTEN Maroc (Rabat) ⏰2027-03-03\n💼 Chargée de Facturation – Stage pré-embauche — Meski Invest - Riva Industries (Casablanca) ⏰2027-03-03\n💼 Assistant(e) Recrutement (H/F) – Intérim — CAC (Centrale Automobile Chérifienne) (Casablanca) ⏰2027-03-03\n💼 Assistant Support et Assistance Technique — Groupe Smeia (Casablanca) ⏰2027-03-03\n⏰ Deadlines ≤ 3j :\n- Chargé Technique actifs (2026-12-31)\n- Adjoint Manager de Rayon Boulangerie/Pâtisserie 1 (2026-12-31)\n- Manager de Rayon APLS (Autres Produits Libre Service) 1 (2026-12-31)\n- Adjoint Manager de Rayon Boulangerie/Pâtisserie 1 1 (2026-12-31)\n- Finance Business Partner (2026-12-31)\n📊 Total suivi : 4077 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 35,
+      "concours": 0,
+      "total": 4077
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798721637282",
     "at": "2026-12-31T12:53:57.282Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 41,
       "concours": 0,
       "total": 2798
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1796221181007",
-    "at": "2026-12-02T14:19:41.007Z",
-    "kind": "nouvelles-offres",
-    "title": "+41 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 41 nouveauté(s) (cloud)\n💼 Graphic Designer — Flormar (Casablanca) ⏰2027-02-02\n💼 Chargé(e) de Trade Marketing (H/F) — Sorec (Rabat) ⏰2027-02-02\n💼 Rabat – vendeur(se) assurance auto & habitation — ADM Value (Cdi + Primes Déplafonnées) ⏰2027-02-02\n💼 Rabat – devenez héros du quotidien : rejoignez nos téléconseillers humanitaires ! — ADM Value (Rabat) ⏰2027-02-02\n💼 vous avez de l'expérience en assurance foundever recrute site casanearshore — Foundever (ex Sitel Group) (Casablanca) ⏰2027-02-02\n💼 Senior Function Safety Designer — ALTEN Maroc (Rabat) ⏰2027-02-02\n💼 Stages PFE (Rabat/Casablanca) — Orange Business (Rabat) ⏰2027-02-02\n💼 Acheteuse confirmée - CDI — ENI GROUP (Casablanca) ⏰2027-02-02\n⏰ Deadlines ≤ 3j :\n- Vehicle functional manager (2026-12-02)\n- PROFILS LOGISTIQUES H/F (2026-12-02)\n- Software Engineer.NET – Cloud & Microservices (2026-12-02)\n- Software Engineer.NET – Cloud & Microservices (2026-12-02)\n- Assistante Commerciale Administrative (2026-12-02)\n📊 Total suivi : 2757 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 41,
-      "concours": 0,
-      "total": 2757
     },
     "trigger": "cloud"
   }
