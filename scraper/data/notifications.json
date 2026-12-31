@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798721637282",
+    "at": "2026-12-31T12:53:57.282Z",
+    "kind": "nouvelles-offres",
+    "title": "+24 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 24 nouveauté(s) (cloud)\n💼 Directeur(trice) — CID (Sala al Jadida) ⏰2027-03-03\n💼 Cadre Comptable — CID (Sala al Jadida) ⏰2027-03-03\n💼 Cadre Comptable Sénior — CID (Sala al Jadida) ⏰2027-03-03\n💼 Support Administratif — CID (Sala al Jadida) ⏰2027-03-03\n💼 Coursier / Chauffeur — CID (Sala al Jadida) ⏰2027-03-03\n💼 technicien(ne) en ressources en eau — CID (Sala al Jadida) ⏰2027-03-03\n💼 Technicien(ne) Planification et Mobilité / Barrages — CID (Sala al Jadida) ⏰2027-03-03\n💼 Ingénieur(e) Géologue – Géotechnicien(ne) — CID (Sala al Jadida) ⏰2027-03-03\n⏰ Deadlines ≤ 3j :\n- Chargé Technique actifs (2026-12-31)\n- Adjoint Manager de Rayon Boulangerie/Pâtisserie 1 (2026-12-31)\n- Manager de Rayon APLS (Autres Produits Libre Service) 1 (2026-12-31)\n- Adjoint Manager de Rayon Boulangerie/Pâtisserie 1 1 (2026-12-31)\n- Finance Business Partner (2026-12-31)\n📊 Total suivi : 4042 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 24,
+      "concours": 0,
+      "total": 4042
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798674354643",
     "at": "2026-12-30T23:45:54.643Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 41,
       "concours": 0,
       "total": 2757
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1796110301794",
-    "at": "2026-12-01T07:31:41.794Z",
-    "kind": "nouvelles-offres",
-    "title": "+24 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 24 nouveauté(s) (cloud)\n💼 Chargé(e) Administratif(ve) RH - Talent & Development Delivery — PwC (Casablanca) ⏰2027-01-30\n💼 Commercial — OCS Group (Casablanca) ⏰2027-01-30\n💼 Conseiller(ère) Commercial(e) en PRDV — Marketing Call Center (Rabat) ⏰2027-01-30\n💼 Agent Pharmacie — AKDITAL (Salé) ⏰2027-01-30\n💼 Key Account Manager — Inyad (Casablanca) ⏰2027-01-30\n💼 Dévelppeur/Intégrateur Dynatrace — DXC - CDG (Rabat) ⏰2027-01-30\n💼 Conseiller clientèle (H/F) - Tanger — Attijariwafa bank (Tanger) ⏰2027-01-30\n💼 Conseiller clientèle (H/F) - Tétouan / Oued Laou — Attijariwafa bank (Tétouan) ⏰2027-01-30\n⏰ Deadlines ≤ 3j :\n- Acheteur IT Senior (2026-12-01)\n- Gérant Magasin -CARREFOUR EXPRESS (2026-12-01)\n- Developpeur Java fullstack (2026-12-01)\n- Devops Engineer (H/F) (2026-12-01)\n- Responsable Import (2026-12-01)\n📊 Total suivi : 2720 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 24,
-      "concours": 0,
-      "total": 2720
     },
     "trigger": "cloud"
   }

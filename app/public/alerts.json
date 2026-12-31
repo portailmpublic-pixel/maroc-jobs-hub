@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-30T23:45:54.644Z",
+  "updatedAt": "2026-12-31T12:53:57.283Z",
   "phone": "212663369080",
-  "total": 4018,
+  "total": 4042,
   "alerts": [
+    {
+      "id": "n1798721637282",
+      "at": "2026-12-31T12:53:57.282Z",
+      "title": "+24 nouvelle(s) offre(s)",
+      "body": "🇲🇦 Maroc Jobs Hub — 24 nouveauté(s) (cloud)\n💼 Directeur(trice) — CID (Sala al Jadida) ⏰2027-03-03\n💼 Cadre Comptable — CID (Sala al Jadida) ⏰2027-03-03\n💼 Cadre Comptable Sénior — CID (Sala al Jadida) ⏰2027-03-03\n💼 Support Administratif — CID (Sala al Jadida) ⏰2027-03-03\n💼 Coursier / Chauffeur — CID (Sala al Jadida) ⏰2027-03-03\n💼 technicien(ne) en ressources en eau — CID (Sala al Jadida) ⏰2027-03-03\n💼 Technicien(ne) Planification et Mobilité / Barrages — CID (Sala al Jadida) ⏰2027-03-03\n💼 Ingénieur(e) Géologue – Géotechnicien(ne) — CID (Sala al Jadida) ⏰2027-03-03\n⏰ Deadlines ≤ 3j :\n- Chargé Technique actifs (2026-12-31)\n- Adjoint Manager de Rayon Boulangerie/Pâtisserie 1 (2026-12-31)\n- Manager de Rayon APLS (Autres Produits Libre Service) 1 (2026-12-31)\n- Adjoint Manager de Rayon Boulangerie/Pâtisserie 1 1 (2026-12-31)\n- Finance Business Partner (2026-12-31)\n📊 Total suivi : 4042 offres. Ouvrez l'app/onglet Offres pour le détail.",
+      "counts": {
+        "new": 24,
+        "concours": 0,
+        "total": 4042
+      },
+      "kind": "nouvelles-offres"
+    },
     {
       "id": "n1798674354643",
       "at": "2026-12-30T23:45:54.643Z",
@@ -348,18 +360,6 @@
         "new": 29,
         "concours": 0,
         "total": 3278
-      },
-      "kind": "nouvelles-offres"
-    },
-    {
-      "id": "n1797436200948",
-      "at": "2026-12-16T15:50:00.948Z",
-      "title": "+44 nouvelle(s) offre(s)",
-      "body": "🇲🇦 Maroc Jobs Hub — 44 nouveauté(s) (cloud)\n💼 chargé de clientèle — GSM AL MAGHRIB (Marrakech) ⏰2027-02-16\n💼 Directeur Conseilleur Franchise — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-02-16\n💼 Jeunes diplômés : Programme Manager de rayon - Tout le Maroc — Groupe Label'Vie - Carrefour (Tout le Maroc) ⏰2027-02-16\n💼 Assistant(e) régional(e) — Fondation Arrawaj (Maroc) ⏰2027-02-16\n💼 Superviseur Polyvalent — OCS Group (Marrakech) ⏰2027-02-16\n💼 Superviseur Polyvalent — OCS Group (Tanger) ⏰2027-02-16\n💼 Responsable Administratif et Financier Sénior —  (Meknès) ⏰2027-02-16\n💼 Technicien(ne) qualité FAI — Akkodis Maroc (Tanger) ⏰2027-02-16\n⏰ Deadlines ≤ 3j :\n- Chargé(e) de recrutement (Franco-anglophone) (2026-12-16)\n- Responsable UAP (2026-12-16)\n- Directeur d’activité – Assurances auto, moto & habitation. (2026-12-16)\n- متصرف من الدرجة الثانية - سُلمْ 11 (2026-12-16)\n- صيدلي من الدرجة الأولى - سُلمْ 11 (2026-12-16)\n📊 Total suivi : 3249 offres. Ouvrez l'app/onglet Offres pour le détail.",
-      "counts": {
-        "new": 44,
-        "concours": 0,
-        "total": 3249
       },
       "kind": "nouvelles-offres"
     }
