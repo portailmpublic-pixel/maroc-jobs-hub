@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798842831739",
+    "at": "2027-01-01T22:33:51.739Z",
+    "kind": "nouvelles-offres",
+    "title": "+25 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 25 nouveauté(s) (cloud)\n💼 Responsable CRM — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-03-01\n💼 Responsable Merchandising — Groupe Label'Vie - Carrefour (Casablanca) ⏰2027-03-01\n💼 Conseillers commerciaux FR B2B - 6 000 DH net + primes déplafonnées - CDI — Marketing Call Center (Rabat) ⏰2027-03-01\n💼 LabelVie lance une grande campagne de recrutement de 10 cadres en data, IT et magasins —  (Casablanca)\n💼 BMCI recrute des chargés de clientèle avec caisse pour ses agences au Maroc —  (Maroc)\n💼 QIMA lance une campagne de recrutement de 3 profils qualité à Casablanca, Rabat et Fès —  (Casablanca)\n💼 Decathlon lance une grande campagne de recrutement de 16 profils dans 4 villes —  (Casablanca)\n💼 VENTEC lance une campagne de recrutement de 3 profils en ingénierie et export à Casablanca —  (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Agente Backoffice Italofono (BONUS DI BENVENUTO DI 1000DH) - Weekend OFF (2027-01-01)\n- Responsable Trésorerie & Financements (H/F) – 7 ans minimum d’expérience (2027-01-01)\n- Comptable Confirmé(e) (2027-01-01)\n- Chargé(e) de la Logistique (2027-01-01)\n- Directrice Capital Humain (2027-01-02)\n📊 Total suivi : 4123 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 25,
+      "concours": 0,
+      "total": 4123
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798809985823",
     "at": "2027-01-01T13:26:25.823Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 27,
       "concours": 0,
       "total": 2851
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1796392765027",
-    "at": "2026-12-04T13:59:25.027Z",
-    "kind": "nouvelles-offres",
-    "title": "+26 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 26 nouveauté(s) (cloud)\n💼 Concepteur Développeur Python (F/H) —  (Rabat) ⏰2027-02-04\n💼 Ingénieur Télécommunications (F/H) —  (Rabat) ⏰2027-02-04\n💼 Ingénieur Télécommunications (F/H) — Sofrecom Maroc (Rabat) ⏰2027-02-04\n💼 Techniciens Laboratoire (Analyses médicales) — AKDITAL (Al Hoceima) ⏰2027-02-04\n💼 Assistante Recouvrement / Saisie Comptable — Foods and Goods (Bouskoura) ⏰2027-02-04\n💼 contrôleur de gestion junior — Manpower Agences (Casablanca) ⏰2027-02-04\n💼 Electricien - H/F — AZURA GROUP (Inchaden) ⏰2027-02-04\n💼 Développeur Full-Stack PHP / Laravel / Vue.js (H/F) — HEOMI (Casablanca) ⏰2027-02-04\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n- Délégué Régional (H/F) (2026-12-07)\n- Responsable Gardiennage régional (2026-12-07)\n- Conseiller Client (F/H) - Assistance Technique - Agadir - Français / Anglais (2026-12-07)\n📊 Total suivi : 2824 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 26,
-      "concours": 0,
-      "total": 2824
     },
     "trigger": "cloud"
   }
