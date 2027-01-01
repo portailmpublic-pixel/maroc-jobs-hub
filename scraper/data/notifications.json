@@ -1,5 +1,18 @@
 [
   {
+    "id": "n1798809985823",
+    "at": "2027-01-01T13:26:25.823Z",
+    "kind": "nouvelles-offres",
+    "title": "+22 nouvelle(s) offre(s)",
+    "body": "🇲🇦 Maroc Jobs Hub — 22 nouveauté(s) (cloud)\n💼 Responsable SST — Ingelec (Casablanca) ⏰2027-03-01\n💼 Chargé moyens généraux & conciergerie corporate —  (Autre ville)\n💼 Architecte Bâtiment et Exécution —  (Autre ville)\n💼 Assistant(e) Technique – Réception d'Appels Francophone (H/F) – CDI, 4 500 DH + 2 000 DH de primes | Sidi Maârouf, Casablanca — PROMAN (Casablanca)\n💼 Cuisiniers et agents de restauration (H/F) – intérim, 7 postes | Zenata, Casablanca — Avanta Maroc (Zenata)\n💼 Technicien(ne) en génie civil (H/F) – métrés, devis et suivi de chantier, 3 ans d'expérience | Rabat — HGMT (Rabat)\n💼 Secrétaire Général(e) de Direction (H/F) – CDI, comptabilité, 10 000 DH net par mois | Belvédère, Casablanca — Artus Intérim (Casablanca)\n💼 Contrôleur(se) de Gestion Junior (H/F) – CDI, 2 ans d'expérience minimum | Belvédère, Casablanca — Artus Intérim (Casablanca)\n⏰ Deadlines ≤ 3j :\n- Agente Backoffice Italofono (BONUS DI BENVENUTO DI 1000DH) - Weekend OFF (2027-01-01)\n- Responsable Trésorerie & Financements (H/F) – 7 ans minimum d’expérience (2027-01-01)\n- Comptable Confirmé(e) (2027-01-01)\n- Chargé(e) de la Logistique (2027-01-01)\n- Directrice Capital Humain (2027-01-02)\n📊 Total suivi : 4098 offres. Ouvrez l'app/onglet Offres pour le détail.",
+    "counts": {
+      "new": 22,
+      "concours": 0,
+      "total": 4098
+    },
+    "trigger": "cloud"
+  },
+  {
     "id": "n1798756187099",
     "at": "2026-12-31T22:29:47.099Z",
     "kind": "nouvelles-offres",
@@ -633,19 +646,6 @@
       "new": 26,
       "concours": 0,
       "total": 2824
-    },
-    "trigger": "cloud"
-  },
-  {
-    "id": "n1796323124421",
-    "at": "2026-12-03T18:38:44.421Z",
-    "kind": "nouvelles-offres",
-    "title": "+41 nouvelle(s) offre(s)",
-    "body": "🇲🇦 Maroc Jobs Hub — 41 nouveauté(s) (cloud)\n💼 Tech CIAM/SSO/FED (H/F) — AFD.Tech (Rabat) ⏰2027-02-03\n💼 Responsable Paie & Gestionnaire de Paie Senior (H/F) – Casablanca — Moore Casablanca (Casablanca) ⏰2027-02-03\n💼 Tech Lead Forgerock (H/F) — AFD.Tech (Rabat) ⏰2027-02-03\n💼 Release Manager Copado — Capgemini (Casablanca) ⏰2026-12-20\n💼 Chargé d’assistance — AXA Services Maroc (Rabat) ⏰2027-02-03\n💼 Consultant Manager SAP FI/CO S/4HANA Public Cloud — BearingPoint (Casablanca) ⏰2027-02-03\n💼 Développeur ServiceNow certifié CSA — Capgemini (Casablanca) ⏰2027-02-03\n💼 Sales Manager en équipements échographie — Locamed (Rabat) ⏰2027-02-03\n⏰ Deadlines ≤ 3j :\n- Gestionnaire de Paie et Gestion Administrative Senior (H/F) (2026-12-05)\n- Technicien Service Desk FR (ANAPEC) (2026-12-06)\n📊 Total suivi : 2798 offres. Ouvrez l'app/onglet Offres pour le détail.",
-    "counts": {
-      "new": 41,
-      "concours": 0,
-      "total": 2798
     },
     "trigger": "cloud"
   }

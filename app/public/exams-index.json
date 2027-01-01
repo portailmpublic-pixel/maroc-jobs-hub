@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T22:29:47.310Z",
+  "updatedAt": "2027-01-01T13:26:26.165Z",
   "years": [
-    2022,
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ],
-  "total": 5,
+  "total": 4,
   "offers": [
     {
       "id": "emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e",
@@ -19,22 +19,6 @@
       "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/91221b77-0392-49e0-8e6c-b1ca9bb70b9e",
       "familyLabel": "Culture générale + logique",
       "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2022-sujet-v7.pdf",
-          "size": 9107
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2022-corrige-v7.pdf",
-          "size": 6470
-        },
         {
           "year": 2023,
           "kind": "sujet",
@@ -98,98 +82,22 @@
           "detail": "Corrigé détaillé + méthode",
           "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2026-corrige-v7.pdf",
           "size": 6517
-        }
-      ]
-    },
-    {
-      "id": "emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca",
-      "title": "متصرف من الدرجة الثانية - سُلمْ 11",
-      "company": "وزارة الصحة والحماية الاجتماعية",
-      "specialty": "- متصرفين",
-      "fonction": "متصرف من الدرجة الثانية - سُلمْ 11",
-      "city": "المغرب",
-      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/452b86be-aaab-4f8d-aa06-cf054908b8ca",
-      "familyLabel": "Culture générale + logique",
-      "files": [
+        },
         {
-          "year": 2022,
+          "year": 2027,
           "kind": "sujet",
-          "title": "Sujet 2022",
+          "title": "Sujet 2027",
           "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2022-sujet-v7.pdf",
-          "size": 9112
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2027-sujet-v7.pdf",
+          "size": 9135
         },
         {
-          "year": 2022,
+          "year": 2027,
           "kind": "corrige",
-          "title": "Corrigé 2022",
+          "title": "Corrigé 2027",
           "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2022-corrige-v7.pdf",
-          "size": 6475
-        },
-        {
-          "year": 2023,
-          "kind": "sujet",
-          "title": "Sujet 2023",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2023-sujet-v7.pdf",
-          "size": 9122
-        },
-        {
-          "year": 2023,
-          "kind": "corrige",
-          "title": "Corrigé 2023",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2023-corrige-v7.pdf",
-          "size": 6481
-        },
-        {
-          "year": 2024,
-          "kind": "sujet",
-          "title": "Sujet 2024",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2024-sujet-v7.pdf",
-          "size": 9166
-        },
-        {
-          "year": 2024,
-          "kind": "corrige",
-          "title": "Corrigé 2024",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2024-corrige-v7.pdf",
-          "size": 6513
-        },
-        {
-          "year": 2025,
-          "kind": "sujet",
-          "title": "Sujet 2025",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2025-sujet-v7.pdf",
-          "size": 9138
-        },
-        {
-          "year": 2025,
-          "kind": "corrige",
-          "title": "Corrigé 2025",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2025-corrige-v7.pdf",
-          "size": 6521
-        },
-        {
-          "year": 2026,
-          "kind": "sujet",
-          "title": "Sujet 2026",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2026-sujet-v7.pdf",
-          "size": 9130
-        },
-        {
-          "year": 2026,
-          "kind": "corrige",
-          "title": "Corrigé 2026",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-452b86be-aaab-4f8d-aa06-cf054908b8ca-2026-corrige-v7.pdf",
-          "size": 6522
+          "file": "exams/emploi-public-91221b77-0392-49e0-8e6c-b1ca9bb70b9e-2027-corrige-v7.pdf",
+          "size": 6518
         }
       ]
     },
@@ -203,22 +111,6 @@
       "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/b69d525c-df85-47d0-b9fc-ed1f3e891f34",
       "familyLabel": "Culture générale + logique",
       "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2022-sujet-v7.pdf",
-          "size": 9112
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2022-corrige-v7.pdf",
-          "size": 6475
-        },
         {
           "year": 2023,
           "kind": "sujet",
@@ -282,6 +174,22 @@
           "detail": "Corrigé détaillé + méthode",
           "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2026-corrige-v7.pdf",
           "size": 6522
+        },
+        {
+          "year": 2027,
+          "kind": "sujet",
+          "title": "Sujet 2027",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2027-sujet-v7.pdf",
+          "size": 9140
+        },
+        {
+          "year": 2027,
+          "kind": "corrige",
+          "title": "Corrigé 2027",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-b69d525c-df85-47d0-b9fc-ed1f3e891f34-2027-corrige-v7.pdf",
+          "size": 6523
         }
       ]
     },
@@ -295,22 +203,6 @@
       "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
       "familyLabel": "Culture générale + logique",
       "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2022-sujet-v7.pdf",
-          "size": 9107
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2022-corrige-v7.pdf",
-          "size": 6470
-        },
         {
           "year": 2023,
           "kind": "sujet",
@@ -374,6 +266,22 @@
           "detail": "Corrigé détaillé + méthode",
           "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2026-corrige-v7.pdf",
           "size": 6517
+        },
+        {
+          "year": 2027,
+          "kind": "sujet",
+          "title": "Sujet 2027",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2027-sujet-v7.pdf",
+          "size": 9135
+        },
+        {
+          "year": 2027,
+          "kind": "corrige",
+          "title": "Corrigé 2027",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-254a4ccc-b3d1-43d0-8b7d-a23d818766b2-2027-corrige-v7.pdf",
+          "size": 6518
         }
       ]
     },
@@ -387,22 +295,6 @@
       "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/06f2df84-0753-47a3-95b9-4aa040df8c72",
       "familyLabel": "Culture générale + logique",
       "files": [
-        {
-          "year": 2022,
-          "kind": "sujet",
-          "title": "Sujet 2022",
-          "detail": "10 QCM + 3 cours + 1 cas",
-          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2022-sujet-v7.pdf",
-          "size": 9104
-        },
-        {
-          "year": 2022,
-          "kind": "corrige",
-          "title": "Corrigé 2022",
-          "detail": "Corrigé détaillé + méthode",
-          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2022-corrige-v7.pdf",
-          "size": 6467
-        },
         {
           "year": 2023,
           "kind": "sujet",
@@ -466,6 +358,22 @@
           "detail": "Corrigé détaillé + méthode",
           "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2026-corrige-v7.pdf",
           "size": 6514
+        },
+        {
+          "year": 2027,
+          "kind": "sujet",
+          "title": "Sujet 2027",
+          "detail": "10 QCM + 3 cours + 1 cas",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2027-sujet-v7.pdf",
+          "size": 9132
+        },
+        {
+          "year": 2027,
+          "kind": "corrige",
+          "title": "Corrigé 2027",
+          "detail": "Corrigé détaillé + méthode",
+          "file": "exams/emploi-public-06f2df84-0753-47a3-95b9-4aa040df8c72-2027-corrige-v7.pdf",
+          "size": 6515
         }
       ]
     }
